@@ -43,6 +43,8 @@ Explique chaque étape en français, simplement, une étape à la fois.
 - Vies = 3 boucliers par mission, une erreur retire un bouclier
 - Série de jours = "jours en orbite"
 - Grades : Cadet → Pilote → Commandant → Amiral
+  - Cadet = fiches de difficulté 1 ; Pilote = difficulté 1-2 ; Commandant = difficulté 1-3 ;
+    Amiral = toutes les fiches, avec moins de temps pour répondre
 - Badges = médailles de mission
 - Chaque lot de 15 jours = une nouvelle mission avec écran de lancement
 - Couleurs : fond bleu nuit étoilé, accents orange et cyan
