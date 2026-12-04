@@ -54,7 +54,7 @@ ZIPF_SYNONYME_MIN = 3.5         # un synonyme doit lui aussi être fréquent
 ECART_ZIPF_PIEGE = 0.5          # un piège a une fréquence proche de celle du mot
 MOTS_MAX_PHRASE = 12            # longueur maximale de la phrase d'exemple
 SENS_WORDNET_MAX = 1            # on ne prend que le sens le plus courant du mot
-SENS_SYNONYME_MAX = 2           # ce sens doit être un des 2 premiers sens du synonyme
+SENS_SYNONYME_MAX = 2           # le sens doit être un des 2 premiers sens courants du synonyme (Wiktionary)
 
 
 def difficulte(zipf):
@@ -319,8 +319,9 @@ def mots_pleins(texte, sauf=""):
 def trouver_sens_commun(kaikki, mot, cat, synonymes, definition_wn):
     """Cherche le sens du Wiktionary qui correspond au sens WordNet. Deux preuves exigées :
       a) au moins un mot important en commun avec la définition WordNet ;
-      b) au moins un synonyme a, dans UN de ses sens, une traduction française
-         identique à une traduction de ce sens-là (et pas de n'importe quel sens).
+      b) au moins un synonyme a, dans un de ses 2 PREMIERS sens courants du Wiktionary
+         (règle 7 : on ignore les sens vieillis, techniques, etc.), une traduction
+         française identique à une traduction de ce sens-là.
     Renvoie (sens, synonymes_confirmes, traductions_confirmees) ou None."""
     def_wn = mots_pleins(definition_wn, sauf=mot)
     meilleur = None
@@ -333,7 +334,7 @@ def trouver_sens_commun(kaikki, mot, cat, synonymes, definition_wn):
         fr_mot = {x.lower() for x in s["fr"]}
         confirmes, fr_confirmes = [], set()
         for syn in synonymes:
-            for s_syn in sens_utilisables(kaikki, syn, cat):
+            for s_syn in sens_utilisables(kaikki, syn, cat)[:SENS_SYNONYME_MAX]:
                 communs = fr_mot & {x.lower() for x in s_syn["fr"]}
                 if communs:
                     confirmes.append(syn)
@@ -479,12 +480,9 @@ def construire_fiche(mot, cat, lot, sens_par_mot, synsets, kaikki, phrases_du_mo
             derniere_raison = "sens dans un domaine hors quotidien (WordNet)"
             continue
 
-        # a. WordNet : synonymes du MÊME sens, fréquents, du registre courant.
-        #    Ce sens doit être un des 2 premiers sens du synonyme : sinon c'est un
-        #    "faux ami" (ex. 'cry' veut d'abord dire "pleurer", pas "crier").
+        # a. WordNet : synonymes du MÊME sens, fréquents, du registre courant
         synonymes = [m for m in syn["membres"]
                      if m != mot and MOT_SIMPLE.match(m)
-                     and sid in sens_par_mot.get(m, {}).get(cat, [])[:SENS_SYNONYME_MAX]
                      and zipf_frequency(m, "en") >= ZIPF_SYNONYME_MIN
                      and est_lemme(kaikki, m, cat)
                      and sens_utilisables(kaikki, m, cat)]
@@ -499,9 +497,12 @@ def construire_fiche(mot, cat, lot, sens_par_mot, synsets, kaikki, phrases_du_mo
             continue
         sens_wk, confirmes, fr_confirmes = trouve
 
-        # synonymes confirmés d'abord, puis les autres ; 2 ou 3 au total
-        autres = sorted((m for m in synonymes if m not in confirmes), key=lambda m: -zipf_frequency(m, "en"))
-        synonymes = (sorted(confirmes, key=lambda m: -zipf_frequency(m, "en")) + autres)[:3]
+        # Règle 7 : on ne garde QUE les synonymes confirmés dans leurs 2 premiers sens
+        # du Wiktionary (évite les faux amis) ; il en faut 2 ou 3.
+        synonymes = sorted(confirmes, key=lambda m: -zipf_frequency(m, "en"))[:3]
+        if len(synonymes) < 2:
+            derniere_raison = "moins de 2 synonymes confirmés dans leurs 2 premiers sens (Wiktionary)"
+            continue
 
         # c. Tatoeba : phrase d'exemple dont la traduction contient la traduction attendue
         exemple = choisir_phrase(mot, sens_wk["fr"], phrases_du_mot, liens, fr)
@@ -533,7 +534,8 @@ def construire_fiche(mot, cat, lot, sens_par_mot, synsets, kaikki, phrases_du_mo
                        f"wordfreq 3.1.1 : zipf {z:.2f}",
                 "synonymes": f"Open English WordNet 2025, synset {sid} ({num_sens}e sens de « {mot} », "
                              f"domaine {syn['domaine']})",
-                "synonymes_confirmes_par_traduction": confirmes,
+                "regle_synonymes": "chaque synonyme partage une traduction française avec ce sens, "
+                                    "dans un de ses 2 premiers sens courants du Wiktionary",
                 "sens_en": f"Open English WordNet 2025, synset {sid}",
                 "sens_fr": f"Wiktionary via kaikki.org, sens « {sens_wk['gloss']} » ({sens_wk['id']}) ; "
                            f"traductions partagées avec un synonyme : {', '.join(sorted(fr_confirmes))}",

@@ -1,0 +1,17 @@
+{
+  "relu_le": "2026-12-04",
+  "criteres": "même sens partout (synonymes, traduction, phrase) ; mot du quotidien ; pièges crédibles",
+  "garder": ["syn-001-02", "syn-001-14", "syn-001-05", "syn-001-03", "syn-001-06"],
+  "rejets": {
+    "syn-001-01": "awful : bon sens, mais le piège « continent » est un adjectif rare (« qui se retient ») qu'on prend pour le nom ; « immonde » est trop fort comme traduction.",
+    "syn-001-04": "terrible : sens « qui fait peur », phrase littéraire (« un terrible destin »), « dire » est soutenu.",
+    "syn-001-07": "entire : « full » veut d'abord dire « plein » (faux ami) ; pièges sans rapport (conservative, evil).",
+    "syn-001-08": "pitch : « sky » comme verbe est bizarre ; « pitch » (lancer) est peu courant hors sport.",
+    "syn-001-09": "physician : mot soutenu (au quotidien on dit « doctor ») ; « doc » est familier.",
+    "syn-001-10": "famous : « noted » et « notable » veulent dire « remarquable », pas « célèbre » ; pièges trop faciles (blue).",
+    "syn-001-11": "improve : « better » (verbe) et « amend » (modifier un texte de loi) sont peu naturels.",
+    "syn-001-12": "source : doublon de « origin » (même sens WordNet, mêmes synonymes).",
+    "syn-001-13": "apparent : bonne fiche, mais « manifest » est soutenu et « plain » veut d'abord dire « simple ». En réserve.",
+    "syn-001-15": "intention : bonne fiche, mais le piège « mathematics » est absurde et « intent » est soutenu. En réserve."
+  }
+}
