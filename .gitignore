@@ -1,2 +1,5 @@
 # Gros fichiers téléchargés (sources brutes) : ne jamais envoyer sur GitHub
 sources-brutes/
+
+# Fichiers fabriqués automatiquement par Python
+__pycache__/
