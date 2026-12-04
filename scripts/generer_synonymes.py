@@ -53,7 +53,8 @@ ZIPF_MIN, ZIPF_MAX = 3.0, 5.5
 ZIPF_SYNONYME_MIN = 3.5         # un synonyme doit lui aussi être fréquent
 ECART_ZIPF_PIEGE = 0.5          # un piège a une fréquence proche de celle du mot
 MOTS_MAX_PHRASE = 12            # longueur maximale de la phrase d'exemple
-SENS_WORDNET_MAX = 2            # on regarde les 2 sens les plus courants du mot
+SENS_WORDNET_MAX = 1            # on ne prend que le sens le plus courant du mot
+SENS_SYNONYME_MAX = 2           # ce sens doit être un des 2 premiers sens du synonyme
 
 
 def difficulte(zipf):
@@ -306,10 +307,13 @@ MOTS_VIDES = set("a an the of to in on for with by or and as at from that which 
                  "very more most not without into out up its it this having have make".split())
 
 
-def mots_pleins(texte):
+def mots_pleins(texte, sauf=""):
     """Mots importants d'une définition, réduits à leurs 5 premières lettres
-    (pour que 'evaluate' et 'evaluation' se ressemblent)."""
-    return {m[:5] for m in re.findall(r"[a-z]+", texte.lower()) if m not in MOTS_VIDES and len(m) > 2}
+    (pour que 'evaluate' et 'evaluation' se ressemblent).
+    Le mot étudié lui-même ('sauf') ne compte pas : 'earth' dans la définition
+    de 'earth' ne prouve rien."""
+    return {m[:5] for m in re.findall(r"[a-z]+", texte.lower())
+            if m not in MOTS_VIDES and len(m) > 2 and m[:5] != sauf[:5]}
 
 
 def trouver_sens_commun(kaikki, mot, cat, synonymes, definition_wn):
@@ -318,12 +322,12 @@ def trouver_sens_commun(kaikki, mot, cat, synonymes, definition_wn):
       b) au moins un synonyme a, dans UN de ses sens, une traduction française
          identique à une traduction de ce sens-là (et pas de n'importe quel sens).
     Renvoie (sens, synonymes_confirmes, traductions_confirmees) ou None."""
-    def_wn = mots_pleins(definition_wn)
+    def_wn = mots_pleins(definition_wn, sauf=mot)
     meilleur = None
     for s in sens_utilisables(kaikki, mot, cat):
         if not s["fr"]:
             continue
-        commun_def = mots_pleins(s["gloss"]) & def_wn
+        commun_def = mots_pleins(s["gloss"], sauf=mot) & def_wn
         if not commun_def:
             continue
         fr_mot = {x.lower() for x in s["fr"]}
@@ -475,9 +479,12 @@ def construire_fiche(mot, cat, lot, sens_par_mot, synsets, kaikki, phrases_du_mo
             derniere_raison = "sens dans un domaine hors quotidien (WordNet)"
             continue
 
-        # a. WordNet : synonymes du MÊME sens, fréquents, du registre courant
+        # a. WordNet : synonymes du MÊME sens, fréquents, du registre courant.
+        #    Ce sens doit être un des 2 premiers sens du synonyme : sinon c'est un
+        #    "faux ami" (ex. 'cry' veut d'abord dire "pleurer", pas "crier").
         synonymes = [m for m in syn["membres"]
                      if m != mot and MOT_SIMPLE.match(m)
+                     and sid in sens_par_mot.get(m, {}).get(cat, [])[:SENS_SYNONYME_MAX]
                      and zipf_frequency(m, "en") >= ZIPF_SYNONYME_MIN
                      and est_lemme(kaikki, m, cat)
                      and sens_utilisables(kaikki, m, cat)]

@@ -1,0 +1,228 @@
+{
+  "rubrique": "synonymes",
+  "lot": 1,
+  "genere_le": "2026-12-04",
+  "licences": {
+    "Open English WordNet": "CC BY 4.0",
+    "Wiktionary (kaikki.org)": "CC BY-SA 4.0",
+    "Tatoeba": "CC BY 2.0 FR",
+    "wordfreq": "données CC BY-SA 4.0",
+    "note": "Ce fichier contient des données CC BY-SA 4.0 : il doit rester sous cette licence. Voir SOURCES.md."
+  },
+  "relecture": "5 fiches gardées sur 15 candidates (voir data/relecture/synonymes-lot-001.json)",
+  "fiches": [
+    {
+      "mot": "appear",
+      "categorie": "verbe",
+      "synonymes": [
+        "look",
+        "seem"
+      ],
+      "sens_en": "give a certain impression of being something or having a certain aspect",
+      "sens_fr": [
+        "sembler",
+        "paraître"
+      ],
+      "exemple": {
+        "en": "Tom tried to appear calm.",
+        "fr": "Tom chercha à paraître calme.",
+        "auteur_en": "CK",
+        "auteur_fr": "Whidou",
+        "id_en": 3422099,
+        "id_fr": 8540621
+      },
+      "pieges": [
+        "hear",
+        "hurt",
+        "reflect"
+      ],
+      "difficulte": 1,
+      "frequence_zipf": 4.85,
+      "sources": {
+        "mot": "Tatoeba (rang 940 des mots fréquents dans les phrases courtes) ; wordfreq 3.1.1 : zipf 4.85",
+        "synonymes": "Open English WordNet 2025, synset 02137900-v (1e sens de « appear », domaine verb.perception)",
+        "synonymes_confirmes_par_traduction": [
+          "look",
+          "seem"
+        ],
+        "sens_en": "Open English WordNet 2025, synset 02137900-v",
+        "sens_fr": "Wiktionary via kaikki.org, sens « To seem; to have a certain semblance; to look. » (en-appear-en-verb-L0LU1pCq) ; traductions partagées avec un synonyme : paraître, sembler",
+        "exemple": "Tatoeba #3422099 (CK) / #8540621 (Whidou)",
+        "pieges": "vivier Tatoeba + wordfreq (fréquence proche) + Open English WordNet (même domaine verb.perception, hors synonymes et sens proches)",
+        "difficulte": "wordfreq : zipf 4.85"
+      },
+      "id": "syn-001-01",
+      "id_candidat": "syn-001-02"
+    },
+    {
+      "mot": "guess",
+      "categorie": "verbe",
+      "synonymes": [
+        "imagine",
+        "suppose",
+        "think"
+      ],
+      "sens_en": "expect, believe, or suppose",
+      "sens_fr": [
+        "supposer",
+        "imaginer"
+      ],
+      "exemple": {
+        "en": "I guess you are right.",
+        "fr": "Je suppose que tu as raison.",
+        "auteur_en": "CC",
+        "auteur_fr": "sacredceltic",
+        "id_en": 17795,
+        "id_fr": 571192
+      },
+      "pieges": [
+        "catch",
+        "choose",
+        "understand"
+      ],
+      "difficulte": 1,
+      "frequence_zipf": 5.17,
+      "sources": {
+        "mot": "Tatoeba (rang 190 des mots fréquents dans les phrases courtes) ; wordfreq 3.1.1 : zipf 5.17",
+        "synonymes": "Open English WordNet 2025, synset 00633399-v (1e sens de « guess », domaine verb.cognition)",
+        "synonymes_confirmes_par_traduction": [
+          "suppose",
+          "imagine"
+        ],
+        "sens_en": "Open English WordNet 2025, synset 00633399-v",
+        "sens_fr": "Wiktionary via kaikki.org, sens « To suppose, to imagine (introducing a proposition of uncertain plausibility). » (en-guess-en-verb-7~Lsk4ox) ; traductions partagées avec un synonyme : imaginer, supposer",
+        "exemple": "Tatoeba #17795 (CC) / #571192 (sacredceltic)",
+        "pieges": "vivier Tatoeba + wordfreq (fréquence proche) + Open English WordNet (même domaine verb.cognition, hors synonymes et sens proches)",
+        "difficulte": "wordfreq : zipf 5.17"
+      },
+      "id": "syn-001-02",
+      "id_candidat": "syn-001-14"
+    },
+    {
+      "mot": "begin",
+      "categorie": "verbe",
+      "synonymes": [
+        "start",
+        "commence"
+      ],
+      "sens_en": "take the first step or steps in carrying out an action",
+      "sens_fr": [
+        "commencer",
+        "démarrer",
+        "se mettre"
+      ],
+      "exemple": {
+        "en": "What time does school begin?",
+        "fr": "À quelle heure commence l'école ?",
+        "auteur_en": "CK",
+        "auteur_fr": "sacredceltic",
+        "id_en": 21531,
+        "id_fr": 1342232
+      },
+      "pieges": [
+        "affect",
+        "delay",
+        "repair"
+      ],
+      "difficulte": 1,
+      "frequence_zipf": 4.84,
+      "sources": {
+        "mot": "Tatoeba (rang 445 des mots fréquents dans les phrases courtes) ; wordfreq 3.1.1 : zipf 4.84",
+        "synonymes": "Open English WordNet 2025, synset 00346415-v (1e sens de « begin », domaine verb.change)",
+        "synonymes_confirmes_par_traduction": [
+          "start"
+        ],
+        "sens_en": "Open English WordNet 2025, synset 00346415-v",
+        "sens_fr": "Wiktionary via kaikki.org, sens « To start, to initiate or take the first step into something. » (en-begin-en-verb-MfjqQKxj) ; traductions partagées avec un synonyme : commencer",
+        "exemple": "Tatoeba #21531 (CK) / #1342232 (sacredceltic)",
+        "pieges": "vivier Tatoeba + wordfreq (fréquence proche) + Open English WordNet (même domaine verb.change, hors synonymes et sens proches)",
+        "difficulte": "wordfreq : zipf 4.84"
+      },
+      "id": "syn-001-03",
+      "id_candidat": "syn-001-05"
+    },
+    {
+      "mot": "origin",
+      "categorie": "nom",
+      "synonymes": [
+        "root",
+        "source"
+      ],
+      "sens_en": "the place where something begins, where it springs into being",
+      "sens_fr": [
+        "origine"
+      ],
+      "exemple": {
+        "en": "This word's origin is unknown.",
+        "fr": "L'origine de ce mot est inconnue.",
+        "auteur_en": "Hybrid",
+        "auteur_fr": "felix63",
+        "id_en": 4826310,
+        "id_fr": 6296532
+      },
+      "pieges": [
+        "campus",
+        "destination",
+        "jungle"
+      ],
+      "difficulte": 1,
+      "frequence_zipf": 4.55,
+      "sources": {
+        "mot": "Tatoeba (rang 1732 des mots fréquents dans les phrases courtes) ; wordfreq 3.1.1 : zipf 4.55",
+        "synonymes": "Open English WordNet 2025, synset 08524579-n (1e sens de « origin », domaine noun.location)",
+        "synonymes_confirmes_par_traduction": [
+          "root"
+        ],
+        "sens_en": "Open English WordNet 2025, synset 08524579-n",
+        "sens_fr": "Wiktionary via kaikki.org, sens « The beginning of something. » (en-origin-en-noun-2-v6OniZ) ; traductions partagées avec un synonyme : origine",
+        "exemple": "Tatoeba #4826310 (Hybrid) / #6296532 (felix63)",
+        "pieges": "vivier Tatoeba + wordfreq (fréquence proche) + Open English WordNet (même domaine noun.location, hors synonymes et sens proches)",
+        "difficulte": "wordfreq : zipf 4.55"
+      },
+      "id": "syn-001-04",
+      "id_candidat": "syn-001-03"
+    },
+    {
+      "mot": "cloth",
+      "categorie": "nom",
+      "synonymes": [
+        "fabric",
+        "textile"
+      ],
+      "sens_en": "artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers",
+      "sens_fr": [
+        "tissu",
+        "étoffe"
+      ],
+      "exemple": {
+        "en": "This cloth absorbs water well.",
+        "fr": "Ce tissu absorbe bien l'eau.",
+        "auteur_en": "ddnktr",
+        "auteur_fr": "Clavain",
+        "id_en": 57397,
+        "id_fr": 447098
+      },
+      "pieges": [
+        "cabinet",
+        "laboratory",
+        "violin"
+      ],
+      "difficulte": 2,
+      "frequence_zipf": 4.03,
+      "sources": {
+        "mot": "Tatoeba (rang 1504 des mots fréquents dans les phrases courtes) ; wordfreq 3.1.1 : zipf 4.03",
+        "synonymes": "Open English WordNet 2025, synset 03314753-n (1e sens de « cloth », domaine noun.artifact)",
+        "synonymes_confirmes_par_traduction": [
+          "fabric"
+        ],
+        "sens_en": "Open English WordNet 2025, synset 03314753-n",
+        "sens_fr": "Wiktionary via kaikki.org, sens « A fabric, usually made of woven, knitted, or felted fibres or filaments, such as used in dressing, decorating, cleaning or other practical use. Sometimes, woven fabric specifically. » (en-cloth-en-noun-en:Q5849500) ; traductions partagées avec un synonyme : tissu",
+        "exemple": "Tatoeba #57397 (ddnktr) / #447098 (Clavain)",
+        "pieges": "vivier Tatoeba + wordfreq (fréquence proche) + Open English WordNet (même domaine noun.artifact, hors synonymes et sens proches)",
+        "difficulte": "wordfreq : zipf 4.03"
+      },
+      "id": "syn-001-05",
+      "id_candidat": "syn-001-06"
+    }
+  ]
+}
