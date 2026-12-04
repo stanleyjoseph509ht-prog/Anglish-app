@@ -3,3 +3,6 @@ sources-brutes/
 
 # Fichiers fabriqués automatiquement par Python
 __pycache__/
+
+# Fiches candidates avant relecture (restent dans la session)
+data/candidats/
