@@ -27,3 +27,24 @@ Explique chaque étape en français, simplement, une étape à la fois.
 - Toujours noter la source de chaque élément et créditer les sources dans l'app.
 - Liens et licences détaillés : voir SOURCES.md.
 - Les gros fichiers téléchargés vont dans sources-brutes/ (listé dans .gitignore, jamais envoyé sur GitHub).
+
+## Objectif du contenu : anglais du quotidien
+- Mots et expressions utilisés dans la vie réelle : travail, courses, transports,
+  conversations, téléphone, messages, voyages, santé, maison
+- Éviter le vocabulaire littéraire, technique ou trop soutenu
+- Registre courant (ni argot, ni soutenu)
+- Le langage politique et diplomatique sera traité dans une autre app, pas ici
+
+## Style : jeu de conquête spatiale (identité originale, ne copier aucune app existante)
+- But : apprendre vite en restant concentré, grâce au jeu
+- Chaque rubrique est une planète : Synonia (synonymes), Antara (antonymes),
+  Verbos (conjugaison), Adverra (adverbes), Prepos (prépositions)
+- XP = carburant (bonus si réponse rapide)
+- Vies = 3 boucliers par mission, une erreur retire un bouclier
+- Série de jours = "jours en orbite"
+- Grades : Cadet → Pilote → Commandant → Amiral
+- Badges = médailles de mission
+- Chaque lot de 15 jours = une nouvelle mission avec écran de lancement
+- Couleurs : fond bleu nuit étoilé, accents orange et cyan
+- Sons courts et animations (bonne réponse, erreur, confettis de fin de mission)
+- Interface mobile d'abord, gros boutons faciles à toucher
