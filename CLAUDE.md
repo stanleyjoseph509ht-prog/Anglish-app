@@ -17,3 +17,11 @@ Explique chaque étape en français, simplement, une étape à la fois.
 ## Technique
 - HTML + CSS + JavaScript simples, fonctionne hors ligne sur téléphone
 - Pas de serveur, pas de frais
+
+## Sources du contenu
+- Règle : aucun contenu inventé. Tout vient de sources ouvertes et reconnues.
+- Open English WordNet : synonymes, antonymes (licence CC BY 4.0)
+- Wiktionary via kaikki.org : définitions, traductions FR, verbes, prépositions, adverbes (licence CC BY-SA 4.0)
+- Tatoeba : phrases d'exemple anglais-français (licence CC BY 2.0 FR)
+- wordfreq : fréquence des mots, pour garder l'anglais du quotidien (code Apache 2.0, données CC BY-SA 4.0)
+- Toujours noter la source de chaque élément et créditer les sources dans l'app.
