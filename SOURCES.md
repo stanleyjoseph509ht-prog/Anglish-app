@@ -1,0 +1,35 @@
+# Sources du contenu
+
+Tout le contenu de l'app vient des sources ouvertes ci-dessous. Rien n'est inventé.
+Les fichiers bruts téléchargés sont dans `sources-brutes/` (non envoyé sur GitHub).
+
+## Open English WordNet
+- Utilisé pour : synonymes, antonymes
+- Lien : https://github.com/globalwordnet/english-wordnet (site : https://en-word.net/)
+- Version : 2025 Edition (tag git `2025-edition`)
+- Licence : Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+  Dérivé de Princeton WordNet (licence WordNet, https://wordnet.princeton.edu/license-and-commercial-use)
+- Crédit : Open English WordNet, John P. McCrae et al. ; Princeton WordNet, Princeton University
+
+## Wiktionary (via kaikki.org / Wiktextract)
+- Utilisé pour : définitions, traductions en français, verbes, prépositions, adverbes
+- Lien : https://kaikki.org/dictionary/English/ (données extraites du Wiktionary anglais, https://en.wiktionary.org/)
+- Fichier : `kaikki.org-dictionary-English.jsonl.gz`
+- Licence : Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/
+  (le texte du Wiktionary est aussi sous licence GFDL)
+- Crédit : contributeurs du Wiktionary ; extraction Wiktextract par Tatu Ylonen (kaikki.org)
+- Obligation : le contenu tiré de cette source doit rester sous CC BY-SA 4.0
+
+## Tatoeba
+- Utilisé pour : phrases d'exemple anglais-français
+- Lien : https://tatoeba.org/ (téléchargements : https://downloads.tatoeba.org/exports/)
+- Fichiers : `eng_sentences_detailed.tsv.bz2`, `fra_sentences_detailed.tsv.bz2`, `eng-fra_links.tsv.bz2`
+- Licence : Creative Commons Attribution 2.0 France (CC BY 2.0 FR), https://creativecommons.org/licenses/by/2.0/fr/
+- Crédit : Tatoeba et l'auteur de chaque phrase (nom d'utilisateur indiqué dans les fichiers « detailed »)
+
+## wordfreq
+- Utilisé pour : fréquence des mots (garder l'anglais du quotidien)
+- Lien : https://github.com/rspeer/wordfreq (paquet Python : https://pypi.org/project/wordfreq/)
+- Version : 3.1.1
+- Licence : code sous Apache 2.0 ; données sous Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+- Crédit : Robyn Speer, wordfreq (données issues notamment de Google Books Ngrams, Wikipedia, OpenSubtitles et d'autres corpus)
