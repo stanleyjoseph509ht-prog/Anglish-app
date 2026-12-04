@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
 """
-Fabrique data/synonymes.json à partir des sources ouvertes (rien n'est inventé).
+Fabrique des fiches de SYNONYMES candidates à partir des sources ouvertes.
+Rien n'est inventé : le script ne fait que chercher, croiser et trier.
 
 Sources (voir SOURCES.md) :
-  - wordfreq           : fréquence des mots -> choix des mots, difficulté, pièges
-  - Open English WordNet : synonymes du même sens (même "synset")
-  - Wiktionary (kaikki)  : traduction française du bon sens
-  - Tatoeba              : phrase d'exemple anglais-français + auteurs
+  - Tatoeba              : choix des mots (les plus fréquents dans les phrases courtes)
+                           + phrase d'exemple anglais-français et ses auteurs
+  - wordfreq             : écarte les mots trop basiques ou trop rares, calcule la difficulté
+  - Open English WordNet : synonymes du même sens (même "synset"), domaine du mot
+  - Wiktionary (kaikki)  : traduction française du même sens
 
-Utilisation :
-  python3 scripts/generer_synonymes.py --lot 1 --nombre 5
+Étapes :
+  1. python3 scripts/generer_synonymes.py --lot 1 --nombre 15
+       -> data/candidats/synonymes-lot-001.json  (fiches candidates)
+  2. relecture humaine, décisions notées dans data/relecture/synonymes-lot-001.json
+  3. python3 scripts/selectionner_fiches.py --rubrique synonymes --lot 1
+       -> data/synonymes.json  (fiches gardées)
 """
 
 import argparse
@@ -26,7 +32,7 @@ import unicodedata
 from collections import Counter, defaultdict
 
 import yaml
-from wordfreq import top_n_list, zipf_frequency
+from wordfreq import zipf_frequency
 
 # ---------------------------------------------------------------------------
 # PARTIE 1 : réglages
@@ -37,24 +43,28 @@ WORDNET_DIR = os.path.join(BRUT, "open-english-wordnet", "src", "yaml")
 KAIKKI_GZ = os.path.join(BRUT, "kaikki", "kaikki.org-dictionary-English.jsonl.gz")
 TATOEBA_DIR = os.path.join(BRUT, "tatoeba")
 CACHE_KAIKKI = os.path.join(BRUT, "cache", "kaikki-resume-v2.json.gz")
-SORTIE = os.path.join(RACINE, "data", "synonymes.json")
+DOSSIER_CANDIDATS = os.path.join(RACINE, "data", "candidats")
 
-# Fréquence "Zipf" de wordfreq : 7 = mot ultra courant ("the"), 3 = mot rare.
-# "good" ~ 6.0, "big" ~ 5.6 : trop basiques. On garde le milieu (niveau B1-B2).
-ZIPF_MOT_MIN, ZIPF_MOT_MAX = 3.5, 5.0
-ZIPF_SYNONYME_MIN = 3.5   # un synonyme doit lui aussi être fréquent
-ECART_ZIPF_PIEGE = 0.5    # un piège a une fréquence proche de celle du mot
-MOTS_MAX_PHRASE = 12
+# Choix des mots : les plus fréquents dans les phrases COURTES de Tatoeba
+MOTS_MAX_PHRASE_COMPTAGE = 10   # phrases utilisées pour compter les mots
+TAILLE_VIVIER = 3000            # on garde les 3000 mots les plus fréquents (après filtres)
+# wordfreq ne sert qu'à écarter : trop basique (> 5,5) ou trop rare (< 3,0)
+ZIPF_MIN, ZIPF_MAX = 3.0, 5.5
+ZIPF_SYNONYME_MIN = 3.5         # un synonyme doit lui aussi être fréquent
+ECART_ZIPF_PIEGE = 0.5          # un piège a une fréquence proche de celle du mot
+MOTS_MAX_PHRASE = 12            # longueur maximale de la phrase d'exemple
+SENS_WORDNET_MAX = 2            # on regarde les 2 sens les plus courants du mot
 
-# Difficulté selon la fréquence du mot (plus le mot est fréquent, plus c'est facile)
+
 def difficulte(zipf):
+    """1 = mot très fréquent (facile) ... 3 = moins fréquent (difficile)."""
     if zipf >= 4.5:
         return 1
     if zipf >= 4.0:
         return 2
     return 3
 
-# Correspondance des catégories grammaticales entre les sources
+
 WN_VERS_CAT = {"a": "adjectif", "s": "adjectif", "v": "verbe", "n": "nom"}
 KAIKKI_VERS_CAT = {"adj": "adjectif", "verb": "verbe", "noun": "nom"}
 ORDRE_CATEGORIES = ["adjectif", "verbe", "nom"]   # on alterne les catégories
@@ -71,6 +81,10 @@ DOMAINES_EXCLUS = {"law", "medicine", "sciences", "natural-sciences", "biology",
                    "zoology", "anatomy", "pathology", "military", "nautical", "politics",
                    "government", "diplomacy", "religion", "finance", "economics", "philosophy",
                    "music", "sports", "geology", "astronomy", "engineering", "programming"}
+# Domaines WordNet éloignés de la vie quotidienne (sciences, abstractions, relations)
+DOMAINES_WORDNET_EXCLUS = {"noun.Tops", "noun.process", "noun.phenomenon", "noun.relation",
+                           "noun.shape", "noun.plant", "noun.animal", "noun.motive",
+                           "adj.pert"}
 
 
 def info(msg):
@@ -81,12 +95,9 @@ def info(msg):
 # PARTIE 2 : lire Open English WordNet
 # ---------------------------------------------------------------------------
 def charger_wordnet():
-    """Renvoie :
-    - sens_par_mot[mot][categorie] = liste des synsets, dans l'ordre de WordNet
-      (le 1er sens est le plus courant)
-    - synsets[id] = {definition, membres, categorie, liens}
-    """
-    info("WordNet : lecture des fichiers YAML (environ 1 minute)...")
+    """sens_par_mot[mot][categorie] = liste des synsets (le 1er est le plus courant)
+    synsets[id] = {definition, membres, categorie, domaine, liens}"""
+    info("WordNet : lecture des fichiers YAML...")
     Loader = getattr(yaml, "CLoader", yaml.SafeLoader)
     sens_par_mot = defaultdict(lambda: defaultdict(list))
     for chemin in sorted(glob.glob(os.path.join(WORDNET_DIR, "entries-*.yaml"))):
@@ -102,6 +113,7 @@ def charger_wordnet():
         nom = os.path.basename(chemin)
         if nom.startswith("entries-") or nom == "frames.yaml":
             continue
+        domaine = nom[:-len(".yaml")]          # ex. "noun.food", "verb.motion", "adj.all"
         with open(chemin, encoding="utf-8") as f:
             for sid, s in yaml.load(f, Loader=Loader).items():
                 liens = []
@@ -111,6 +123,7 @@ def charger_wordnet():
                     "definition": (s.get("definition") or [""])[0],
                     "membres": s.get("members", []),
                     "categorie": WN_VERS_CAT.get(s.get("partOfSpeech")),
+                    "domaine": domaine,
                     "liens": liens,
                 }
     info(f"  {len(sens_par_mot)} mots, {len(synsets)} synsets")
@@ -125,14 +138,20 @@ def categorie_principale(sens_par_mot, mot):
     return max(cats, key=lambda c: len(cats[c]))
 
 
+def domaine_principal(sens_par_mot, synsets, mot, cat):
+    """Domaine WordNet du sens le plus courant du mot."""
+    return synsets[sens_par_mot[mot][cat][0]]["domaine"]
+
+
 # ---------------------------------------------------------------------------
 # PARTIE 3 : lire le Wiktionary (kaikki), avec un résumé mis en cache
 # ---------------------------------------------------------------------------
 def charger_kaikki():
-    """Résumé : kaikki[mot][categorie] = {lemme, synonymes, sens:[{id, gloss, fr}]}.
+    """Résumé : kaikki[mot][categorie] = {lemme, synonymes, sens:[{id, gloss, fr, variante, hors_quotidien}]}.
     Le gros fichier (3,4 Go décompressé) n'est lu qu'une fois ; le résumé est
     gardé dans sources-brutes/cache/ pour les fois suivantes."""
     if os.path.exists(CACHE_KAIKKI) and os.path.getmtime(CACHE_KAIKKI) > os.path.getmtime(KAIKKI_GZ):
+        info("Wiktionary : lecture du résumé en cache...")
         with gzip.open(CACHE_KAIKKI, "rt", encoding="utf-8") as f:
             return json.load(f)
 
@@ -174,60 +193,35 @@ def charger_kaikki():
     return resume
 
 
+def sens_utilisables(kaikki, mot, cat):
+    """Les sens "normaux" : ni forme d'un autre mot, ni argot/soutenu/technique."""
+    return [s for s in kaikki.get(mot, {}).get(cat, {}).get("sens", [])
+            if not s["variante"] and not s["hors_quotidien"]]
+
+
 def est_lemme(kaikki, mot, cat):
     return kaikki.get(mot, {}).get(cat, {}).get("lemme", False)
 
 
-def est_quotidien(kaikki, mot, cat):
-    """Vrai si le mot a au moins un sens "normal" : ni variante, ni argot,
-    ni soutenu, ni technique (selon les étiquettes du Wiktionary)."""
-    return any(not s["variante"] and not s["hors_quotidien"]
-               for s in kaikki.get(mot, {}).get(cat, {}).get("sens", []))
-
-
-def traductions_fr(kaikki, mot, cat):
-    """Toutes les traductions françaises d'un mot (tous ses sens)."""
-    fr = set()
-    for s in kaikki.get(mot, {}).get(cat, {}).get("sens", []):
-        fr.update(x.lower() for x in s["fr"])
-    return fr
-
-
-MOTS_VIDES = set("a an the of to in on for with by or and as at from that which who is be "
-                 "being been something someone one's oneself".split())
-
-
-def mots_pleins(texte):
-    return {m for m in re.findall(r"[a-z]+", texte.lower()) if m not in MOTS_VIDES}
-
-
-def choisir_sens_fr(kaikki, mot, cat, synonymes, definition_wn):
-    """Trouve le sens du Wiktionary qui correspond au sens WordNet.
-    Preuve exigée : au moins une traduction française de ce sens est AUSSI une
-    traduction d'un des synonymes. Départage : mots communs avec la définition WordNet."""
-    fr_synonymes = {}
-    for syn in synonymes:
-        for x in traductions_fr(kaikki, syn, cat):
-            fr_synonymes.setdefault(x, set()).add(syn)
-    meilleur = None
-    for s in kaikki.get(mot, {}).get(cat, {}).get("sens", []):
-        if s["variante"] or s["hors_quotidien"] or not s["fr"]:
-            continue
-        communs = [x for x in s["fr"] if x.lower() in fr_synonymes]
-        if not communs:
-            continue
-        score = (len({y for x in communs for y in fr_synonymes[x.lower()]}),   # nb de synonymes d'accord
-                 len(mots_pleins(s["gloss"]) & mots_pleins(definition_wn)),
-                 len(communs))
-        if meilleur is None or score > meilleur[0]:
-            meilleur = (score, s, communs)
-    return meilleur
+def est_forme_flechie(kaikki, mot):
+    """Vrai si le mot est aussi une simple forme d'un autre mot
+    (ex. 'completed' = passé de 'complete', 'crossed' = passé de 'cross')."""
+    return any(not e.get("lemme", True) or any(s["variante"] for s in e.get("sens", []))
+               for e in kaikki.get(mot, {}).values())
 
 
 # ---------------------------------------------------------------------------
-# PARTIE 4 : lire Tatoeba (phrases anglaises courtes ayant une traduction française)
+# PARTIE 4 : lire Tatoeba
 # ---------------------------------------------------------------------------
-def charger_tatoeba(mots_utiles):
+def jetons(texte):
+    return re.findall(r"[A-Za-z']+", texte)
+
+
+def charger_tatoeba():
+    """Renvoie :
+    - compte : combien de fois chaque mot apparaît dans les phrases courtes (<= 10 mots)
+    - phrases : phrases anglaises (<= 12 mots, auteur connu) qui ont une traduction française
+    - liens, fr : liens anglais -> français, et phrases françaises (texte, auteur)"""
     info("Tatoeba : lecture des phrases...")
     liens = defaultdict(list)
     with bz2.open(os.path.join(TATOEBA_DIR, "eng-fra_links.tsv.bz2"), "rt", encoding="utf-8") as f:
@@ -235,27 +229,30 @@ def charger_tatoeba(mots_utiles):
             a, b = ligne.rstrip("\n").split("\t")
             liens[a].append(b)
 
-    phrases_par_mot = defaultdict(list)   # mot -> [(id, texte, auteur)]
+    compte = Counter()
+    phrases = []
     besoin_fr = set()
     with bz2.open(os.path.join(TATOEBA_DIR, "eng_sentences_detailed.tsv.bz2"), "rt", encoding="utf-8") as f:
         for ligne in f:
             p = ligne.rstrip("\n").split("\t")
-            if len(p) < 4 or p[0] not in liens:
+            if len(p) < 4:
                 continue
-            mots = re.findall(r"[A-Za-z']+", p[2])
-            if len(mots) > MOTS_MAX_PHRASE:
-                continue
-            for m in {m.lower() for m in mots} & mots_utiles:
-                phrases_par_mot[m].append((p[0], p[2], p[3]))
+            mots = jetons(p[2])
+            if len(mots) <= MOTS_MAX_PHRASE_COMPTAGE:
+                compte.update(m.lower() for m in mots)
+            # "\N" = auteur inconnu dans Tatoeba : on n'utilise pas ces phrases
+            if len(mots) <= MOTS_MAX_PHRASE and p[0] in liens and p[3] != "\\N":
+                phrases.append((p[0], p[2], p[3], {m.lower() for m in mots}))
                 besoin_fr.update(liens[p[0]])
 
     fr = {}
     with bz2.open(os.path.join(TATOEBA_DIR, "fra_sentences_detailed.tsv.bz2"), "rt", encoding="utf-8") as f:
         for ligne in f:
             p = ligne.rstrip("\n").split("\t")
-            if len(p) >= 4 and p[0] in besoin_fr:
+            if len(p) >= 4 and p[0] in besoin_fr and p[3] != "\\N":
                 fr[p[0]] = (p[2], p[3])
-    return liens, phrases_par_mot, fr
+    info(f"  {len(compte)} mots différents comptés, {len(phrases)} phrases utilisables")
+    return compte, phrases, liens, fr
 
 
 def sans_accents(t):
@@ -265,7 +262,7 @@ def sans_accents(t):
 def contient_traduction(phrase_fr, mots_fr):
     """Vrai si la phrase française contient une des traductions (au féminin/pluriel près)."""
     texte = sans_accents(phrase_fr)
-    jetons = re.findall(r"[a-z]+", texte)
+    js = re.findall(r"[a-z]+", texte)
     for m in mots_fr:
         m = sans_accents(m)
         if " " in m or "'" in m:
@@ -273,21 +270,24 @@ def contient_traduction(phrase_fr, mots_fr):
                 return True
         else:
             racine = m[:-1] if len(m) > 4 else m      # 'fache' trouve 'fachee', 'faches'
-            if any(j.startswith(racine) for j in jetons):
+            if any(j.startswith(racine) for j in js):
                 return True
     return False
 
 
-def choisir_phrase(mot, mots_fr, liens, phrases_par_mot, fr):
+def choisir_phrase(mot, mots_fr, phrases_du_mot, liens, fr):
     """Une phrase anglaise courte contenant le mot, dont la traduction française
     contient la traduction attendue (preuve que c'est le bon sens)."""
     candidats = []
-    for id_en, texte_en, auteur_en in phrases_par_mot.get(mot, []):
+    for id_en, texte_en, auteur_en in phrases_du_mot:
+        # pas de mot composé avec tiret (ex. 'apple-blossom')
+        if re.search(rf"(-{mot}\b|\b{mot}-)", texte_en, re.IGNORECASE):
+            continue
         for id_fr in liens[id_en]:
             if id_fr in fr and contient_traduction(fr[id_fr][0], mots_fr):
-                n = len(texte_en.split())
-                # on préfère 6 à 10 mots, puis la plus courte
-                candidats.append((0 if 6 <= n <= 10 else 1, n, int(id_en), id_en, texte_en, auteur_en, id_fr))
+                n = len(jetons(texte_en))
+                # on préfère 5 à 10 mots, puis la plus courte
+                candidats.append((0 if 5 <= n <= 10 else 1, n, int(id_en), id_en, texte_en, auteur_en, id_fr))
     if not candidats:
         return None
     _, _, _, id_en, texte_en, auteur_en, id_fr = min(candidats)
@@ -299,14 +299,61 @@ def choisir_phrase(mot, mots_fr, liens, phrases_par_mot, fr):
 
 
 # ---------------------------------------------------------------------------
-# PARTIE 5 : choisir les pièges (mauvaises réponses crédibles)
+# PARTIE 5 : retrouver le MÊME sens dans WordNet et dans le Wiktionary
+# ---------------------------------------------------------------------------
+MOTS_VIDES = set("a an the of to in on for with by or and as at from that which who is be "
+                 "being been something someone somebody one's oneself especially usually "
+                 "very more most not without into out up its it this having have make".split())
+
+
+def mots_pleins(texte):
+    """Mots importants d'une définition, réduits à leurs 5 premières lettres
+    (pour que 'evaluate' et 'evaluation' se ressemblent)."""
+    return {m[:5] for m in re.findall(r"[a-z]+", texte.lower()) if m not in MOTS_VIDES and len(m) > 2}
+
+
+def trouver_sens_commun(kaikki, mot, cat, synonymes, definition_wn):
+    """Cherche le sens du Wiktionary qui correspond au sens WordNet. Deux preuves exigées :
+      a) au moins un mot important en commun avec la définition WordNet ;
+      b) au moins un synonyme a, dans UN de ses sens, une traduction française
+         identique à une traduction de ce sens-là (et pas de n'importe quel sens).
+    Renvoie (sens, synonymes_confirmes, traductions_confirmees) ou None."""
+    def_wn = mots_pleins(definition_wn)
+    meilleur = None
+    for s in sens_utilisables(kaikki, mot, cat):
+        if not s["fr"]:
+            continue
+        commun_def = mots_pleins(s["gloss"]) & def_wn
+        if not commun_def:
+            continue
+        fr_mot = {x.lower() for x in s["fr"]}
+        confirmes, fr_confirmes = [], set()
+        for syn in synonymes:
+            for s_syn in sens_utilisables(kaikki, syn, cat):
+                communs = fr_mot & {x.lower() for x in s_syn["fr"]}
+                if communs:
+                    confirmes.append(syn)
+                    fr_confirmes |= communs
+                    break
+        if not confirmes:
+            continue
+        score = (len(confirmes), len(commun_def), len(fr_confirmes))
+        if meilleur is None or score > meilleur[0]:
+            meilleur = (score, s, confirmes, fr_confirmes)
+    if meilleur is None:
+        return None
+    return meilleur[1], meilleur[2], meilleur[3]
+
+
+# ---------------------------------------------------------------------------
+# PARTIE 6 : choisir les pièges (mauvaises réponses crédibles)
 # ---------------------------------------------------------------------------
 def mots_interdits(mots, sens_par_mot, synsets, kaikki, cat):
     """Tout ce qui est proche du sens : membres de tous les synsets des mots,
     synsets liés (similaires, plus général, plus précis), synonymes du Wiktionary."""
     interdits = set(mots)
     for m in mots:
-        for c, liste in sens_par_mot.get(m, {}).items():
+        for liste in sens_par_mot.get(m, {}).values():
             for sid in liste:
                 interdits.update(synsets[sid]["membres"])
                 for lie in synsets[sid]["liens"]:
@@ -316,49 +363,68 @@ def mots_interdits(mots, sens_par_mot, synsets, kaikki, cat):
     return {x.lower() for x in interdits}
 
 
-def choisir_pieges(mot, cat, zipf_mot, interdits, pool, rng):
-    proches = [m for m, z in pool[cat]
-               if abs(z - zipf_mot) <= ECART_ZIPF_PIEGE
+def choisir_pieges(zipf_mot, domaine, interdits, vivier_cat, rng):
+    """3 mots du quotidien (vivier Tatoeba), même catégorie, MÊME DOMAINE WordNet,
+    fréquence proche, qui ne sont ni des synonymes, ni des sens voisins,
+    ni de la même famille, ni des formes conjuguées."""
+    proches = [m for m, z, dom in vivier_cat
+               if dom == domaine
+               and abs(z - zipf_mot) <= ECART_ZIPF_PIEGE
                and m not in interdits
-               and not any(m[:5] == x[:5] for x in interdits if len(x) >= 5)]   # pas de mot de la même famille
+               and not any(m[:5] == x[:5] for x in interdits if len(x) >= 5)]
     if len(proches) < 3:
         return None
     return sorted(rng.sample(proches, 3))
 
 
 # ---------------------------------------------------------------------------
-# PARTIE 6 : programme principal
+# PARTIE 7 : programme principal
 # ---------------------------------------------------------------------------
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--lot", type=int, default=1)
-    parser.add_argument("--nombre", type=int, default=50)
+    parser.add_argument("--nombre", type=int, default=15, help="nombre de fiches candidates")
     args = parser.parse_args()
 
     sens_par_mot, synsets = charger_wordnet()
     kaikki = charger_kaikki()
+    compte, phrases, liens, fr = charger_tatoeba()
 
-    # 6a. Liste des mots fréquents (wordfreq), classés par catégorie principale
-    pool = defaultdict(list)          # categorie -> [(mot, zipf)] : sert aussi pour les pièges
-    candidats = defaultdict(list)     # categorie -> [mot] dans la bonne plage de fréquence
-    for mot in top_n_list("en", 40000):
+    # 7a. Le vivier : mots les plus fréquents dans les phrases courtes de Tatoeba,
+    #     filtrés (catégorie, vrai mot de base, registre courant, fréquence wordfreq)
+    vivier = defaultdict(list)    # categorie -> [(mot, zipf, domaine)]
+    rangs = {}
+    for mot, _ in compte.most_common():
+        if sum(len(v) for v in vivier.values()) >= TAILLE_VIVIER:
+            break
         if not MOT_SIMPLE.match(mot):
             continue
-        cat = categorie_principale(sens_par_mot, mot)
-        if cat is None or not est_lemme(kaikki, mot, cat) or not est_quotidien(kaikki, mot, cat):
-            continue
         z = zipf_frequency(mot, "en")
-        if z >= ZIPF_SYNONYME_MIN:
-            pool[cat].append((mot, z))
-        if ZIPF_MOT_MIN <= z <= ZIPF_MOT_MAX:
-            candidats[cat].append(mot)
+        if not ZIPF_MIN <= z <= ZIPF_MAX:
+            continue
+        cat = categorie_principale(sens_par_mot, mot)
+        if cat is None or not est_lemme(kaikki, mot, cat) or est_forme_flechie(kaikki, mot):
+            continue
+        if not sens_utilisables(kaikki, mot, cat):
+            continue
+        dom = domaine_principal(sens_par_mot, synsets, mot, cat)
+        if dom in DOMAINES_WORDNET_EXCLUS:
+            continue
+        vivier[cat].append((mot, z, dom))
+        rangs[mot] = len(rangs) + 1
+    info("Vivier : " + ", ".join(f"{len(vivier[c])} {c}s" for c in ORDRE_CATEGORIES))
 
-    mots_utiles = {m for c in candidats.values() for m in c}
-    liens, phrases_par_mot, fr = charger_tatoeba(mots_utiles)
+    # Index des phrases d'exemple, seulement pour les mots du vivier
+    phrases_par_mot = defaultdict(list)
+    for id_en, texte, auteur, mots in phrases:
+        for m in mots & rangs.keys():
+            phrases_par_mot[m].append((id_en, texte, auteur))
 
+    # Ordre d'essai des mots : mélangé, différent pour chaque lot
+    candidats = {c: [m for m, _, _ in vivier[c]] for c in ORDRE_CATEGORIES}
     rng_ordre = random.Random(f"lot-{args.lot}")
-    for cat in candidats:
-        rng_ordre.shuffle(candidats[cat])
+    for c in candidats:
+        rng_ordre.shuffle(candidats[c])
 
     fiches, rejets = [], Counter()
     curseurs = {c: 0 for c in ORDRE_CATEGORIES}
@@ -371,88 +437,107 @@ def main():
         mot = candidats[cat][curseurs[cat]]
         curseurs[cat] += 1
 
-        # 6b. WordNet : 1er sens (le plus courant) et ses synonymes fréquents
-        sid = sens_par_mot[mot][cat][0]
+        fiche, raison = construire_fiche(mot, cat, args.lot, sens_par_mot, synsets, kaikki,
+                                         phrases_par_mot[mot], liens, fr, vivier[cat], rangs)
+        if not fiche:
+            rejets[raison] += 1
+            continue
+        fiche["id"] = f"syn-{args.lot:03d}-{len(fiches) + 1:02d}"
+        fiches.append(fiche)
+        info(f"  candidate {len(fiches)} : {mot}")
+        tour += 1
+
+    os.makedirs(DOSSIER_CANDIDATS, exist_ok=True)
+    sortie = os.path.join(DOSSIER_CANDIDATS, f"synonymes-lot-{args.lot:03d}.json")
+    resultat = {
+        "rubrique": "synonymes",
+        "lot": args.lot,
+        "genere_le": datetime.date.today().isoformat(),
+        "statut": "candidates, à relire",
+        "fiches": fiches,
+    }
+    with open(sortie, "w", encoding="utf-8") as f:
+        json.dump(resultat, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+    info(f"\n{len(fiches)} fiches candidates écrites dans {os.path.relpath(sortie, RACINE)}")
+    info("Mots écartés automatiquement :")
+    for raison, n in rejets.most_common():
+        info(f"  {n:4d}  {raison}")
+
+
+def construire_fiche(mot, cat, lot, sens_par_mot, synsets, kaikki, phrases_du_mot, liens, fr, vivier_cat, rangs):
+    """Essaie de fabriquer une fiche pour ce mot. Renvoie (fiche, None) ou (None, raison du rejet)."""
+    derniere_raison = "aucun sens WordNet"
+    for num_sens, sid in enumerate(sens_par_mot[mot][cat][:SENS_WORDNET_MAX], 1):
         syn = synsets[sid]
+        if syn["domaine"] in DOMAINES_WORDNET_EXCLUS:
+            derniere_raison = "sens dans un domaine hors quotidien (WordNet)"
+            continue
+
+        # a. WordNet : synonymes du MÊME sens, fréquents, du registre courant
         synonymes = [m for m in syn["membres"]
                      if m != mot and MOT_SIMPLE.match(m)
                      and zipf_frequency(m, "en") >= ZIPF_SYNONYME_MIN
                      and est_lemme(kaikki, m, cat)
-                     and est_quotidien(kaikki, m, cat)]
-        synonymes = sorted(synonymes, key=lambda m: -zipf_frequency(m, "en"))[:3]
+                     and sens_utilisables(kaikki, m, cat)]
         if len(synonymes) < 2:
-            rejets["moins de 2 synonymes fréquents (WordNet)"] += 1
+            derniere_raison = "moins de 2 synonymes fréquents (WordNet)"
             continue
 
-        # 6c. Wiktionary : le sens français qui correspond
-        trouve = choisir_sens_fr(kaikki, mot, cat, synonymes, syn["definition"])
+        # b. Wiktionary : même sens, confirmé par la définition ET par un synonyme
+        trouve = trouver_sens_commun(kaikki, mot, cat, synonymes, syn["definition"])
         if not trouve:
-            rejets["pas de traduction FR confirmée par un synonyme (Wiktionary)"] += 1
+            derniere_raison = "sens non confirmé dans le Wiktionary"
             continue
-        _, sens_wk, fr_confirmes = trouve
+        sens_wk, confirmes, fr_confirmes = trouve
 
-        # 6d. Tatoeba : phrase d'exemple
-        exemple = choisir_phrase(mot, sens_wk["fr"], liens, phrases_par_mot, fr)
+        # synonymes confirmés d'abord, puis les autres ; 2 ou 3 au total
+        autres = sorted((m for m in synonymes if m not in confirmes), key=lambda m: -zipf_frequency(m, "en"))
+        synonymes = (sorted(confirmes, key=lambda m: -zipf_frequency(m, "en")) + autres)[:3]
+
+        # c. Tatoeba : phrase d'exemple dont la traduction contient la traduction attendue
+        exemple = choisir_phrase(mot, sens_wk["fr"], phrases_du_mot, liens, fr)
         if not exemple:
-            rejets["pas de phrase Tatoeba courte avec la bonne traduction"] += 1
+            derniere_raison = "pas de phrase Tatoeba avec la bonne traduction"
             continue
 
-        # 6e. Pièges
+        # d. Pièges
         z = zipf_frequency(mot, "en")
         interdits = mots_interdits([mot] + synonymes, sens_par_mot, synsets, kaikki, cat)
-        pieges = choisir_pieges(mot, cat, z, interdits, pool, random.Random(f"lot-{args.lot}-{mot}"))
+        pieges = choisir_pieges(z, syn["domaine"], interdits, vivier_cat, random.Random(f"lot-{lot}-{mot}"))
         if not pieges:
-            rejets["pas assez de pièges"] += 1
+            derniere_raison = "pas assez de pièges du même domaine"
             continue
 
-        fiches.append({
-            "id": f"syn-{args.lot:03d}-{len(fiches) + 1:02d}",
+        sens_fr = sorted(sens_wk["fr"], key=lambda x: x.lower() not in fr_confirmes)[:4]
+        return {
             "mot": mot,
             "categorie": cat,
             "synonymes": synonymes,
             "sens_en": syn["definition"],
-            "sens_fr": sens_wk["fr"][:4],
+            "sens_fr": sens_fr,
             "exemple": exemple,
             "pieges": pieges,
             "difficulte": difficulte(z),
             "frequence_zipf": round(z, 2),
             "sources": {
-                "mot": "wordfreq 3.1.1 (fréquence)",
-                "synonymes": f"Open English WordNet 2025, synset {sid} (1er sens de « {mot} »)",
+                "mot": f"Tatoeba (rang {rangs[mot]} des mots fréquents dans les phrases courtes) ; "
+                       f"wordfreq 3.1.1 : zipf {z:.2f}",
+                "synonymes": f"Open English WordNet 2025, synset {sid} ({num_sens}e sens de « {mot} », "
+                             f"domaine {syn['domaine']})",
+                "synonymes_confirmes_par_traduction": confirmes,
                 "sens_en": f"Open English WordNet 2025, synset {sid}",
-                "sens_fr": (f"Wiktionary via kaikki.org, sens « {sens_wk['gloss']} » ({sens_wk['id']}) ; "
-                            f"confirmé par : {', '.join(fr_confirmes)} (aussi traduction d'un synonyme)"),
-                "exemple": (f"Tatoeba #{exemple['id_en']} ({exemple['auteur_en']}) / "
-                            f"#{exemple['id_fr']} ({exemple['auteur_fr']})"),
-                "pieges": "wordfreq (fréquence proche) + Open English WordNet (même catégorie, hors synonymes et sens proches)",
+                "sens_fr": f"Wiktionary via kaikki.org, sens « {sens_wk['gloss']} » ({sens_wk['id']}) ; "
+                           f"traductions partagées avec un synonyme : {', '.join(sorted(fr_confirmes))}",
+                "exemple": f"Tatoeba #{exemple['id_en']} ({exemple['auteur_en']}) / "
+                           f"#{exemple['id_fr']} ({exemple['auteur_fr']})",
+                "pieges": f"vivier Tatoeba + wordfreq (fréquence proche) + Open English WordNet "
+                          f"(même domaine {syn['domaine']}, hors synonymes et sens proches)",
                 "difficulte": f"wordfreq : zipf {z:.2f}",
             },
-        })
-        info(f"  fiche {len(fiches)} : {mot}")
-        tour += 1
-
-    os.makedirs(os.path.dirname(SORTIE), exist_ok=True)
-    resultat = {
-        "rubrique": "synonymes",
-        "lot": args.lot,
-        "genere_le": datetime.date.today().isoformat(),
-        "licences": {
-            "Open English WordNet": "CC BY 4.0",
-            "Wiktionary (kaikki.org)": "CC BY-SA 4.0",
-            "Tatoeba": "CC BY 2.0 FR",
-            "wordfreq": "données CC BY-SA 4.0",
-            "note": "Ce fichier contient des données CC BY-SA 4.0 : il doit rester sous cette licence. Voir SOURCES.md.",
-        },
-        "fiches": fiches,
-    }
-    with open(SORTIE, "w", encoding="utf-8") as f:
-        json.dump(resultat, f, ensure_ascii=False, indent=2)
-        f.write("\n")
-
-    info(f"\n{len(fiches)} fiches écrites dans {os.path.relpath(SORTIE, RACINE)}")
-    info("Mots écartés :")
-    for raison, n in rejets.most_common():
-        info(f"  {n:4d}  {raison}")
+        }, None
+    return None, derniere_raison
 
 
 if __name__ == "__main__":
