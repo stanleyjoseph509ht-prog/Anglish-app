@@ -16,10 +16,10 @@ const Micro = (() => {
       "ou Google Chrome.",
     "non-securise": "Le micro ne marche que si l'adresse de l'app commence par https:// " +
       "(ou http://localhost sur l'ordinateur). Ici l'adresse est en http:// : " +
-      "l'écoute 🔊 marche, mais pas le micro. Voir le README, partie « Sur iPhone ».",
+      "l'écoute marche, mais pas le micro. Voir le README, partie « Sur iPhone ».",
     "not-allowed": "L'accès au micro est refusé. Sur iPhone : touche « aA » dans la barre d'adresse › " +
       "Réglages du site web › Micro › Autoriser (ou Réglages › Safari › Micro). Sur ordinateur : clique " +
-      "sur l'icône à gauche de l'adresse (🔒 ou ⓘ) et autorise le micro. Puis réessaie.",
+      "sur l'icône à gauche de l'adresse (cadenas ou « i ») et autorise le micro. Puis réessaie.",
     "service-not-allowed": "La reconnaissance vocale est bloquée. Sur iPhone : Réglages › Général › " +
       "Clavier › Activer la dictée. Sur Mac : Réglages Système › Clavier › Dictée. Sinon, essaie avec Chrome.",
     "audio-capture": "Aucun micro détecté. Branche un micro ou vérifie Réglages Système › Son › Entrée.",
@@ -189,9 +189,9 @@ const Micro = (() => {
       choixQuoi.append(b);
     }
 
-    const boutonParler = bouton("🎤 À toi !", "bouton bouton-micro", parler);
-    const precedent = bouton("◀ Précédent", "bouton", () => { position = (position - 1 + elements.length) % elements.length; montrer(); });
-    const suivant = bouton("Suivant ▶", "bouton", () => { position = (position + 1) % elements.length; montrer(); });
+    const boutonParler = boutonMicro("À toi !", "bouton-micro", parler);
+    const precedent = bouton([icone("chevron-left"), "Précédent"], "bouton", () => { position = (position - 1 + elements.length) % elements.length; montrer(); });
+    const suivant = bouton(["Suivant", icone("chevron-right")], "bouton", () => { position = (position + 1) % elements.length; montrer(); });
     const navigation = el("div", "navigation");
     navigation.append(precedent, suivant);
 
@@ -206,8 +206,8 @@ const Micro = (() => {
       ligne.append(phrase);
       const actions = el("div", "actions-ecoute");
       actions.append(
-        bouton("🔊 Écouter", "bouton", () => Voix.dire(texte, phrase)),
-        bouton("🐢 Lentement", "bouton", () => Voix.dire(texte, phrase, 0.7)),
+        bouton([haut_parleur(), "Écouter"], "bouton", () => Voix.dire(texte, phrase)),
+        bouton([icone("turtle"), "Lentement"], "bouton", () => Voix.dire(texte, phrase, 0.7)),
       );
       zoneCarte.replaceChildren(ligne, el("p", "traduction-repete", traductionAPratiquer(element, quoi)), actions,
         Enregistreur.controles(texte)); // s'enregistrer et se réécouter, en plus de « À toi ! »
@@ -218,17 +218,19 @@ const Micro = (() => {
       const element = elements[position];
       const texte = texteAPratiquer(element, quoi);
       boutonParler.disabled = true;
-      boutonParler.textContent = "🎙️ Je t'écoute…";
+      boutonParler.classList.add("actif");
+      boutonParler.texte("Je t'écoute…");
       zoneResultat.replaceChildren(el("p", "aide", "Parle maintenant…"));
       try {
         const entendus = await ecouter();
         const resultat = comparer(texte, entendus);
         montrerResultat(resultat, element);
       } catch (erreur) {
-        zoneResultat.replaceChildren(el("p", "erreur-micro", "⚠️ " + erreur.message));
+        zoneResultat.replaceChildren(el("p", "erreur-micro", [icone("triangle-alert"), erreur.message]));
       } finally {
         boutonParler.disabled = false;
-        boutonParler.textContent = "🎤 À toi !";
+        boutonParler.classList.remove("actif");
+        boutonParler.texte("À toi !");
       }
     }
 
@@ -247,16 +249,16 @@ const Micro = (() => {
       }
       const rates = resultat.mots.filter((m) => m.compte && !m.ok).map((m) => m.texte.replace(/[^\w'’-]/g, ""));
       if (resultat.score >= 90) feliciter(resultat.score === 100 ? "Perfect!" : "Great!");
-      const appreciation = resultat.score === 100 ? "🎉 Parfait !" : resultat.score >= 70 ? "👍 Presque !" : "💪 Encore un essai ?";
+      const appreciation = resultat.score === 100 ? "Parfait !" : resultat.score >= 70 ? "Presque !" : "Encore un essai ?";
       zoneResultat.replaceChildren(
-        el("p", "score-repete", `${appreciation} ${resultat.score} %`),
+        el("p", "score-repete", [ampoule(resultat.score >= 90), `${appreciation} ${resultat.score} %`]),
         ligneMots,
         el("p", "entendu", `J'ai entendu : « ${resultat.entendu} »`),
       );
       if (rates.length) {
         zoneResultat.append(
           el("p", "aide", "Clique sur un mot rouge pour l'écouter."),
-          bouton("🔊 Écouter les mots ratés", "bouton", () => Voix.dire(rates.join(", "), null, 0.7)),
+          bouton([haut_parleur(), "Écouter les mots ratés"], "bouton", () => Voix.dire(rates.join(", "), null, 0.7)),
         );
       }
       if (typeof Progression !== "undefined") {
@@ -267,14 +269,14 @@ const Micro = (() => {
     const entete = el("header", "entete niveau-" + niveauId);
     entete.append(
       lienRetour(`#/${niveauId}/${section.id}`, section.titre),
-      el("h1", "titre", "🎤 Répète après moi"),
+      el("h1", "titre", "Répète après moi"),
       compteur,
     );
     const contenu = [entete, choixQuoi, zoneCarte, boutonParler, zoneResultat, navigation];
     if (!disponible()) {
       boutonParler.disabled = true;
-      contenu.splice(2, 0, el("p", "erreur-micro", "⚠️ " + raisonIndisponible() +
-        " Tu peux quand même écouter les phrases et les répéter seul(e)."));
+      contenu.splice(2, 0, el("p", "erreur-micro", [icone("triangle-alert"), raisonIndisponible() +
+        " Tu peux quand même écouter les phrases et les répéter seul(e)."]));
     }
     montrer();
     return contenu;

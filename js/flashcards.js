@@ -24,7 +24,7 @@ const Flashcards = (() => {
     function montrer() {
       if (position >= paquet.length) return fin();
       const element = paquet[position];
-      compteur.textContent = `Carte ${position + 1} / ${paquet.length} · ✅ ${sus} · 🔁 ${aRevoir}`;
+      compteur.textContent = `Carte ${position + 1} / ${paquet.length} · ${sus} sue${sus > 1 ? "s" : ""} · ${aRevoir} à revoir`;
       avancement.replaceChildren(barreAvancement(position, paquet.length));
 
       // La carte a deux faces ; la classe « retournee » la fait pivoter (voir style.css).
@@ -35,8 +35,8 @@ const Flashcards = (() => {
 
       const recto = el("div", "face recto");
       recto.append(
-        el("span", "face-icone", "🇫🇷"),
-        el("p", "face-consigne", "Dis-le en anglais à voix haute 🗣️"),
+        el("span", "face-langue", "FR"),
+        el("p", "face-consigne", "Dis-le en anglais à voix haute"),
         el("p", "face-texte", element.fr),
         el("p", "face-aide", "Touche la carte pour la retourner"),
       );
@@ -45,22 +45,22 @@ const Flashcards = (() => {
       const anglais = el("p", "face-texte", texteAnglais(element));
       const ligne = el("div", "ligne-ecoute");
       ligne.append(anglais, Voix.bouton(texteAnglais(element), anglais));
-      verso.append(el("span", "face-icone", "🇬🇧"), el("p", "face-consigne", element.temps ? "En anglais · " + element.temps : "En anglais"), ligne);
+      verso.append(el("span", "face-langue", "EN"), el("p", "face-consigne", element.temps ? "En anglais · " + element.temps : "En anglais"), ligne);
       if (element.exemple_en) {
         const exemple = el("p", "face-exemple", element.exemple_en);
         const ligneExemple = el("div", "ligne-ecoute");
         ligneExemple.append(exemple, Voix.bouton(element.exemple_en, exemple));
         verso.append(ligneExemple);
       }
-      if (element.note) verso.append(el("p", "face-note", "💡 " + element.note));
+      if (element.note) verso.append(el("p", "face-note", [icone("lightbulb"), element.note]));
 
       carte.append(recto, verso);
 
       const reponses = el("div", "reponses-flashcard");
       reponses.hidden = true;
       reponses.append(
-        bouton("🔁 À revoir", "bouton bouton-revoir declineButton", () => repondre(false)),
-        bouton("✅ Je savais", "bouton bouton-savais acceptButton", () => repondre(true)),
+        bouton([icone("rotate-ccw"), "À revoir"], "bouton bouton-revoir declineButton", () => repondre(false)),
+        bouton([icone("check"), "Je savais"], "bouton bouton-savais acceptButton", () => repondre(true)),
       );
 
       function retourner() {
@@ -102,9 +102,9 @@ const Flashcards = (() => {
       avancement.replaceChildren(barreAvancement(1, 1));
       zone.replaceChildren(
         mascotte(aRevoir ? "Bien joué ! On les revoit bientôt." : "Tout su, bravo !", "mascotte-fin"),
-        el("p", "score-final", `🎉 ${sus} carte${sus > 1 ? "s" : ""} sue${sus > 1 ? "s" : ""}`),
+        el("p", "score-final", `${sus} carte${sus > 1 ? "s" : ""} sue${sus > 1 ? "s" : ""}`),
         el("p", "aide", aRevoir ? `${aRevoir} carte${aRevoir > 1 ? "s" : ""} revue${aRevoir > 1 ? "s" : ""} en chemin.` : "Aucune carte à revoir, bravo !"),
-        bouton("🔀 Recommencer", "bouton bouton-principal", () => {
+        bouton([icone("shuffle"), "Recommencer"], "bouton bouton-principal", () => {
           paquet = melanger(section.elements);
           position = 0; sus = 0; aRevoir = 0;
           montrer();
@@ -115,7 +115,7 @@ const Flashcards = (() => {
     const entete = el("header", "entete niveau-" + niveauId);
     entete.append(
       lienRetour(`#/${niveauId}/${section.id}`, section.titre),
-      el("h1", "titre", "🃏 Flashcards"),
+      el("h1", "titre", "Flashcards"),
       compteur,
       avancement,
     );

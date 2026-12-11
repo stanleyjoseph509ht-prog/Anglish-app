@@ -1,6 +1,6 @@
 /* style.css — l'apparence de l'app : un style ludique, coloré, « comme un jeu ».
    Pensé d'abord pour le téléphone (une colonne), puis élargi sur ordinateur.
-   Aucune police ni image téléchargée : tout est dessiné ici, l'app marche hors ligne. */
+   Police et icônes sont dans le projet (polices/, js/icones.js) : l'app marche hors ligne. */
 
 /* ---------- 1. Les couleurs et tailles, réunies en un seul endroit ---------- */
 /* Ce sont des « variables CSS » : on les change ici, tout le site suit. */
@@ -30,9 +30,7 @@
 body {
   margin: 0;
   background:
-    radial-gradient(circle at 10% 0%, #eaffd9 0, transparent 35%),
-    radial-gradient(circle at 100% 30%, #e3f5ff 0, transparent 30%),
-    var(--fond);
+var(--fond);
   background-attachment: fixed;
   color: var(--texte);
   font-family: var(--police);
@@ -46,18 +44,16 @@ body {
   padding: 20px 16px;
 }
 
-.titre { font-size: 1.9rem; font-weight: 900; margin: 6px 0 4px; letter-spacing: -0.01em; }
+.titre { font-size: 1.9rem; font-weight: 700; margin: 6px 0 4px; letter-spacing: -0.01em; }
 .intro { color: var(--texte-doux); margin: 0 0 16px; font-weight: 600; }
-.sous-titre { font-size: 1.25rem; font-weight: 900; margin: 26px 0 12px; }
+.sous-titre { font-size: 1.25rem; font-weight: 700; margin: 26px 0 12px; }
 a { color: var(--bleu-fonce); }
 
 .retour {
   display: inline-block;
   padding: 6px 0;
   text-decoration: none;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  font-weight: 600;
   font-size: 0.85rem;
 }
 
@@ -93,7 +89,7 @@ a { color: var(--bleu-fonce); }
   box-shadow: 0 4px 0 var(--bordure);
   color: var(--texte);
   font: inherit;
-  font-weight: 800;
+  font-weight: 600;
   text-decoration: none;
   cursor: pointer;
   transition: transform 0.08s, box-shadow 0.08s, filter 0.15s;
@@ -108,8 +104,6 @@ a { color: var(--bleu-fonce); }
   background: var(--vert);
   box-shadow: 0 4px 0 var(--vert-fonce);
   color: #fff;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 .bouton-large { display: flex; width: 100%; margin-bottom: 18px; min-height: 56px; }
 
@@ -139,7 +133,7 @@ a { color: var(--bleu-fonce); }
   border-radius: 16px;
   background: var(--relief-fond, #fff);
   color: var(--relief-texte, var(--texte));
-  font-weight: 800;
+  font-weight: 600;
   text-align: left;
   transform: translateY(-4px);
   transition: transform 0.12s cubic-bezier(0.3, 0.7, 0.4, 1);
@@ -183,8 +177,8 @@ a { color: var(--bleu-fonce); }
   -webkit-backdrop-filter: blur(8px);
   border-bottom: 2px solid var(--bordure);
 }
-.barre-titre { flex: 1; font-weight: 900; font-size: 1.15rem; color: var(--vert); text-decoration: none; }
-.barre-lien { font-weight: 800; font-size: 0.95rem; text-decoration: none; color: var(--texte-doux); }
+.barre-titre { flex: 1; font-weight: 700; font-size: 1.15rem; color: var(--vert); text-decoration: none; }
+.barre-lien { font-weight: 600; font-size: 0.95rem; text-decoration: none; color: var(--texte-doux); }
 .bouton-repeter { font-size: 0.95rem; white-space: nowrap; }
 .bouton-repeter[hidden] { display: none; }
 @media (max-width: 480px) {
@@ -205,7 +199,7 @@ a { color: var(--bleu-fonce); }
   width: 5px;
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(var(--bleu), var(--vert));
+  background: var(--mauve, var(--bleu));
   transform: scaleY(0.25);
 }
 .voix-active .egaliseur .slider {
@@ -239,8 +233,8 @@ a { color: var(--bleu-fonce); }
   padding: 10px 14px;
   border: 2px solid var(--bordure);
   border-radius: 16px;
-  background: #fff;
-  font-weight: 800;
+  background: var(--carte);
+  font-weight: 600;
   text-align: center;
   max-width: 240px;
 }
@@ -251,7 +245,7 @@ a { color: var(--bleu-fonce); }
   left: 50%;
   width: 14px;
   height: 14px;
-  background: #fff;
+  background: var(--carte);
   border-left: 2px solid var(--bordure);
   border-top: 2px solid var(--bordure);
   transform: translateX(-50%) rotate(45deg);
@@ -314,9 +308,9 @@ a { color: var(--bleu-fonce); }
   background: var(--niveau-clair);
   color: var(--niveau-fonce);
   font-size: 0.8rem;
-  font-weight: 900;
+  font-weight: 700;
 }
-.carte-titre { font-size: 1.25rem; font-weight: 900; }
+.carte-titre { font-size: 1.25rem; font-weight: 700; }
 .carte-texte { color: var(--texte-doux); font-weight: 600; }
 .carte-compteur { color: var(--texte-doux); font-size: 0.9rem; font-weight: 700; }
 
@@ -359,7 +353,7 @@ a { color: var(--bleu-fonce); }
   transition: width 0.4s cubic-bezier(0.3, 0.7, 0.4, 1);
 }
 .barre-avancement { height: 16px; margin-top: 12px; background: rgba(255, 255, 255, 0.35); }
-.barre-avancement-remplie { background: #fff; }
+.barre-avancement-remplie { background: var(--carte); }
 .zone-avancement:empty { display: none; }
 
 /* ---------- 8. La carte sombre « Ma progression » ---------- */
@@ -389,14 +383,14 @@ a { color: var(--bleu-fonce); }
 .stats-contenu { position: relative; display: flex; flex-direction: column; gap: 18px; }
 .stats-entete { display: flex; align-items: center; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid #262626; }
 .stats-icone { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: rgba(163, 230, 53, 0.1); }
-.stats-titre { margin: 0; font-weight: 800; color: #e5e5e5; }
+.stats-titre { margin: 0; font-weight: 600; color: #e5e5e5; }
 .stats-sous-titre { margin: 0; font-size: 0.8rem; color: #737373; }
 .stats-colonnes { display: flex; }
 .stats-colonne { flex: 1; }
 .stats-colonne + .stats-colonne { padding-left: 22px; border-left: 1px solid #262626; }
 .stats-colonnes p { margin: 0; }
 .stats-label { font-size: 0.78rem; font-weight: 700; color: #737373; }
-.stats-valeur { font-size: 1.4rem; font-weight: 900; color: #f5f5f5; }
+.stats-valeur { font-size: 1.4rem; font-weight: 700; color: #f5f5f5; }
 .stats-evolution { margin-top: 2px !important; font-size: 0.78rem; font-weight: 700; }
 .positif { color: #a3e635; }
 .negatif { color: #f87171; }
@@ -425,7 +419,7 @@ a { color: var(--bleu-fonce); }
   border: 1px solid rgba(163, 230, 53, 0.5);
   border-radius: 10px;
   color: #a3e635;
-  font-weight: 800;
+  font-weight: 600;
   font-size: 0.95rem;
   text-align: center;
   text-decoration: none;
@@ -472,7 +466,7 @@ a { color: var(--bleu-fonce); }
   color: #5b6472;
   font: inherit;
   font-size: 0.92rem;
-  font-weight: 800;
+  font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
@@ -497,13 +491,13 @@ a { color: var(--bleu-fonce); }
   box-shadow: 0 4px 0 var(--bordure);
 }
 .carte-element p { margin: 0; }
-.mot-en { font-size: 1.35rem; font-weight: 900; }
+.mot-en { font-size: 1.35rem; font-weight: 700; }
 .mot-fr { color: var(--texte-doux); font-weight: 700; margin-bottom: 10px !important; }
 .exemple { padding: 12px 14px; margin: 12px 0; background: var(--bleu-clair); border-radius: 14px; }
-.exemple-en { font-weight: 800; }
+.exemple-en { font-weight: 600; }
 .exemple-fr { color: #4a6b80; font-style: italic; }
 .regle { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 8px 0; }
-.regle dt { font-weight: 900; color: var(--texte-doux); }
+.regle dt { font-weight: 700; color: var(--texte-doux); }
 .regle dd { margin: 0; }
 .note { font-size: 0.95rem; }
 .a-verifier { color: #b45309; font-size: 0.9rem; margin-top: 6px !important; }
@@ -516,10 +510,10 @@ a { color: var(--bleu-fonce); }
   background: var(--orange-clair);
   color: #9a5b00;
   font-size: 0.85rem;
-  font-weight: 900;
+  font-weight: 700;
 }
 .carte-element.maitrise { border-color: var(--vert); box-shadow: 0 4px 0 var(--vert-fonce); }
-.etiquette-maitrise { color: var(--vert-fonce); font-size: 0.85rem; font-weight: 900; }
+.etiquette-maitrise { color: var(--vert-fonce); font-size: 0.85rem; font-weight: 700; }
 
 .vide, .erreur {
   padding: 28px;
@@ -540,7 +534,7 @@ a { color: var(--bleu-fonce); }
   border-radius: 22px;
   box-shadow: 0 5px 0 var(--bordure);
 }
-.phrase-repete { margin: 0; font-size: 1.6rem; font-weight: 900; line-height: 1.4; }
+.phrase-repete { margin: 0; font-size: 1.6rem; font-weight: 700; line-height: 1.4; }
 .traduction-repete { margin: 6px 0 16px; color: var(--texte-doux); font-style: italic; font-weight: 600; }
 .actions-ecoute, .navigation { display: flex; flex-wrap: wrap; gap: 10px; }
 .navigation { justify-content: space-between; margin: 18px 0; }
@@ -553,8 +547,6 @@ a { color: var(--bleu-fonce); }
   box-shadow: 0 5px 0 var(--rouge-fonce);
   color: #fff;
   font-size: 1.3rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 .bouton-micro:disabled { opacity: 0.85; animation: ecoute 1.2s ease-in-out infinite; }
 @keyframes ecoute {
@@ -562,9 +554,9 @@ a { color: var(--bleu-fonce); }
   50% { box-shadow: 0 5px 0 var(--rouge-fonce), 0 0 0 12px rgba(255, 75, 75, 0); }
 }
 .resultat-repete { margin-top: 16px; }
-.score-repete { font-size: 1.4rem; font-weight: 900; margin: 0 0 6px; }
+.score-repete { font-size: 1.4rem; font-weight: 700; margin: 0 0 6px; }
 .mots-compares { font-size: 1.4rem; line-height: 2.1; margin: 0; }
-.mot-juste { padding: 2px 6px; border-radius: 8px; background: var(--vert-clair); color: var(--vert-fonce); font-weight: 900; }
+.mot-juste { padding: 2px 6px; border-radius: 8px; background: var(--vert-clair); color: var(--vert-fonce); font-weight: 700; }
 .mot-rate {
   padding: 2px 6px;
   border: none;
@@ -573,7 +565,7 @@ a { color: var(--bleu-fonce); }
   background: var(--rouge-clair);
   color: var(--rouge-fonce);
   font: inherit;
-  font-weight: 900;
+  font-weight: 700;
   cursor: pointer;
 }
 .entendu { color: var(--texte-doux); }
@@ -615,7 +607,7 @@ a { color: var(--bleu-fonce); }
   -webkit-backface-visibility: hidden;
   overflow: auto;
 }
-.verso { transform: rotateY(180deg); background: linear-gradient(#fff, var(--bleu-clair)); }
+.verso { transform: rotateY(180deg); background: var(--carte); }
 .face p { margin: 0; }
 .face-icone {
   display: grid;
@@ -629,21 +621,21 @@ a { color: var(--bleu-fonce); }
   animation: flotte 3s ease-in-out infinite;
 }
 @keyframes flotte { 50% { transform: translateY(-5px); } }
-.face-consigne { color: var(--texte-doux); font-size: 0.9rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; }
-.face-texte { font-size: 1.7rem; font-weight: 900; line-height: 1.3; }
+.face-consigne { color: var(--texte-doux); font-size: 0.9rem; font-weight: 600; }
+.face-texte { font-size: 1.7rem; font-weight: 700; line-height: 1.3; }
 .face-aide { color: var(--texte-doux); font-size: 0.85rem; font-weight: 600; }
-.face-exemple { font-weight: 800; }
+.face-exemple { font-weight: 600; }
 .face-note { font-size: 0.95rem; color: #555; }
 .face .ligne-ecoute { justify-content: center; }
 .reponses-flashcard { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
 .acceptButton { border-color: var(--vert); background: var(--vert); box-shadow: 0 4px 0 var(--vert-fonce); color: #fff; }
 .declineButton { border-color: #dadada; background: #dadada; box-shadow: 0 4px 0 #bdbdbd; color: #3c3c3c; }
-.score-final { font-size: 2.8rem; font-weight: 900; margin: 6px 0; text-align: center; color: var(--vert); }
+.score-final { font-size: 2.8rem; font-weight: 700; margin: 6px 0; text-align: center; color: var(--vert); }
 
 /* ---------- 13. Quiz ---------- */
-.consigne { margin: 0 0 6px; color: var(--texte-doux); font-weight: 900; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.04em; }
+.consigne { margin: 0 0 6px; color: var(--texte-doux); font-weight: 700; font-size: 0.85rem; }
 .origine { margin: 0 0 8px; font-size: 0.85rem; color: var(--texte-doux); }
-.enonce { margin: 0 0 18px; font-size: 1.6rem; font-weight: 900; line-height: 1.35; }
+.enonce { margin: 0 0 18px; font-size: 1.6rem; font-weight: 700; line-height: 1.35; }
 .enonce-phrase { font-size: 1.35rem; }
 .bouton-gros { font-size: 1.2rem; min-height: 64px; }
 .carte-question .actions-ecoute { margin-bottom: 18px; }
@@ -666,8 +658,8 @@ a { color: var(--bleu-fonce); }
 .correction-faux { background: var(--rouge-clair); border-color: var(--rouge); color: #a3001b; }
 @keyframes monte { from { opacity: 0; transform: translateY(10px); } }
 .correction p { margin: 6px 0; }
-.verdict { font-weight: 900; font-size: 1.25rem; }
-.a-ecouter { font-weight: 900; }
+.verdict { font-weight: 700; font-size: 1.25rem; }
+.a-ecouter { font-weight: 700; }
 .carte-question > .bouton-principal { width: 100%; margin-top: 16px; min-height: 56px; }
 .liste-erreurs { list-style: none; padding: 0; display: grid; gap: 10px; }
 .liste-erreurs li { padding: 10px 14px; background: var(--carte); border: 2px solid var(--bordure); border-radius: 14px; font-weight: 700; }
@@ -684,12 +676,12 @@ a { color: var(--bleu-fonce); }
   gap: 6px;
   padding: 12px 20px;
   border-radius: 999px;
-  background: linear-gradient(135deg, var(--jaune), #ff9600);
-  box-shadow: 0 6px 0 #e07e00, 0 18px 30px -10px rgba(0, 0, 0, 0.35);
-  color: #fff;
-  font-weight: 900;
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  box-shadow: 0 8px 24px -12px rgba(30, 18, 69, 0.35);
+  color: var(--texte);
+  font-weight: 700;
   font-size: 1.15rem;
-  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.15);
   pointer-events: none;
   animation: felicite 1.9s cubic-bezier(0.3, 0.7, 0.4, 1) forwards;
 }
@@ -721,12 +713,12 @@ a { color: var(--bleu-fonce); }
   color: var(--texte);
 }
 .fenetre::backdrop { background: rgba(15, 20, 35, 0.45); }
-.fenetre h2 { margin-top: 0; font-weight: 900; }
+.fenetre h2 { margin-top: 0; font-weight: 700; }
 .groupe-choix { border: 2px solid var(--bordure); border-radius: 16px; margin: 0 0 12px; padding: 8px 14px 12px; }
-.groupe-choix legend { font-weight: 900; padding: 0 4px; }
+.groupe-choix legend { font-weight: 700; padding: 0 4px; }
 .choix { display: flex; align-items: center; gap: 8px; min-height: 40px; cursor: pointer; font-weight: 700; }
 .choix input { width: 20px; height: 20px; accent-color: var(--vert); }
-.phrase-essai { font-weight: 800; margin: 0; }
+.phrase-essai { font-weight: 600; margin: 0; }
 .etat-voix { color: var(--texte-doux); font-size: 0.9rem; }
 
 .zone-messages {
@@ -771,7 +763,7 @@ a { color: var(--bleu-fonce); }
   background: var(--carte);
   box-shadow: 0 3px 0 var(--bordure);
   color: var(--texte);
-  font-weight: 900;
+  font-weight: 700;
   font-size: 0.95rem;
   text-decoration: none;
   white-space: nowrap;
@@ -805,9 +797,9 @@ a { color: var(--bleu-fonce); }
 .carte-joueur:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--bordure); }
 .carte-joueur.actif { border-color: var(--bleu); background: var(--bleu-clair); box-shadow: 0 5px 0 var(--bleu-fonce); }
 .carte-joueur-avatar { font-size: 3.2rem; line-height: 1.15; }
-.carte-joueur-nom { font-size: 1.15rem; font-weight: 900; overflow-wrap: anywhere; }
+.carte-joueur-nom { font-size: 1.15rem; font-weight: 700; overflow-wrap: anywhere; }
 .carte-joueur-info { color: var(--texte-doux); font-size: 0.85rem; font-weight: 700; }
-.carte-joueur-badge { min-height: 1.3em; color: var(--bleu-fonce); font-size: 0.8rem; font-weight: 900; text-transform: uppercase; }
+.carte-joueur-badge { min-height: 1.3em; color: var(--bleu-fonce); font-size: 0.8rem; font-weight: 700; }
 
 /* Le formulaire « Ajouter un joueur » */
 .form-joueur {
@@ -829,14 +821,14 @@ a { color: var(--bleu-fonce); }
   font-size: 1.1rem;   /* au moins 16 px : sinon l'iPhone zoome quand on touche le champ */
   font-weight: 700;
 }
-.champ-texte:focus { border-color: var(--bleu); outline: none; background: #fff; }
+.champ-texte:focus { border-color: var(--bleu); outline: none; background: var(--carte); }
 .choix-avatars { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .choix-avatar {
   width: 52px;
   height: 52px;
   border: 2px solid var(--bordure);
   border-radius: 14px;
-  background: #fff;
+  background: var(--carte);
   font-size: 1.7rem;
   cursor: pointer;
 }
@@ -856,14 +848,14 @@ a { color: var(--bleu-fonce); }
   margin: 18px 0 4px;
   padding: 16px 18px;
   border-radius: 22px;
-  background: linear-gradient(135deg, #ff9600, #ff4b4b);
-  box-shadow: 0 5px 0 #c93a3a;
+  background: var(--nuit);
+  box-shadow: none;
   color: #fff;
   text-decoration: none;
 }
-.carte-defi:active { transform: translateY(4px); box-shadow: 0 1px 0 #c93a3a; }
+.carte-defi:active { transform: scale(0.99); }
 .carte-defi-icone { grid-row: span 2; font-size: 2.4rem; }
-.carte-defi-titre { font-size: 1.25rem; font-weight: 900; }
+.carte-defi-titre { font-size: 1.25rem; font-weight: 700; }
 .carte-defi-texte { font-weight: 700; opacity: 0.95; }
 .entete-defi { --niveau: #ff7a2f; --niveau-fonce: #c93a3a; }
 .choix-niveau-defi { display: flex; flex-wrap: wrap; justify-content: center; width: 100%; margin-bottom: 6px; border-radius: 26px; }
@@ -877,7 +869,7 @@ a { color: var(--bleu-fonce); }
   padding: 6px 14px;
   border-radius: 999px;
   color: #fff;
-  font-weight: 900;
+  font-weight: 700;
   font-size: 1.05rem;
   animation: arrivee-tour 0.35s ease-out;
 }
@@ -902,8 +894,8 @@ a { color: var(--bleu-fonce); }
 .case-duel.gagnant { border-color: var(--jaune); background: #fff9df; box-shadow: 0 5px 0 #e0b000; }
 .case-duel-couronne { position: absolute; top: -18px; font-size: 1.8rem; }
 .case-duel-avatar { font-size: 2.8rem; line-height: 1.2; }
-.case-duel-nom { font-weight: 900; font-size: 1.1rem; overflow-wrap: anywhere; }
-.case-duel-score { font-weight: 900; font-size: 1.6rem; }
+.case-duel-nom { font-weight: 700; font-size: 1.1rem; overflow-wrap: anywhere; }
+.case-duel-score { font-weight: 700; font-size: 1.6rem; }
 
 /* ---------- 18. iPhone : encoche, barre du bas, toucher ---------- */
 /* Les zones « sûres » autour de l'encoche et de la barre d'accueil de l'iPhone */
@@ -941,10 +933,7 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
 }
 body {
   background:
-    radial-gradient(circle at 0% 0%, #e9ddff 0, transparent 40%),
-    radial-gradient(circle at 100% 20%, #fbe3ff 0, transparent 35%),
-    radial-gradient(circle at 50% 100%, #e0e7ff 0, transparent 45%),
-    var(--fond);
+var(--fond);
   padding-bottom: 84px; /* la place des onglets du bas */
 }
 /* Les 3 niveaux : lilas, orchidée, indigo nuit */
@@ -952,13 +941,13 @@ body {
 .niveau-intermediate { --niveau: #c026d3; --niveau-fonce: #86198f; --niveau-clair: #fae8ff; }
 .niveau-advanced     { --niveau: #4338ca; --niveau-fonce: #312e81; --niveau-clair: #e0e7ff; }
 .entete {
-  background: linear-gradient(135deg, var(--niveau, var(--mauve)), var(--niveau-fonce, var(--mauve-fonce)));
-  box-shadow: 0 6px 0 var(--niveau-fonce, var(--mauve-fonce)), 0 18px 30px -18px rgba(91, 33, 182, 0.7);
+  background: var(--niveau, var(--mauve));
+  box-shadow: none;
 }
 .bouton-principal {
   border-color: var(--mauve);
-  background: linear-gradient(180deg, var(--mauve-vif), var(--mauve));
-  box-shadow: 0 4px 0 var(--mauve-fonce);
+  background: var(--mauve);
+  box-shadow: 0 3px 0 var(--mauve-fonce);
 }
 .barre-titre { color: var(--mauve); }
 .barre { background: rgba(255, 255, 255, 0.85); border-bottom-color: var(--bordure); }
@@ -969,7 +958,7 @@ body {
 .carte-joueur-badge { color: var(--mauve); }
 .barre-modes .mode.actif, .bascule-option.actif { background: var(--nuit); }
 .carte-niveau, .carte-section { border-color: var(--bordure); box-shadow: 0 5px 0 var(--bordure); }
-.chargement { padding: 80px 0; text-align: center; font-weight: 900; color: var(--mauve); }
+.chargement { padding: 80px 0; text-align: center; font-weight: 700; color: var(--mauve); }
 
 /* Tout s'enchaîne en douceur : chaque écran arrive en glissant */
 #app > * { animation: arrivee 0.35s cubic-bezier(0.22, 1, 0.36, 1) both; }
@@ -979,14 +968,14 @@ body {
 @keyframes arrivee { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 
 /* --- Série 🔥 et points ⚡ dans la barre du haut --- */
-.stats-barre { display: flex; gap: 6px; font-weight: 900; font-size: 0.95rem; }
-.stats-barre span { padding: 4px 9px; border-radius: 999px; background: #fff; border: 2px solid var(--bordure); white-space: nowrap; }
+.stats-barre { display: flex; gap: 6px; font-weight: 700; font-size: 0.95rem; }
+.stats-barre span { padding: 4px 9px; border-radius: 999px; background: var(--carte); border: 2px solid var(--bordure); white-space: nowrap; }
 .stat-serie { color: #9b8fb5; }
 .stat-serie.allumee { color: #f97316; border-color: #fed7aa !important; background: #fff7ed !important; }
 .stat-xp { color: var(--mauve); }
 .stat-xp.rebond { animation: rebond 0.5s ease; }
 @keyframes rebond { 40% { transform: scale(1.3); } }
-.egaliseur .slider { background: linear-gradient(var(--mauve-vif), #f472b6) !important; }
+.egaliseur .slider { background: var(--mauve) !important; }
 
 /* --- Les onglets du bas --- */
 .onglets-bas {
@@ -1013,10 +1002,8 @@ body {
   border-radius: 14px;
   color: var(--texte-doux);
   font-size: 0.72rem;
-  font-weight: 900;
+  font-weight: 700;
   text-decoration: none;
-  text-transform: uppercase;
-  letter-spacing: 0.02em;
 }
 .onglet-icone { font-size: 1.45rem; line-height: 1.1; transition: transform 0.2s; }
 .onglets-bas a.actif { color: var(--mauve); background: var(--mauve-clair); box-shadow: inset 0 0 0 2px #d8ccfb; }
@@ -1030,7 +1017,7 @@ body {
   align-items: center;
   gap: 12px;
   padding: 12px 12px 12px 14px;
-  background: #fff;
+  background: var(--carte);
   border: 2px solid var(--bordure);
   border-radius: 18px;
   box-shadow: 0 4px 0 var(--bordure);
@@ -1048,16 +1035,16 @@ body {
   border-radius: 12px;
   background: var(--niveau-clair, var(--mauve-clair));
   color: var(--niveau-fonce, var(--mauve-fonce));
-  font-weight: 900;
+  font-weight: 700;
   font-size: 0.95rem;
 }
 .carte-resume.maitrise .carte-resume-numero { background: var(--vert); color: #fff; }
 .carte-resume-textes { flex: 1; min-width: 0; display: flex; flex-direction: column; }
-.carte-resume-en { font-size: 1.12rem; font-weight: 900; line-height: 1.3; overflow-wrap: anywhere; }
+.carte-resume-en { font-size: 1.12rem; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
 .carte-resume-fr { color: var(--texte-doux); font-weight: 700; font-size: 0.95rem; }
 .carte-resume .badge-temps { align-self: flex-start; margin-bottom: 4px; }
 .carte-resume .bouton-ecouter { width: 44px; height: 44px; min-width: 44px; font-size: 1.1rem; }
-.carte-resume-fleche { color: #b9aed3; font-size: 1.8rem; font-weight: 900; line-height: 1; }
+.carte-resume-fleche { color: #b9aed3; font-size: 1.8rem; font-weight: 700; line-height: 1; }
 
 /* --- La fiche détaillée (s'ouvre par-dessus, comme une feuille qui monte) --- */
 .fiche {
@@ -1079,8 +1066,8 @@ body {
 .fiche::backdrop { background: rgba(30, 18, 69, 0.55); backdrop-filter: blur(3px); }
 @media (min-width: 700px) { .fiche { margin: auto; border-radius: 28px; } }
 .fiche-haut { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
-.fiche-position { flex: 1; text-align: center; font-weight: 900; color: var(--texte-doux); }
-.fiche-nav { font-size: 1.6rem; font-weight: 900; }
+.fiche-position { flex: 1; text-align: center; font-weight: 700; color: var(--texte-doux); }
+.fiche-nav { font-size: 1.6rem; font-weight: 700; }
 .ours-fiche { margin: -4px 0 -18px; transform: scale(0.75); }
 .ours-fiche::before { display: none; }
 .carte-fiche { position: relative; border-top: 6px solid var(--niveau, var(--mauve)); }
@@ -1097,7 +1084,7 @@ body {
   color: #fff;
 }
 .enregistreur .aide { color: #c9bfe6; margin: 8px 0 0; }
-.enregistreur-titre { margin: 0 0 10px; font-weight: 900; }
+.enregistreur-titre { margin: 0 0 10px; font-weight: 700; }
 .bouton-enregistrer { background: #f43f5e; border-color: #f43f5e; color: #fff; box-shadow: 0 4px 0 #be123c; }
 .bouton-enregistrer.en-cours { animation: ecoute 1.1s ease-in-out infinite; }
 
@@ -1232,3 +1219,286 @@ body {
 .enregistreur .actions-ecoute { flex-wrap: nowrap; gap: 8px; }
 .enregistreur .bouton { flex: 1 1 0; min-width: 0; padding: 8px 6px; font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .correction .enregistreur { margin-top: 12px; }
+
+/* =========================================================================
+   20. Style épuré : police Google Sans Flex, icônes Lucide, commandes du jeu,
+       thème clair / sombre. Ces règles viennent en dernier : elles ont le dernier mot.
+   ========================================================================= */
+
+/* La police (fichier dans polices/, licence OFL) : une seule police « variable », de 100 à 1000 de graisse. */
+@font-face {
+  font-family: "Google Sans Flex";
+  src: url("../polices/google-sans-flex.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --police: "Google Sans Flex", "Google Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --fond: #f7f6fb;
+  --carte: #ffffff;
+  --texte: #1f1a2e;
+  --texte-doux: #6b6580;
+  --bordure: #e7e3f0;
+  --mauve: #6d28d9;  --mauve-fonce: #4c1d95;  --mauve-clair: #f1ebff;  --mauve-vif: #8b5cf6;
+  --nuit: #1e1638;
+  --ombre-douce: 0 1px 2px rgba(30, 22, 56, 0.06), 0 8px 24px -16px rgba(30, 22, 56, 0.25);
+  color-scheme: light;
+}
+
+/* Thème sombre : on ne change que les couleurs de base, tout le reste suit. */
+:root[data-theme="dark"] {
+  --fond: #121019;
+  --carte: #1c1828;
+  --texte: #ece9f5;
+  --texte-doux: #a39cb8;
+  --bordure: #2e2840;
+  --mauve: #8b5cf6;  --mauve-fonce: #6d28d9;  --mauve-clair: #2a2142;  --mauve-vif: #a78bfa;
+  --nuit: #0b0912;
+  --vert-clair: #15301b;  --rouge-clair: #3a1a20;  --bleu-clair: #172a3a;  --orange-clair: #3a2a12;
+  --violet-clair: #2a2142;
+  --ombre-douce: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -16px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}
+:root[data-theme="dark"] .niveau-beginner     { --niveau-clair: #2a2142; }
+:root[data-theme="dark"] .niveau-intermediate { --niveau-clair: #33173a; }
+:root[data-theme="dark"] .niveau-advanced     { --niveau-clair: #1d1f42; }
+:root[data-theme="dark"] .barre { background: rgba(18, 16, 25, 0.88); }
+:root[data-theme="dark"] .onglets-bas { background: rgba(18, 16, 25, 0.94); }
+:root[data-theme="dark"] .correction-juste { color: #9be38a; }
+:root[data-theme="dark"] .correction-faux { color: #ff9ca5; }
+:root[data-theme="dark"] .face-note { color: var(--texte-doux); }
+:root[data-theme="dark"] .declineButton { background: var(--bordure); border-color: var(--bordure); box-shadow: 0 3px 0 #000; color: var(--texte); }
+:root[data-theme="dark"] .stat-serie.allumee { background: #3a2412 !important; border-color: #5a3418 !important; }
+:root[data-theme="dark"] .case-duel.gagnant { background: #3a3012; }
+:root[data-theme="dark"] .bouton-relief { --relief-fond: var(--carte); --relief-bord: var(--bordure); --relief-ombre: #000; }
+:root[data-theme="dark"] .fenetre { background: var(--carte); color: var(--texte); }
+:root[data-theme="dark"] a { color: var(--mauve-vif); }
+
+body {
+  font-family: var(--police);
+  font-optical-sizing: auto;
+  font-weight: 450;
+  letter-spacing: 0;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s, color 0.25s;
+}
+.titre { font-weight: 650; letter-spacing: -0.02em; }
+.sous-titre { font-weight: 650; letter-spacing: -0.01em; }
+.bouton, .bouton-icone, .bouton-relief .front { font-weight: 550; }
+
+/* Les icônes Lucide : un trait fin, à la taille du texte */
+.icone { width: 1.2em; height: 1.2em; flex: none; stroke-width: 1.9; vertical-align: -0.22em; }
+.bouton .icone, .retour .icone { width: 1.15em; height: 1.15em; }
+.retour { display: inline-flex; align-items: center; gap: 6px; font-weight: 550; }
+.note, .face-note, .erreur-micro { display: flex; gap: 8px; align-items: flex-start; }
+.note .icone, .face-note .icone { color: #d4a106; margin-top: 0.1em; }
+.erreur-micro .icone { color: var(--rouge); margin-top: 0.1em; }
+.logo { display: inline-grid; place-items: center; width: 32px; height: 32px; margin-right: 8px; border-radius: 10px; background: var(--mauve); color: #fff; vertical-align: middle; }
+.logo .icone { width: 20px; height: 20px; vertical-align: 0; }
+.barre-titre { display: inline-flex; align-items: center; font-weight: 650; }
+.bouton-icone .icone { width: 22px; height: 22px; vertical-align: 0; }
+.onglet-icone { display: grid; place-items: center; height: 28px; }
+.onglet-icone .icone { width: 24px; height: 24px; vertical-align: 0; }
+.stats-barre span { display: inline-flex; align-items: center; gap: 4px; font-weight: 650; }
+.stats-barre .icone { width: 1em; height: 1em; vertical-align: 0; }
+
+/* Avatars des joueurs : une pastille de couleur avec un animal dessiné au trait */
+.avatar { display: inline-grid; place-items: center; width: 2em; height: 2em; flex: none; border-radius: 50%; background: var(--avatar, var(--mauve)); color: #fff; }
+.avatar .icone { width: 60%; height: 60%; vertical-align: 0; }
+.avatar-mini { width: 1.7em; height: 1.7em; margin-right: 8px; vertical-align: middle; }
+.tour-joueur, .erreur-joueur { display: inline-flex; align-items: center; }
+.case-duel-couronne .icone { color: #e0a800; width: 28px; height: 28px; }
+
+/* Plus de fond dégradé ni de reflets : des surfaces nettes */
+body { background: var(--fond); }
+.carte-niveau, .carte-section, .carte-resume, .carte-question, .flashcard .face, .carte-joueur, .case-duel {
+  box-shadow: var(--ombre-douce);
+  border-width: 1px;
+}
+.bouton, .bouton-icone { border-width: 1px; box-shadow: 0 2px 0 var(--bordure); }
+.bouton-principal { box-shadow: 0 3px 0 var(--mauve-fonce); }
+.entete { border-radius: 20px; }
+
+/* Félicitations : un petit message sobre, en haut, qui s'en va tout seul */
+.felicitations { padding: 10px 18px 10px 12px; font-size: 1.05rem; font-weight: 600; animation-duration: 1.6s; }
+.felicitations-icone { width: 26px; height: 26px; color: var(--vert-fonce); vertical-align: 0; }
+
+/* « FR » / « EN » sur les faces des flashcards (à la place des drapeaux) */
+.face-langue {
+  display: inline-grid; place-items: center;
+  min-width: 48px; height: 32px; padding: 0 12px;
+  border-radius: 999px; border: 1px solid var(--bordure);
+  background: var(--fond); color: var(--texte-doux);
+  font-weight: 650; font-size: 0.9rem; letter-spacing: 0.06em;
+}
+
+/* ---------- Le haut-parleur (écouter un mot ou une phrase) ---------- */
+.bouton-ecouter {
+  display: grid; place-items: center;
+  width: 46px; height: 46px; padding: 0;
+  border-radius: 50%;
+  background: var(--nuit);
+  box-shadow: none;
+  color: #fff;
+  transition: transform 0.15s, background-color 0.2s;
+}
+:root[data-theme="dark"] .bouton-ecouter { background: var(--mauve); }
+.bouton-ecouter:hover { background: var(--mauve); }
+.bouton-ecouter:active { transform: scale(0.92); box-shadow: none; }
+.bouton-ecouter svg { width: 52%; height: 52%; overflow: visible; }
+.bouton-ecouter .ondes { opacity: 0.55; }
+.bouton-ecouter.parle { background: var(--mauve); }
+.bouton-ecouter.parle .ondes { animation: ondes 0.9s ease-in-out infinite; }
+@keyframes ondes { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+.carte-resume .bouton-ecouter { width: 42px; height: 42px; min-width: 42px; }
+.bouton .dessin-haut-parleur { width: 1.15em; height: 1.15em; flex: none; }
+.bouton .dessin-haut-parleur .ondes { opacity: 0.8; }
+
+/* L'interrupteur des sons du jeu (haut-parleur / haut-parleur barré) */
+.interrupteur-son { position: relative; display: inline-block; cursor: pointer; }
+.interrupteur-son input, .interrupteur-theme input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.rond-son {
+  display: grid; place-items: center;
+  width: 50px; height: 50px;
+  border-radius: 50%;
+  background: var(--nuit);
+  color: #fff;
+  transition: background-color 0.25s, transform 0.15s;
+}
+.rond-son svg { grid-area: 1 / 1; width: 26px; height: 26px; transition: opacity 0.25s, transform 0.25s; overflow: visible; }
+.rond-son .dessin-muet { opacity: 0; transform: scale(0.6); }
+.interrupteur-son input:checked + .rond-son { background: #8f8aa3; }
+.interrupteur-son input:checked + .rond-son .dessin-haut-parleur { opacity: 0; transform: scale(0.6); }
+.interrupteur-son input:checked + .rond-son .dessin-muet { opacity: 1; transform: none; }
+.interrupteur-son:active .rond-son { transform: scale(0.92); }
+.interrupteur-son input:focus-visible + .rond-son, .interrupteur-theme input:focus-visible + .glissiere { outline: 3px solid var(--mauve-vif); outline-offset: 3px; }
+
+/* ---------- Le micro (parler, s'enregistrer) ---------- */
+.bouton-micro-rond {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  min-height: 56px; padding: 6px 18px 6px 6px;
+  border: 1px solid var(--bordure);
+  border-radius: 999px;
+  background: var(--carte);
+  color: var(--texte);
+  font: inherit; font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--ombre-douce);
+  transition: transform 0.12s;
+}
+.bouton-micro-rond:active:not(:disabled) { transform: scale(0.98); }
+.bouton-micro-rond:disabled { cursor: default; }
+.pastille-micro {
+  position: relative;
+  display: grid; place-items: center;
+  width: 44px; height: 44px; flex: none;
+  border-radius: 50%;
+  background: var(--nuit);
+  color: #fff;
+  transition: background-color 0.25s;
+}
+.pastille-micro svg { grid-area: 1 / 1; width: 20px; height: 20px; transition: opacity 0.2s, transform 0.2s; }
+.pastille-micro .micro-on { opacity: 0; transform: scale(0.6); }
+/* Au repos on montre le micro « ouvert à toucher » ; pendant l'écoute il devient rouge et vivant */
+.bouton-micro-rond .micro-off { opacity: 0; }
+.bouton-micro-rond .micro-on { opacity: 1; transform: none; }
+.bouton-micro-rond.actif .pastille-micro { background: #e11d48; }
+.bouton-micro-rond.actif .pastille-micro::after {
+  content: ""; position: absolute; inset: -5px;
+  border-radius: 50%; border: 2px solid #e11d48;
+  animation: onde-micro 1.2s ease-out infinite;
+}
+@keyframes onde-micro { from { opacity: 0.8; transform: scale(0.9); } to { opacity: 0; transform: scale(1.35); } }
+.bouton-micro-rond:disabled:not(.actif) .micro-on { opacity: 0; }
+.bouton-micro-rond:disabled:not(.actif) .micro-off { opacity: 1; transform: none; }
+.bouton-micro-rond:disabled:not(.actif) .pastille-micro { background: #8f8aa3; }
+/* Le grand bouton « À toi ! » / « Répondre » */
+.bouton-micro.bouton-micro-rond {
+  width: 100%; min-height: 72px; padding: 8px 22px 8px 8px;
+  background: var(--carte); border: 1px solid var(--bordure);
+  color: var(--texte); font-size: 1.15rem;
+  box-shadow: var(--ombre-douce);
+  animation: none; opacity: 1;
+}
+.bouton-micro.bouton-micro-rond .pastille-micro { width: 56px; height: 56px; }
+.bouton-micro.bouton-micro-rond .pastille-micro svg { width: 24px; height: 24px; }
+/* Dans « Ma prononciation » */
+.enregistreur .bouton-micro-rond { flex: 1 1 0; min-width: 0; min-height: 48px; padding: 4px 12px 4px 4px; gap: 8px; font-size: 0.9rem; box-shadow: none; }
+.enregistreur .pastille-micro { width: 38px; height: 38px; }
+.enregistreur .pastille-micro svg { width: 17px; height: 17px; }
+.bouton-enregistrer.bouton-micro-rond { background: var(--carte); color: var(--texte); border-color: var(--bordure); }
+.bouton-enregistrer.en-cours { animation: none; }
+.libelle-micro { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---------- L'ampoule : allumée = bonne réponse ---------- */
+.ampoule { display: inline-grid; place-items: center; flex: none; }
+.ampoule svg { height: 2.6em; width: auto; overflow: visible; }
+.ampoule-culot { fill: #51514c; }
+.ampoule-rayons { fill: #a7a79b; opacity: 0; transform-origin: 64px 56px; transform: scale(0.8); transition: opacity 0.35s, transform 0.35s; }
+.ampoule-verre { fill: #c9c5d6; transition: fill 0.3s; }
+:root[data-theme="dark"] .ampoule-verre { fill: #4a4458; }
+:root[data-theme="dark"] .ampoule-culot { fill: #8f8aa3; }
+.ampoule.allumee .ampoule-verre { fill: #ffc83d; }
+.ampoule.allumee .ampoule-rayons { fill: #f0a500; opacity: 1; transform: none; animation: rayons 0.5s ease-out; }
+.ampoule.allumee svg { filter: drop-shadow(0 0 10px rgba(255, 200, 61, 0.55)); animation: allume 0.45s ease-out; }
+@keyframes allume { 0% { transform: scale(0.85); } 60% { transform: scale(1.08); } 100% { transform: none; } }
+@keyframes rayons { from { opacity: 0; transform: scale(0.6); } }
+.verdict { display: flex; align-items: center; gap: 12px; font-size: 1.2rem; font-weight: 650; margin: 0 0 8px !important; }
+.score-repete { display: flex; align-items: center; gap: 12px; }
+.score-repete .ampoule svg { height: 2.2em; }
+
+/* ---------- « Modèle » : la voix du modèle ---------- */
+.bouton-modele svg { width: 1.05em; height: 1.05em; flex: none; }
+.bouton-modele.parle { border-color: var(--mauve); color: var(--mauve); }
+.bouton-modele.parle svg { animation: ondes 0.9s ease-in-out infinite; }
+
+/* ---------- Réglages : lignes avec interrupteur ---------- */
+.ligne-reglage {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 12px 0; margin: 4px 0;
+  border-top: 1px solid var(--bordure);
+  font-weight: 600;
+}
+
+/* L'interrupteur jour / nuit */
+.interrupteur-theme { position: relative; display: inline-block; cursor: pointer; }
+.glissiere {
+  display: block;
+  width: 64px; height: 34px;
+  border-radius: 999px;
+  background: #cfe3ff;
+  transition: background-color 0.35s;
+}
+.glissiere .rond {
+  position: relative;
+  display: grid; place-items: center;
+  width: 28px; height: 28px; margin: 3px;
+  border-radius: 50%;
+  background: #fff;
+  color: #f59e0b;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.35s, color 0.35s;
+}
+.glissiere svg { grid-area: 1 / 1; width: 18px; height: 18px; transition: opacity 0.3s, transform 0.4s; }
+.glissiere .lune { opacity: 0; transform: rotate(-90deg) scale(0.5); }
+.interrupteur-theme input:checked + .glissiere { background: #2a2245; }
+.interrupteur-theme input:checked + .glissiere .rond { transform: translateX(30px); background: #3b3260; color: #e9e3ff; }
+.interrupteur-theme input:checked + .glissiere .soleil { opacity: 0; transform: rotate(90deg) scale(0.5); }
+.interrupteur-theme input:checked + .glissiere .lune { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ampoule *, .ampoule svg, .glissiere *, .pastille-micro::after, .bouton-ecouter .ondes { animation: none !important; transition: none !important; }
+}
+:root[data-theme="dark"] .rond-son, :root[data-theme="dark"] .pastille-micro { background: #3a3352; }
+:root[data-theme="dark"] .interrupteur-son input:not(:checked) + .rond-son { background: var(--mauve); }
+
+/* « Ma prononciation » : une carte claire ; le micro sur toute la largeur, puis Ma voix / Modèle */
+.enregistreur { background: var(--carte); color: var(--texte); border: 1px solid var(--bordure); }
+.enregistreur .aide { color: var(--texte-doux); }
+.enregistreur .actions-ecoute { flex-wrap: wrap; }
+.enregistreur .bouton-micro-rond { flex: 1 1 100%; justify-content: flex-start; background: var(--fond); }
+.enregistreur .bouton { flex: 1 1 0; }
+/* L'ours du quiz retrouve son halo, sinon il se perd sur la carte blanche */
+.ours-quiz::before { display: block; background: var(--mauve-clair); }

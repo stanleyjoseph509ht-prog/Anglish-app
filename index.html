@@ -20,7 +20,7 @@
 <body>
   <!-- Barre du haut : retour à l'accueil et réglages de la voix -->
   <header class="barre">
-    <a href="#/" class="barre-titre">🗣️ <span class="titre-long">Parler anglais</span></a>
+    <a href="#/" class="barre-titre"><span class="logo" data-icone="audio-lines"></span><span class="titre-long">Parler anglais</span></a>
     <!-- Égaliseur : ses barres bougent pendant que la voix parle (voir style.css) -->
     <section class="egaliseur" aria-hidden="true">
       <div class="slider" style="--i:0"></div>
@@ -29,11 +29,11 @@
       <div class="slider" style="--i:3"></div>
       <div class="slider" style="--i:4"></div>
     </section>
-    <!-- Série de jours 🔥 et points ⚡ du joueur (remplis par app.js) -->
+    <!-- Série de jours et points du joueur (remplis par app.js) -->
     <div id="stats-barre" class="stats-barre" aria-live="polite"></div>
     <!-- Réécouter la dernière chose lue (caché tant que rien n'a été lu) -->
-    <button type="button" id="bouton-repeter" class="bouton-icone bouton-repeter" hidden>🔁 <span class="titre-long">Répéter</span></button>
-    <button type="button" id="bouton-reglages" class="bouton-icone" aria-label="Réglages de la voix" title="Réglages de la voix">⚙️</button>
+    <button type="button" id="bouton-repeter" class="bouton-icone bouton-repeter" hidden><span data-icone="rotate-ccw"></span><span class="titre-long">Répéter</span></button>
+    <button type="button" id="bouton-reglages" class="bouton-icone" aria-label="Réglages" title="Réglages"><span data-icone="settings"></span></button>
     <!-- Qui joue ? (rempli par app.js) : toucher pour changer de joueur -->
     <a href="#/profils" id="joueur-actif" class="joueur-actif"></a>
   </header>
@@ -46,10 +46,10 @@
 
   <!-- Les onglets du bas, comme dans une app de jeu -->
   <nav class="onglets-bas" aria-label="Navigation principale">
-    <a href="#/" data-onglet="accueil"><span class="onglet-icone">🏠</span><span>Apprendre</span></a>
-    <a href="#/duel" data-onglet="duel"><span class="onglet-icone">⚔️</span><span>Défi à deux</span></a>
-    <a href="#/erreurs" data-onglet="erreurs"><span class="onglet-icone">📝</span><span>Erreurs</span></a>
-    <a href="#/profils" data-onglet="profils"><span class="onglet-icone">👥</span><span>Joueurs</span></a>
+    <a href="#/" data-onglet="accueil"><span class="onglet-icone" data-icone="house"></span><span>Apprendre</span></a>
+    <a href="#/duel" data-onglet="duel"><span class="onglet-icone" data-icone="swords"></span><span>Défi à deux</span></a>
+    <a href="#/erreurs" data-onglet="erreurs"><span class="onglet-icone" data-icone="notebook-pen"></span><span>Erreurs</span></a>
+    <a href="#/profils" data-onglet="profils"><span class="onglet-icone" data-icone="users"></span><span>Joueurs</span></a>
   </nav>
 
   <footer class="pied-de-page">
@@ -58,7 +58,9 @@
     <a href="https://tatoeba.org/">Tatoeba</a> (CC BY 2.0 FR),
     <a href="https://github.com/rspeer/wordfreq">wordfreq</a> (CC BY-SA 4.0),
     listes CECRL <a href="https://github.com/openlanguageprofiles/olp-en-cefrj">CEFR-J et Octanove</a>.
-    Notes d'usage rédigées par l'assistant. Détails : SOURCES.md.
+    Notes d'usage rédigées par l'assistant.
+    Icônes <a href="https://lucide.dev/">Lucide</a> (ISC), police
+    <a href="https://fonts.google.com/specimen/Google+Sans+Flex">Google Sans Flex</a> (OFL). Détails : SOURCES.md.
   </footer>
 
   <!-- Fenêtre des réglages (remplie par voix.js) et zone des messages -->
@@ -66,6 +68,7 @@
   <div id="messages" class="zone-messages" aria-live="polite"></div>
 
   <!-- L'ordre compte : chaque fichier peut utiliser ceux chargés avant lui. -->
+  <script src="js/icones.js"></script>
   <script src="js/interface.js"></script>
   <script src="js/sons.js"></script>
   <script src="js/enregistreur.js"></script>

@@ -167,12 +167,13 @@ const Voix = (() => {
     if (synthese) synthese.cancel();
   }
 
-  // Le petit bouton 🔊 à côté d'un mot ou d'une phrase.
+  // Le bouton haut-parleur à côté d'un mot ou d'une phrase.
   // « element » = la partie de la page qui contient le texte (pour le surlignage).
   function boutonEcouter(texte, element, titre = "Écouter") {
-    const b = bouton("🔊", "bouton-ecouter", (e) => {
+    const b = bouton(haut_parleur(), "bouton-ecouter", async (e) => {
       e.stopPropagation(); // ne pas déclencher le clic de la carte (ex. retourner une flashcard)
-      dire(texte, element);
+      b.classList.add("parle");
+      try { await dire(texte, element); } finally { b.classList.remove("parle"); }
     });
     b.setAttribute("aria-label", titre);
     b.title = titre;
@@ -197,6 +198,27 @@ const Voix = (() => {
     return groupe;
   }
 
+  // Une ligne de réglage : le nom à gauche, l'interrupteur à droite.
+  function ligneReglage(nom, interrupteur) {
+    const ligne = el("div", "ligne-reglage");
+    ligne.append(el("span", null, nom), interrupteur);
+    return ligne;
+  }
+
+  // L'interrupteur haut-parleur des sons du jeu : allumé = sons activés.
+  function interrupteurSons() {
+    const etiquette = el("label", "interrupteur-son");
+    const caseACocher = el("input");
+    caseACocher.type = "checkbox";
+    caseACocher.checked = !Sons.actifs(); // cochée = coupé (comme le modèle fourni)
+    caseACocher.setAttribute("aria-label", "Couper les sons du jeu");
+    caseACocher.addEventListener("change", () => { if (caseACocher.checked === Sons.actifs()) Sons.basculer(); });
+    const rond = el("span", "rond-son");
+    rond.append(haut_parleur(), svgDepuis(DESSIN_MUET));
+    etiquette.append(caseACocher, rond);
+    return etiquette;
+  }
+
   async function ouvrirReglages() {
     const fenetre = document.getElementById("reglages");
     const etat = el("p", "etat-voix", "Recherche des voix…");
@@ -205,13 +227,13 @@ const Voix = (() => {
     ligneEssai.append(essai, boutonEcouter(essai.textContent, essai, "Tester la voix"));
 
     fenetre.replaceChildren(
-      el("h2", null, "⚙️ Réglages de la voix"),
+      el("h2", null, "Réglages"),
       choix("Accent", ACCENTS, reglages.accent, (v) => { reglages.accent = v; sauverReglages(); majEtat(); }),
       choix("Vitesse", VITESSES, reglages.vitesse, (v) => { reglages.vitesse = Number(v); sauverReglages(); }),
       el("p", "aide", "Le mode lent aide à bien saisir chaque son. Pour une voix plus belle sur iPhone : " +
         "Réglages › Accessibilité › Contenu énoncé › Voix › Anglais › choisis une voix « Améliorée » (Ava, Zoe, Evan…)."),
-      choix("Sons du jeu", { oui: "Activés", non: "Coupés" }, Sons.actifs() ? "oui" : "non",
-        (v) => { if ((v === "oui") !== Sons.actifs()) Sons.basculer(); }),
+      ligneReglage("Sons du jeu", interrupteurSons()),
+      ligneReglage("Thème sombre", interrupteurTheme(Theme.sombre(), (v) => Theme.appliquer(v))),
       ligneEssai,
       etat,
       bouton("Fermer", "bouton bouton-principal", () => fenetre.close()),
@@ -221,7 +243,7 @@ const Voix = (() => {
     async function majEtat() {
       const { voix, anglaises, accentTrouve } = await choisirVoix();
       if (!anglaises.length) {
-        etat.textContent = "⚠️ Aucune voix anglaise installée.";
+        etat.textContent = "Aucune voix anglaise installée.";
         messageAucuneVoix();
       } else {
         etat.textContent = "Voix utilisée : " + voix.name + " (" + langue(voix) + ")" +

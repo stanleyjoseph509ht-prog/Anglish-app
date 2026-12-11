@@ -23,16 +23,22 @@ const NIVEAUX = [
   { id: "advanced",     fichier: "data/advanced.json",     description: "Réunions et échanges formels" },
 ];
 
-const ICONES_NIVEAUX = { beginner: "🌱", intermediate: "🚀", advanced: "🎩" };
+// Les icônes (Lucide, voir icones.js) de chaque niveau et de chaque section.
+const ICONES_NIVEAUX = { beginner: "sprout", intermediate: "rocket", advanced: "briefcase" };
 
 const ICONES_SECTIONS = {
-  adverbes: "⏱️",
-  adjectifs: "🎨",
-  prepositions: "📍",
-  verbes: "🏃",
-  temps: "🕰️",
-  salutations: "👋",
+  adverbes: "timer",
+  adjectifs: "palette",
+  prepositions: "map-pin",
+  verbes: "footprints",
+  temps: "history",
+  salutations: "hand",
 };
+
+// Un titre précédé de son icône : [<svg>, " Titre"]
+function avecIcone(nom, texte) {
+  return [icone(nom), " " + texte];
+}
 
 
 
@@ -83,7 +89,7 @@ async function afficherAccueil() {
   // Le Défi à deux, bien visible : c'est le mode pour jouer ensemble.
   const defi = lien("#/duel", "carte-defi");
   defi.append(
-    el("span", "carte-defi-icone", "⚔️"),
+    el("span", "carte-defi-icone", icone("swords")),
     el("span", "carte-defi-titre", "Défi à deux"),
     el("span", "carte-defi-texte", "Chacun son tour sur le même téléphone. Qui gagnera ?"),
   );
@@ -99,11 +105,11 @@ async function afficherAccueil() {
 
     const carte = lien("#/" + niveau.id, "carte-niveau niveau-" + niveau.id);
     carte.append(
-      el("span", "carte-niveau-icone", ICONES_NIVEAUX[niveau.id]),
+      el("span", "carte-niveau-icone", icone(ICONES_NIVEAUX[niveau.id])),
       el("span", "badge-cecrl", donnees.cecrl),
       el("span", "carte-titre", donnees.titre),
       el("span", "carte-texte", niveau.description),
-      el("span", "carte-compteur", `✅ ${resume.maitrises} / ${resume.total} maîtrisés`),
+      el("span", "carte-compteur", `${resume.maitrises} / ${resume.total} maîtrisés`),
       barreProgression(resume.maitrises, resume.total),
     );
     liste.append(carte);
@@ -133,13 +139,13 @@ function carteStats(maitrises, total) {
 
   // En-tête : icône + titre
   const entete = el("div", "stats-entete");
-  const icone = el("div", "stats-icone", "📊");
+  const iconeStats = el("div", "stats-icone", icone("chart-column"));
   const titres = el("div");
   titres.append(
     el("p", "stats-titre", "Ma progression"),
     el("p", "stats-sous-titre", parties.length ? `${parties.length} quiz récent${parties.length > 1 ? "s" : ""}` : "Aucun quiz pour l'instant"),
   );
-  entete.append(icone, titres);
+  entete.append(iconeStats, titres);
 
   // Deux colonnes de chiffres
   const colonnes = el("div", "stats-colonnes");
@@ -161,7 +167,7 @@ function carteStats(maitrises, total) {
   contenu.append(entete, colonnes, courbeScores(pourcents));
 
   const pied = el("div", "stats-pied");
-  pied.append(lien("#/erreurs", "stats-bouton", `📝 Refaire mes erreurs (${nbErreurs})`));
+  pied.append(lien("#/erreurs", "stats-bouton", avecIcone("notebook-pen", `Refaire mes erreurs (${nbErreurs})`)));
   contenu.append(pied);
 
   carte.append(contenu);
@@ -172,7 +178,7 @@ function carteStats(maitrises, total) {
 function courbeScores(pourcents) {
   const zone = el("div", "stats-courbe");
   if (pourcents.length < 2) {
-    zone.append(el("p", "stats-vide", "Fais au moins deux quiz pour voir ta courbe de progression 📈"));
+    zone.append(el("p", "stats-vide", "Fais au moins deux quiz pour voir ta courbe de progression."));
     return zone;
   }
   const NS = "http://www.w3.org/2000/svg";
@@ -223,7 +229,7 @@ function barreProgression(valeur, total) {
 
 // La pastille en haut à droite : l'avatar et le prénom de la personne qui joue.
 function majJoueurActif() {
-  // Série 🔥 et points ⚡
+  // Série de jours et points
   const stats = document.getElementById("stats-barre");
   if (stats) {
     const actif = Boolean(Profils.actif());
@@ -231,15 +237,15 @@ function majJoueurActif() {
     if (actif) {
       const serie = Progression.serieJours();
       stats.replaceChildren(
-        el("span", "stat-serie" + (serie ? " allumee" : ""), "🔥 " + serie),
-        el("span", "stat-xp", "⚡ " + Progression.xp()),
+        el("span", "stat-serie" + (serie ? " allumee" : ""), [icone("flame"), String(serie)]),
+        el("span", "stat-xp", [icone("zap"), String(Progression.xp())]),
       );
       stats.title = `${compter(serie, "jour")} d'affilée · ${Progression.xp()} points`;
     }
   }
   const pastille = document.getElementById("joueur-actif");
   const joueur = Profils.actif();
-  pastille.replaceChildren(el("span", "joueur-actif-avatar", joueur ? joueur.avatar : "👤"),
+  pastille.replaceChildren(Profils.avatar(joueur, "joueur-actif-avatar"),
     el("span", "joueur-actif-nom", joueur ? joueur.nom : "Qui joue ?"));
   pastille.title = joueur ? "Changer de joueur (" + joueur.nom + ")" : "Choisir un joueur";
 }
@@ -250,7 +256,7 @@ function afficherProfils() {
 
   const entete = el("header", "entete");
   entete.append(
-    el("h1", "titre", "👋 Qui joue ?"),
+    el("h1", "titre", "Qui joue ?"),
     el("p", "intro", "Chaque personne a son profil et sa propre progression sur ce téléphone."),
   );
   const contenu = [entete];
@@ -263,9 +269,9 @@ function afficherProfils() {
       const carte = el("button", "carte-joueur" + (actif && actif.id === j.id ? " actif" : ""));
       carte.type = "button";
       carte.append(
-        el("span", "carte-joueur-avatar", j.avatar),
+        Profils.avatar(j, "carte-joueur-avatar"),
         el("span", "carte-joueur-nom", j.nom),
-        el("span", "carte-joueur-info", `✅ ${Progression.pour(j.id).totalMaitrises()} maîtrisés`),
+        el("span", "carte-joueur-info", `${Progression.pour(j.id).totalMaitrises()} maîtrisés`),
       );
       if (actif && actif.id === j.id) carte.append(el("span", "carte-joueur-badge", "En train de jouer"));
       carte.addEventListener("click", () => {
@@ -277,7 +283,7 @@ function afficherProfils() {
     }
     contenu.push(grille);
     if (joueurs.length >= 2) {
-      contenu.push(lien("#/duel", "bouton bouton-principal bouton-large", "⚔️ Lancer un Défi à deux"));
+      contenu.push(lien("#/duel", "bouton bouton-principal bouton-large", avecIcone("swords", "Lancer un Défi à deux")));
     }
   }
 
@@ -288,7 +294,7 @@ function afficherProfils() {
     const gerer = el("details", "gerer-joueurs");
     gerer.append(el("summary", null, "Supprimer un profil"));
     for (const j of joueurs) {
-      gerer.append(bouton(`🗑️ ${j.avatar} ${j.nom}`, "bouton bouton-danger", () => {
+      gerer.append(bouton([icone("trash-2"), " " + j.nom], "bouton bouton-danger", () => {
         if (confirm(`Supprimer le profil de ${j.nom} et toute sa progression ?`)) {
           Profils.supprimer(j.id);
           Progression.recharger();
@@ -304,7 +310,7 @@ function afficherProfils() {
 // Le formulaire « Ajouter un joueur » : un prénom et un avatar.
 function formulaireJoueur(premier) {
   const form = el("form", "form-joueur");
-  form.append(el("h2", "sous-titre", premier ? "Mon profil" : "➕ Ajouter un joueur"));
+  form.append(el("h2", "sous-titre", premier ? "Mon profil" : "Ajouter un joueur"));
 
   const champ = el("input", "champ-texte");
   champ.type = "text";
@@ -320,7 +326,7 @@ function formulaireJoueur(premier) {
   avatars.setAttribute("role", "radiogroup");
   avatars.setAttribute("aria-label", "Avatar");
   for (const a of Profils.AVATARS) {
-    const b = bouton(a, "choix-avatar" + (a === avatar ? " actif" : ""), () => {
+    const b = bouton(Profils.avatar({ avatar: a }), "choix-avatar" + (a === avatar ? " actif" : ""), () => {
       avatar = a;
       for (const autre of avatars.children) {
         autre.classList.toggle("actif", autre === b);
@@ -345,7 +351,7 @@ function formulaireJoueur(premier) {
       Progression.recharger();
       location.hash = "#/";
     } catch (err) {
-      erreur.textContent = "⚠️ " + err.message;
+      erreur.replaceChildren(icone("triangle-alert"), " " + err.message);
       erreur.hidden = false;
     }
   });
@@ -358,13 +364,13 @@ function afficherDuel() {
   const entete = el("header", "entete entete-defi");
   entete.append(
     lienRetour("#/", "Accueil"),
-    el("h1", "titre", "⚔️ Défi à deux"),
+    el("h1", "titre", avecIcone("swords", "Défi à deux")),
     el("p", "intro", "10 questions, chacun son tour : passez-vous le téléphone !"),
   );
   if (joueurs.length < 2) {
     const vide = el("div", "vide");
     vide.append(el("p", null, "Il faut deux profils pour lancer un défi."),
-      lien("#/profils", "bouton bouton-principal", "➕ Ajouter un joueur"));
+      lien("#/profils", "bouton bouton-principal", avecIcone("plus", "Ajouter un joueur")));
     afficher(entete, vide);
     return;
   }
@@ -375,7 +381,7 @@ function afficherDuel() {
   let niveauChoisi = NIVEAUX[0].id;
 
   const grille = el("div", "liste-joueurs");
-  const lancer = el("button", "bouton bouton-principal bouton-large", "⚔️ Lancer le défi");
+  const lancer = el("button", "bouton bouton-principal bouton-large", avecIcone("swords", "Lancer le défi"));
   lancer.type = "button";
 
   function majJoueurs() {
@@ -390,7 +396,7 @@ function afficherDuel() {
     const carte = el("button", "carte-joueur");
     carte.type = "button";
     carte.dataset.id = j.id;
-    carte.append(el("span", "carte-joueur-avatar", j.avatar), el("span", "carte-joueur-nom", j.nom),
+    carte.append(Profils.avatar(j, "carte-joueur-avatar"), el("span", "carte-joueur-nom", j.nom),
       el("span", "carte-joueur-badge"));
     carte.addEventListener("click", () => {
       if (choisis.includes(j.id)) choisis = choisis.filter((id) => id !== j.id);
@@ -403,7 +409,7 @@ function afficherDuel() {
 
   const niveaux = el("nav", "bascule choix-niveau-defi");
   for (const n of NIVEAUX) {
-    const b = bouton(ICONES_NIVEAUX[n.id] + " " + ({ beginner: "Débutant", intermediate: "Intermédiaire", advanced: "Soutenu" }[n.id]),
+    const b = bouton(avecIcone(ICONES_NIVEAUX[n.id], { beginner: "Débutant", intermediate: "Intermédiaire", advanced: "Soutenu" }[n.id]),
       "bascule-option" + (n.id === niveauChoisi ? " actif" : ""), () => {
         niveauChoisi = n.id;
         for (const autre of niveaux.children) autre.classList.toggle("actif", autre === b);
@@ -441,8 +447,8 @@ async function afficherNiveau(niveauId) {
   const entete = el("header", "entete niveau-" + niveauId);
   entete.append(
     lienRetour("#/", "Niveaux"),
-    el("h1", "titre", ICONES_NIVEAUX[niveauId] + " " + donnees.titre),
-    el("p", "intro", `Niveau ${donnees.cecrl} · ✅ ${resume.maitrises} / ${resume.total} maîtrisés`),
+    el("h1", "titre", avecIcone(ICONES_NIVEAUX[niveauId], donnees.titre)),
+    el("p", "intro", `Niveau ${donnees.cecrl} · ${resume.maitrises} / ${resume.total} maîtrisés`),
   );
 
   const liste = el("nav", "liste-sections niveau-" + niveauId);
@@ -453,16 +459,16 @@ async function afficherNiveau(niveauId) {
     textes.append(
       el("span", "carte-titre", section.titre),
       el("span", "carte-compteur",
-        `${section.elements.length} éléments · ✅ ${r.maitrises} maîtrisés` +
+        `${section.elements.length} éléments · ${r.maitrises} maîtrisés` +
         (r.dernier ? ` · dernier quiz ${r.dernier.score}/${r.dernier.total}` : "")),
       barreProgression(r.maitrises, r.total),
     );
-    carte.append(el("span", "carte-icone", ICONES_SECTIONS[section.id] || "📘"), textes);
+    carte.append(el("span", "carte-icone", icone(ICONES_SECTIONS[section.id] || "book")), textes);
     liste.append(carte);
   }
 
   const quizNiveau = lien(`#/${niveauId}/quiz`, "bouton bouton-principal bouton-large",
-    "❓ Quiz sur tout le niveau" + (resume.dernier ? ` (dernier : ${resume.dernier.score}/${resume.dernier.total})` : ""));
+    avecIcone("circle-help", "Quiz sur tout le niveau" + (resume.dernier ? ` (dernier : ${resume.dernier.score}/${resume.dernier.total})` : "")));
 
   afficher(entete, quizNiveau, liste);
 }
@@ -475,10 +481,10 @@ async function afficherNiveau(niveauId) {
 // Les modes d'entraînement. Chaque mode vient d'un autre fichier (micro.js, flashcards.js, quiz.js) ;
 // « typeof » vérifie que le fichier a bien été chargé avant de s'en servir.
 function modesDisponibles() {
-  const modes = [{ id: "", nom: "📖 Liste" }];
-  if (typeof Micro !== "undefined") modes.push({ id: "repete", nom: "🎤 Répète après moi", ecran: Micro.ecran });
-  if (typeof Flashcards !== "undefined") modes.push({ id: "flashcards", nom: "🃏 Flashcards", ecran: Flashcards.ecran });
-  if (typeof Quiz !== "undefined") modes.push({ id: "quiz", nom: "❓ Quiz", ecran: Quiz.ecranSection });
+  const modes = [{ id: "", icone: "book-open", nom: "Liste" }];
+  if (typeof Micro !== "undefined") modes.push({ id: "repete", icone: "mic", nom: "Répète après moi", ecran: Micro.ecran });
+  if (typeof Flashcards !== "undefined") modes.push({ id: "flashcards", icone: "layers", nom: "Flashcards", ecran: Flashcards.ecran });
+  if (typeof Quiz !== "undefined") modes.push({ id: "quiz", icone: "circle-help", nom: "Quiz", ecran: Quiz.ecranSection });
   return modes;
 }
 
@@ -487,7 +493,7 @@ function barreModes(niveauId, sectionId, modeActuel) {
   const barre = el("nav", "barre-modes");
   for (const mode of modesDisponibles()) {
     const adresse = `#/${niveauId}/${sectionId}` + (mode.id ? "/" + mode.id : "");
-    const a = lien(adresse, "mode" + (mode.id === modeActuel ? " actif" : ""), mode.nom);
+    const a = lien(adresse, "mode" + (mode.id === modeActuel ? " actif" : ""), avecIcone(mode.icone, mode.nom));
     barre.append(a);
   }
   return barre;
@@ -514,7 +520,7 @@ async function afficherSection(niveauId, sectionId, modeId = "") {
   const entete = el("header", "entete niveau-" + niveauId);
   entete.append(
     lienRetour("#/" + niveauId, donnees.titre),
-    el("h1", "titre", (ICONES_SECTIONS[section.id] || "") + " " + section.titre),
+    el("h1", "titre", avecIcone(ICONES_SECTIONS[section.id] || "book", section.titre)),
     el("p", "intro", compter(section.elements.length, "élément")),
   );
 
@@ -546,10 +552,10 @@ function carteResume(elements, index, niveauId, sectionId) {
     el("span", "carte-resume-fr", element.fr),
   );
   carte.append(
-    el("span", "carte-resume-numero", maitrise ? "✓" : String(index + 1)),
+    el("span", "carte-resume-numero", maitrise ? icone("check") : String(index + 1)),
     textes,
     Voix.bouton(element.formes ? element.formes.base : element.en, null),
-    el("span", "carte-resume-fleche", "›"),
+    el("span", "carte-resume-fleche", icone("chevron-right")),
   );
   const ouvrir = () => ouvrirFiche(elements, index, niveauId, sectionId);
   carte.addEventListener("click", ouvrir);
@@ -571,13 +577,13 @@ function ouvrirFiche(elements, index, niveauId, sectionId) {
   fiche.className = "fiche niveau-" + niveauId;
   const element = elements[index];
   const haut = el("div", "fiche-haut");
-  const precedent = bouton("‹", "bouton-icone fiche-nav", () => ouvrirFiche(elements, index - 1, niveauId, sectionId));
-  const suivant = bouton("›", "bouton-icone fiche-nav", () => ouvrirFiche(elements, index + 1, niveauId, sectionId));
+  const precedent = bouton(icone("chevron-left"), "bouton-icone fiche-nav", () => ouvrirFiche(elements, index - 1, niveauId, sectionId));
+  const suivant = bouton(icone("chevron-right"), "bouton-icone fiche-nav", () => ouvrirFiche(elements, index + 1, niveauId, sectionId));
   precedent.disabled = index === 0;
   suivant.disabled = index === elements.length - 1;
   precedent.setAttribute("aria-label", "Élément précédent");
   suivant.setAttribute("aria-label", "Élément suivant");
-  const fermer = bouton("✕", "bouton-icone", () => fiche.close());
+  const fermer = bouton(icone("x"), "bouton-icone", () => fiche.close());
   fermer.setAttribute("aria-label", "Fermer");
   haut.append(precedent, el("span", "fiche-position", `${index + 1} / ${elements.length}`), suivant, fermer);
 
@@ -589,7 +595,7 @@ function ouvrirFiche(elements, index, niveauId, sectionId) {
   fiche.scrollTop = 0;
 }
 
-// Une ligne « texte + bouton 🔊 ».
+// Une ligne « texte + bouton haut-parleur ».
 function ligneAvecEcoute(classe, texte) {
   const ligne = el("div", "ligne-ecoute");
   const p = el("p", classe, texte);
@@ -637,17 +643,17 @@ function carteElement(element, niveauId, sectionId) {
   }
 
   if (element.note) {
-    carte.append(el("p", "note", "💡 " + element.note));
+    carte.append(el("p", "note", [icone("lightbulb"), " " + element.note]));
   }
 
   if (element.a_verifier) {
-    carte.append(el("p", "a-verifier", "⚠️ Élément à vérifier" + (element.raison_verif ? " : " + element.raison_verif : "")));
+    carte.append(el("p", "a-verifier", [icone("triangle-alert"), " Élément à vérifier" + (element.raison_verif ? " : " + element.raison_verif : "")]));
   }
 
   // Élément maîtrisé ? (la progression est enregistrée par progression.js)
   if (typeof Progression !== "undefined" && Progression.estMaitrise(niveauId, sectionId, element.id)) {
     carte.classList.add("maitrise");
-    carte.prepend(el("p", "etiquette-maitrise", "✅ Maîtrisé"));
+    carte.prepend(el("p", "etiquette-maitrise", avecIcone("circle-check", "Maîtrisé")));
   }
 
   if (element.sources) {
@@ -728,7 +734,7 @@ async function router() {
 
 // Quand l'adresse change (clic sur un lien, bouton Retour du navigateur), on réaffiche.
 window.addEventListener("hashchange", router);
-// Après chaque réponse : la barre du haut (🔥 ⚡) se met à jour, avec un petit rebond.
+// Après chaque réponse : la barre du haut (série et points) se met à jour, avec un petit rebond.
 window.addEventListener("progression", () => {
   majJoueurActif();
   const xp = document.querySelector(".stat-xp");
@@ -740,6 +746,10 @@ document.addEventListener("click", (e) => {
 }, true);
 
 // Les boutons fixes de la page : Réglages et Répéter.
+// Les icônes écrites dans index.html (<span data-icone="house">) sont dessinées ici.
+for (const place of document.querySelectorAll("[data-icone]")) {
+  place.append(icone(place.dataset.icone));
+}
 document.getElementById("bouton-reglages").addEventListener("click", () => Voix.ouvrirReglages());
 document.getElementById("bouton-repeter").addEventListener("click", () => Voix.repeter());
 

@@ -43,6 +43,21 @@ Les fichiers bruts téléchargés sont dans `sources-brutes/` (non envoyé sur G
 - Crédit : The CEFR-J Wordlist Version 1.5, compiled by Yukio Tono, Tokyo University of Foreign Studies ;
   Octanove Vocabulary Profile C1/C2 1.0, Octanove Labs
 
+## Icônes : Lucide
+- Site : https://lucide.dev — paquet npm `lucide-static` 1.89.0
+- Licence : ISC (usage libre, garder la mention de copyright)
+- Utilisation : les icônes de l'interface, copiées dans `js/icones.js` par `scripts/faire_icones.py`.
+
+## Police : Google Sans Flex
+- Fiche : https://fonts.google.com/specimen/Google+Sans+Flex — fichier pris dans le paquet npm
+  `@fontsource-variable/google-sans-flex` 5.3.5 (sous-ensemble latin)
+- Licence : SIL Open Font License 1.1 (texte complet : `polices/OFL-google-sans-flex.txt`)
+
+## Dessins des commandes (haut-parleur, micro, ampoule, Modèle, jour / nuit)
+- Fournis par l'utilisateur sous forme de code HTML/SVG, adaptés en boutons.
+- Les dessins du micro suivent Bootstrap Icons (licence MIT) ; ceux de « Modèle » suivent
+  Font Awesome Free (icônes CC BY 4.0).
+
 ## Ce qui est rédigé par l'assistant
 - Les notes d'usage (registre, pièges) et les règles des temps (formation, usage).
 - Chaque élément l'indique dans son champ `sources`. Une traduction qui ne vient

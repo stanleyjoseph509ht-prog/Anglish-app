@@ -67,7 +67,7 @@ const Quiz = (() => {
     if (mauvaises.length < 3) return null;
     return {
       type: "audio",
-      consigne: "🎧 Écoute et choisis ce que tu entends",
+      consigne: "Écoute et choisis ce que tu entends",
       aEcouter: bonne,
       choix: melanger([bonne, ...mauvaises]),
       bonne,
@@ -79,7 +79,7 @@ const Quiz = (() => {
     const e = item.element;
     return {
       type: "oral",
-      consigne: "🎤 Dis-le en anglais au micro",
+      consigne: "Dis-le en anglais au micro",
       enonce: e.fr,
       bonne: e.formes ? e.formes.base : e.en,
     };
@@ -186,7 +186,7 @@ const Quiz = (() => {
     function texteCompteur(numero) {
       if (!duel) return `Question ${numero} / ${questions.length} · Score : ${score}`;
       const [a, b] = joueurs;
-      return `Question ${numero} / ${questions.length} · ${a.avatar} ${a.nom} ${points[0]} – ${points[1]} ${b.nom} ${b.avatar}`;
+      return `Question ${numero} / ${questions.length} · ${a.nom} ${points[0]} – ${points[1]} ${b.nom}`;
     }
 
     const compteur = el("p", "intro");
@@ -203,7 +203,7 @@ const Quiz = (() => {
       avancement.replaceChildren(barreAvancement(position, questions.length));
 
       const carte = el("div", "carte-question" + (duel ? " tour-joueur-" + (tour + 1) : ""));
-      if (duel) carte.append(el("p", "tour-joueur", `${joueur.avatar} À toi, ${joueur.nom} !`));
+      if (duel) carte.append(el("p", "tour-joueur", [Profils.avatar(joueur, "avatar-mini"), `À toi, ${joueur.nom} !`]));
       carte.append(mascotte(null, "ours-quiz")); // l'ours suit la partie et réagit à chaque réponse
       carte.append(el("p", "consigne", q.consigne));
       if (items.length > 0 && q.item.sectionTitre && cle.indexOf("/") === -1) {
@@ -216,12 +216,12 @@ const Quiz = (() => {
       } else if (q.type === "trous") {
         const p = el("p", "enonce enonce-phrase", q.phrase);
         const ligne = el("div", "ligne-ecoute");
-        // 🔊 de la question : pour une phrase à trous, on lit la phrase avec une pause à la place du trou
+        // Le haut-parleur de la question : pour une phrase à trous, on lit la phrase avec une pause à la place du trou
         ligne.append(p, Voix.bouton(q.phrase.replace("____", "…"), null, "Écouter la question"));
         carte.append(ligne);
       } else if (q.type === "audio") {
-        const grosBouton = bouton("🔊 Écouter", "bouton bouton-principal bouton-gros", () => Voix.dire(q.aEcouter));
-        const lent = bouton("🐢 Lentement", "bouton", () => Voix.dire(q.aEcouter, null, 0.7));
+        const grosBouton = bouton([haut_parleur(), "Écouter"], "bouton bouton-principal bouton-gros", () => Voix.dire(q.aEcouter));
+        const lent = bouton([icone("turtle"), "Lentement"], "bouton", () => Voix.dire(q.aEcouter, null, 0.7));
         const actions = el("div", "actions-ecoute");
         actions.append(grosBouton, lent);
         carte.append(actions);
@@ -231,7 +231,7 @@ const Quiz = (() => {
       const zoneReponse = el("div", "zone-reponse");
       const correction = el("div", "correction");
       correction.setAttribute("aria-live", "polite");
-      const suivant = bouton(position + 1 < questions.length ? "Question suivante ▶" : "Voir mon score ▶",
+      const suivant = bouton([position + 1 < questions.length ? "Question suivante" : "Voir mon score", icone("chevron-right")],
         "bouton bouton-principal", () => { position++; montrer(); });
       suivant.hidden = true;
 
@@ -244,7 +244,7 @@ const Quiz = (() => {
           combo++;
           if (duel) points[tour]++;
           if (!duel && combo >= 3) {
-            feliciter(`🔥 Combo x${combo} !`);
+            feliciter(`Combo x${combo} !`);
             Sons.combo();
           } else {
             feliciter(duel ? `+1 pour ${joueur.nom} !` : undefined);
@@ -267,18 +267,21 @@ const Quiz = (() => {
       }
 
       if (q.type === "oral") {
-        const parler = bouton("🎤 Répondre", "bouton bouton-micro", async () => {
+        const parler = boutonMicro("Répondre", "bouton-micro", async () => {
           parler.disabled = true;
-          parler.textContent = "🎙️ Je t'écoute…";
+          parler.classList.add("actif");
+          parler.texte("Je t'écoute…");
           try {
             const entendus = await Micro.ecouter();
             const r = Micro.comparer(q.bonne, entendus);
             valider(r.score >= SEUIL_ORAL, r.entendu);
-            parler.textContent = "🎤 Répondre";
+            parler.classList.remove("actif");
+            parler.texte("Répondre");
           } catch (erreur) {
             parler.disabled = false;
-            parler.textContent = "🎤 Réessayer";
-            correction.replaceChildren(el("p", "erreur-micro", "⚠️ " + erreur.message));
+            parler.classList.remove("actif");
+            parler.texte("Réessayer");
+            correction.replaceChildren(el("p", "erreur-micro", [icone("triangle-alert"), erreur.message]));
           }
         });
         const passer = bouton("Je ne sais pas", "bouton", () => { parler.disabled = true; valider(false, "—"); });
@@ -313,8 +316,9 @@ const Quiz = (() => {
     function montrerCorrection(correction, q, juste, reponseDonnee) {
       const e = q.item.element;
       const blocs = [];
+      // L'ampoule s'allume quand on a trouvé.
       blocs.push(el("p", juste ? "verdict verdict-juste" : "verdict verdict-faux",
-        juste ? "✅ Bonne réponse !" : `❌ La bonne réponse : « ${q.bonne} »`));
+        [ampoule(juste), el("span", null, juste ? "Bonne réponse !" : `La bonne réponse : « ${q.bonne} »`)]));
       if (q.type === "oral") blocs.push(el("p", "entendu", `J'ai entendu : « ${reponseDonnee} »`));
 
       // L'explication en français.
@@ -325,7 +329,7 @@ const Quiz = (() => {
         blocs.push(el("p", null, `« ${texteAnglais(e)} » = ${e.fr}.`));
       }
       if (q.explicationForme) blocs.push(el("p", null, q.explicationForme));
-      if (e.note) blocs.push(el("p", "note", "💡 " + e.note));
+      if (e.note) blocs.push(el("p", "note", [icone("lightbulb"), e.note]));
 
       // Écouter la bonne prononciation.
       const aEcouter = q.type === "trous" ? q.aEcouter : q.bonne;
@@ -347,12 +351,12 @@ const Quiz = (() => {
       const bulle = score === questions.length ? "Incroyable, sans faute !" : score >= questions.length * 0.7 ? "Très bien joué !" : "On continue, tu progresses !";
       const blocs = [mascotte(bulle, "mascotte-fin"), el("p", "score-final", `${score} / ${questions.length}`)];
       if (score >= questions.length * 0.7) {
-        feliciter(score === questions.length ? "🏆 Sans faute !" : "Bravo !");
+        feliciter(score === questions.length ? "Sans faute !" : "Bravo !");
         Sons.fete();
         setTimeout(() => reactionOurs("fete"), 50);
       }
-      blocs.push(el("p", "aide", score === questions.length ? "🏆 Sans faute, bravo !"
-        : score >= questions.length * 0.7 ? "👍 Très bien ! Revois tes erreurs ci-dessous." : "💪 Continue, revois tes erreurs ci-dessous."));
+      blocs.push(el("p", "aide", score === questions.length ? "Sans faute, bravo !"
+        : score >= questions.length * 0.7 ? "Très bien ! Revois tes erreurs ci-dessous." : "Continue, revois tes erreurs ci-dessous."));
 
       if (erreurs.length) {
         blocs.push(el("h2", "sous-titre", "Mes erreurs"));
@@ -365,12 +369,12 @@ const Quiz = (() => {
           liste.append(li);
         }
         blocs.push(liste);
-        blocs.push(bouton("🔁 Refaire mes erreurs", "bouton bouton-principal", () => {
+        blocs.push(bouton([icone("rotate-ccw"), "Refaire mes erreurs"], "bouton bouton-principal", () => {
           afficher(...partie({ titre: "Refaire mes erreurs", retour, retourTexte, items: erreurs, cle: "erreurs", niveauClasse }));
           window.scrollTo(0, 0);
         }));
       }
-      blocs.push(bouton("🔀 Nouvelle partie", "bouton", () => {
+      blocs.push(bouton([icone("shuffle"), "Nouvelle partie"], "bouton", () => {
         afficher(...partie({ titre, retour, retourTexte, items, cle, niveauClasse }));
         window.scrollTo(0, 0);
       }));
@@ -391,8 +395,8 @@ const Quiz = (() => {
       Progression.recharger(); // le profil actif relit sa progression, mise à jour pendant le défi
       compteur.textContent = "Défi terminé";
       const gagnant = points[0] === points[1] ? null : joueurs[points[0] > points[1] ? 0 : 1];
-      const bulle = gagnant ? `${gagnant.avatar} ${gagnant.nom} gagne le défi !` : "Égalité parfaite ! 🤝";
-      feliciter(gagnant ? "🏆 " + gagnant.nom + " !" : "Égalité !");
+      const bulle = gagnant ? `${gagnant.nom} gagne le défi !` : "Égalité parfaite !";
+      feliciter(gagnant ? gagnant.nom + " !" : "Égalité !");
       Sons.fete();
       setTimeout(() => reactionOurs("fete"), 50);
 
@@ -400,11 +404,11 @@ const Quiz = (() => {
       joueurs.forEach((j, i) => {
         const case_ = el("div", "case-duel" + (gagnant === j ? " gagnant" : ""));
         case_.append(
-          el("span", "case-duel-avatar", j.avatar),
+          Profils.avatar(j, "case-duel-avatar"),
           el("span", "case-duel-nom", j.nom),
           el("span", "case-duel-score", `${points[i]} / ${parJoueur}`),
         );
-        if (gagnant === j) case_.prepend(el("span", "case-duel-couronne", "👑"));
+        if (gagnant === j) case_.prepend(el("span", "case-duel-couronne", icone("crown")));
         tableau.append(case_);
       });
       const blocs = [mascotte(bulle, "mascotte-fin"), tableau];
@@ -415,23 +419,23 @@ const Quiz = (() => {
         for (const item of erreurs) {
           const e = item.element;
           const li = el("li", "ligne-ecoute");
-          li.append(el("span", null, `${item.joueur.avatar} ${texteAnglais(e)} = ${e.fr}`),
+          li.append(el("span", "erreur-joueur", [Profils.avatar(item.joueur, "avatar-mini"), `${texteAnglais(e)} = ${e.fr}`]),
             Voix.bouton(e.formes ? e.formes.base : e.en, null));
           liste.append(li);
         }
         blocs.push(liste, el("p", "aide", "Ces erreurs sont aussi dans « Mes erreurs » du profil de chacun."));
       }
-      blocs.push(bouton("⚔️ Revanche", "bouton bouton-principal", () => {
+      blocs.push(bouton([icone("swords"), "Revanche"], "bouton bouton-principal", () => {
         afficher(...partie({ titre, retour, retourTexte, items, cle, niveauClasse, joueurs }));
         window.scrollTo(0, 0);
       }));
-      blocs.push(lien("#/duel", "bouton", "🔀 Changer de défi"));
+      blocs.push(lien("#/duel", "bouton", [icone("shuffle"), "Changer de défi"]));
       zone.replaceChildren(...blocs);
       window.scrollTo(0, 0);
     }
 
     const entete = el("header", "entete " + (niveauClasse || ""));
-    entete.append(lienRetour(retour, retourTexte), el("h1", "titre", (duel ? "⚔️ " : "❓ ") + titre), compteur, avancement);
+    entete.append(lienRetour(retour, retourTexte), el("h1", "titre", titre), compteur, avancement);
     montrer();
     return [entete, zone];
   }
@@ -484,8 +488,8 @@ const Quiz = (() => {
     }
     if (items.length === 0) {
       const entete = el("header", "entete");
-      entete.append(lienRetour("#/", "Accueil"), el("h1", "titre", "🔁 Mes erreurs"));
-      return [entete, el("p", "vide", "Aucune erreur enregistrée pour l'instant. Fais un quiz : tes erreurs apparaîtront ici. 🎉")];
+      entete.append(lienRetour("#/", "Accueil"), el("h1", "titre", "Mes erreurs"));
+      return [entete, el("p", "vide", "Aucune erreur enregistrée pour l'instant. Fais un quiz : tes erreurs apparaîtront ici.")];
     }
     return partie({
       titre: `Mes erreurs (${items.length})`,

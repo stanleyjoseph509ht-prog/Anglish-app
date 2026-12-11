@@ -93,13 +93,22 @@ automatiquement.
 
 ## Le style de l'interface
 
-Un style ludique, « comme un jeu », tout en CSS (aucune image ni police téléchargée) :
-- une mascotte (tête d'ours dessinée en CSS) sur l'accueil, au chargement et en fin de partie ;
-- de gros boutons en relief qui s'enfoncent quand on appuie (réponses du quiz) ;
-- une carte sombre « Ma progression » avec la courbe des derniers quiz ;
-- un égaliseur dans la barre du haut qui bouge pendant que la voix parle ;
-- des onglets en pilule pour passer de Liste à Répète, Flashcards et Quiz ;
-- des étoiles « Bravo ! » à chaque bonne réponse.
+Un style sobre et net, mauve, pensé pour le téléphone :
+- police **Google Sans Flex** (fichier dans `polices/`, licence OFL), aucun appel à Google ;
+- icônes **Lucide** dessinées au trait (`js/icones.js`, licence ISC), à la place des émojis ;
+- un haut-parleur rond pour écouter chaque mot ou phrase (les ondes bougent pendant la lecture) ;
+- un micro rond pour parler et s'enregistrer (il devient rouge pendant l'écoute) ;
+- une ampoule qui s'allume quand la réponse est juste ;
+- dans les Réglages : interrupteur des sons du jeu (haut-parleur / barré) et
+  interrupteur jour / nuit pour le **thème sombre** (par défaut, l'app suit le réglage du téléphone) ;
+- la mascotte : une tête d'ours dessinée en CSS, qui réagit aux réponses.
+
+### Icônes : en ajouter une
+Les icônes viennent du paquet npm `lucide-static`. Pour en ajouter, télécharge le paquet
+(`npm pack lucide-static`), décompresse-le dans un dossier à part, puis relance avec la liste
+complète des noms (ceux déjà présents + le nouveau) :
+
+    python3 -I scripts/faire_icones.py <dossier>/package/icons js/icones.js "mic house …"
 
 ## Organisation des fichiers
 

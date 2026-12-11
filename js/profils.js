@@ -16,12 +16,21 @@ const Profils = (() => {
   // Avant les profils, la progression était rangée ici : on la donne au premier profil créé.
   const CLE_ANCIENNE = "parler-anglais-progression";
   const MAX = 6;
-  const AVATARS = ["🦊", "🐼", "🐯", "🐸", "🐵", "🦁", "🐨", "🐙", "🦄", "🐧"];
+  // Les avatars : des icônes d'animaux (Lucide), chacune avec sa couleur.
+  const AVATARS = ["cat", "panda", "rabbit", "bird", "dog", "fish", "squirrel", "turtle", "snail", "origami"];
+  const COULEURS = ["#7c3aed", "#0f766e", "#db2777", "#2563eb", "#ea580c", "#0891b2", "#b45309", "#16a34a", "#9333ea", "#475569"];
+  // Les anciens avatars (emojis) deviennent l'icône à la même place dans la liste.
+  const ANCIENS = ["🦊", "🐼", "🐯", "🐸", "🐵", "🦁", "🐨", "🐙", "🦄", "🐧"];
 
   function lire() {
     try {
       const d = JSON.parse(localStorage.getItem(CLE));
-      if (d && Array.isArray(d.liste)) return d;
+      if (d && Array.isArray(d.liste)) {
+        for (const p of d.liste) {
+          if (!AVATARS.includes(p.avatar)) p.avatar = AVATARS[Math.max(0, ANCIENS.indexOf(p.avatar))];
+        }
+        return d;
+      }
     } catch (e) {
       // Données abîmées : on repart d'une liste vide plutôt que de planter.
     }
@@ -97,5 +106,14 @@ const Profils = (() => {
     sauver();
   }
 
-  return { liste, actif, choisir, ajouter, supprimer, cleProgression, AVATARS, MAX };
+  // L'avatar d'un profil : son icône dans une pastille de sa couleur.
+  function avatar(profil, classe) {
+    const nom = profil && AVATARS.includes(profil.avatar) ? profil.avatar : "user";
+    const pastille = el("span", "avatar " + (classe || ""));
+    pastille.style.setProperty("--avatar", COULEURS[Math.max(0, AVATARS.indexOf(nom))]);
+    pastille.append(icone(nom));
+    return pastille;
+  }
+
+  return { liste, actif, choisir, ajouter, supprimer, cleProgression, avatar, AVATARS, COULEURS, MAX };
 })();
