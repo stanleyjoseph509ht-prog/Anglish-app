@@ -1,2 +1,169 @@
-/* Styles de l'app : couleurs, tailles, mise en page ordinateur + téléphone.
-   Rempli à l'étape 2. */
+/* style.css — l'apparence de l'app.
+   Pensé d'abord pour le téléphone (une colonne), puis élargi sur ordinateur. */
+
+/* ---------- 1. Les couleurs et tailles, réunies en un seul endroit ---------- */
+/* Ce sont des « variables CSS » : on les change ici, tout le site suit. */
+:root {
+  --fond: #f6f7fb;
+  --carte: #ffffff;
+  --texte: #1d2433;
+  --texte-doux: #5b6478;
+  --bordure: #e3e6ee;
+  --accent: #2f6fde;
+  --debutant: #1f9d6b;
+  --intermediaire: #2f6fde;
+  --soutenu: #7a4cd6;
+  --rayon: 14px;
+  --ombre: 0 1px 3px rgba(20, 30, 60, 0.08);
+}
+
+/* ---------- 2. Base de la page ---------- */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* Le contenu reste centré et ne s'étire pas trop sur grand écran. */
+#app, .pied-de-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+.titre { font-size: 1.8rem; margin: 8px 0 4px; }
+.intro { color: var(--texte-doux); margin: 0 0 20px; }
+
+a { color: var(--accent); }
+
+.retour {
+  display: inline-block;
+  padding: 8px 0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ---------- 3. Couleur propre à chaque niveau ---------- */
+/* La variable --niveau prend une couleur différente selon la classe. */
+.niveau-beginner     { --niveau: var(--debutant); }
+.niveau-intermediate { --niveau: var(--intermediaire); }
+.niveau-advanced     { --niveau: var(--soutenu); }
+
+.entete { border-bottom: 3px solid var(--niveau); margin-bottom: 20px; }
+.entete .retour { color: var(--niveau); }
+
+/* ---------- 4. Cartes cliquables (niveaux et sections) ---------- */
+.liste-niveaux, .liste-sections {
+  display: grid;
+  gap: 12px;
+}
+
+.carte-niveau, .carte-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 18px 20px;
+  min-height: 64px;            /* assez grand pour un doigt */
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+  color: var(--texte);
+  text-decoration: none;
+  transition: transform 0.1s, border-color 0.1s;
+}
+
+.carte-niveau:hover, .carte-section:hover,
+.carte-niveau:focus-visible, .carte-section:focus-visible {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.carte-niveau { border-left: 6px solid var(--niveau); }
+
+.badge-cecrl {
+  align-self: flex-start;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--niveau);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.carte-titre { font-size: 1.25rem; font-weight: 700; }
+.carte-texte { color: var(--texte-doux); }
+.carte-compteur { color: var(--texte-doux); font-size: 0.9rem; }
+
+/* Les sections : icône à gauche, titre au milieu, compteur à droite. */
+.carte-section {
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+}
+.carte-section .carte-icone { font-size: 1.6rem; }
+.carte-section .carte-titre { flex: 1; font-size: 1.1rem; }
+
+/* ---------- 5. Cartes des éléments (mot, exemple, note) ---------- */
+.liste-elements { display: grid; gap: 12px; }
+
+.carte-element {
+  padding: 16px 18px;
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+}
+
+.carte-element p { margin: 0; }
+.mot-en { font-size: 1.3rem; font-weight: 700; }
+.mot-fr { color: var(--texte-doux); margin-bottom: 10px !important; }
+
+.exemple {
+  padding: 10px 12px;
+  margin: 10px 0;
+  background: var(--fond);
+  border-radius: 10px;
+}
+.exemple-en { font-weight: 600; }
+.exemple-fr { color: var(--texte-doux); font-style: italic; }
+
+.regle {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 12px;
+  margin: 8px 0;
+}
+.regle dt { font-weight: 700; color: var(--texte-doux); }
+.regle dd { margin: 0; }
+
+.note { font-size: 0.95rem; }
+.a-verifier { color: #b45309; font-size: 0.9rem; margin-top: 6px !important; }
+.source { color: var(--texte-doux); font-size: 0.78rem; margin-top: 8px !important; }
+
+.vide, .erreur {
+  padding: 24px;
+  background: var(--carte);
+  border: 1px dashed var(--bordure);
+  border-radius: var(--rayon);
+  color: var(--texte-doux);
+  text-align: center;
+}
+
+/* ---------- 6. Pied de page (crédits des sources) ---------- */
+.pied-de-page {
+  color: var(--texte-doux);
+  font-size: 0.8rem;
+  border-top: 1px solid var(--bordure);
+}
+
+/* ---------- 7. Sur un écran large : les niveaux côte à côte ---------- */
+@media (min-width: 700px) {
+  .liste-niveaux { grid-template-columns: repeat(3, 1fr); }
+  .liste-sections { grid-template-columns: repeat(2, 1fr); }
+}
