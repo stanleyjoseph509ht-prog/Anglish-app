@@ -180,6 +180,7 @@ const Quiz = (() => {
     let position = 0;
     let score = 0;
     const points = [0, 0]; // Défi à deux : les points de chaque joueur
+    let combo = 0;         // bonnes réponses d'affilée
     const erreurs = [];
 
     function texteCompteur(numero) {
@@ -203,6 +204,7 @@ const Quiz = (() => {
 
       const carte = el("div", "carte-question" + (duel ? " tour-joueur-" + (tour + 1) : ""));
       if (duel) carte.append(el("p", "tour-joueur", `${joueur.avatar} À toi, ${joueur.nom} !`));
+      carte.append(mascotte(null, "ours-quiz")); // l'ours suit la partie et réagit à chaque réponse
       carte.append(el("p", "consigne", q.consigne));
       if (items.length > 0 && q.item.sectionTitre && cle.indexOf("/") === -1) {
         carte.append(el("p", "origine", q.item.sectionTitre));
@@ -239,9 +241,19 @@ const Quiz = (() => {
         repondu = true;
         if (juste) {
           score++;
+          combo++;
           if (duel) points[tour]++;
-          feliciter(duel ? `+1 pour ${joueur.nom} !` : undefined);
+          if (!duel && combo >= 3) {
+            feliciter(`🔥 Combo x${combo} !`);
+            Sons.combo();
+          } else {
+            feliciter(duel ? `+1 pour ${joueur.nom} !` : undefined);
+          }
         } else {
+          combo = 0;
+          Sons.faux();
+          reactionOurs("triste");
+          carte.classList.add("secousse");
           erreurs.push(duel ? { ...q.item, joueur } : q.item);
         }
         avancement.replaceChildren(barreAvancement(position + 1, questions.length));
@@ -332,7 +344,11 @@ const Quiz = (() => {
       compteur.textContent = "Partie terminée";
       const bulle = score === questions.length ? "Incroyable, sans faute !" : score >= questions.length * 0.7 ? "Très bien joué !" : "On continue, tu progresses !";
       const blocs = [mascotte(bulle, "mascotte-fin"), el("p", "score-final", `${score} / ${questions.length}`)];
-      if (score >= questions.length * 0.7) feliciter(score === questions.length ? "🏆 Sans faute !" : "Bravo !");
+      if (score >= questions.length * 0.7) {
+        feliciter(score === questions.length ? "🏆 Sans faute !" : "Bravo !");
+        Sons.fete();
+        setTimeout(() => reactionOurs("fete"), 50);
+      }
       blocs.push(el("p", "aide", score === questions.length ? "🏆 Sans faute, bravo !"
         : score >= questions.length * 0.7 ? "👍 Très bien ! Revois tes erreurs ci-dessous." : "💪 Continue, revois tes erreurs ci-dessous."));
 
@@ -375,6 +391,8 @@ const Quiz = (() => {
       const gagnant = points[0] === points[1] ? null : joueurs[points[0] > points[1] ? 0 : 1];
       const bulle = gagnant ? `${gagnant.avatar} ${gagnant.nom} gagne le défi !` : "Égalité parfaite ! 🤝";
       feliciter(gagnant ? "🏆 " + gagnant.nom + " !" : "Égalité !");
+      Sons.fete();
+      setTimeout(() => reactionOurs("fete"), 50);
 
       const tableau = el("div", "tableau-duel");
       joueurs.forEach((j, i) => {

@@ -86,15 +86,35 @@ function boutonRelief(texte, classe, action) {
   return b;
 }
 
-// La mascotte : une petite tête d'ours dessinée en CSS, qui bouge la tête.
-// « bulle » (facultatif) : ce qu'elle dit, dans une bulle de bande dessinée.
+// La mascotte : un ours en entier (tête, corps, bras, jambes), dessiné en CSS.
+// Il respire et cligne des yeux ; reactionOurs() le fait sauter, danser, être triste…
+// « bulle » (facultatif) : ce qu'il dit, dans une bulle de bande dessinée.
 function mascotte(bulle, classe) {
   const zone = el("div", "zone-mascotte " + (classe || ""));
-  const tete = el("div", "mascotte");
-  tete.setAttribute("aria-hidden", "true");
-  zone.append(tete);
+  const ours = el("div", "ours");
+  ours.setAttribute("aria-hidden", "true");
+  const tete = el("div", "ours-tete");
+  const museau = el("div", "ours-museau");
+  museau.append(el("div", "ours-nez"), el("div", "ours-bouche"));
+  tete.append(el("div", "ours-oeil g"), el("div", "ours-oeil d"), el("div", "ours-joue g"), el("div", "ours-joue d"), museau);
+  const corps = el("div", "ours-corps");
+  corps.append(el("div", "ours-ventre"), el("div", "ours-echarpe"));
+  ours.append(el("div", "ours-oreille g"), el("div", "ours-oreille d"), el("div", "ours-jambe g"), el("div", "ours-jambe d"),
+    corps, el("div", "ours-bras g"), el("div", "ours-bras d"), tete);
+  zone.append(ours);
   if (bulle) zone.append(el("p", "bulle", bulle));
   return zone;
+}
+
+// Fait réagir tous les ours de l'écran : "joie", "triste", "fete" ou "ecoute".
+function reactionOurs(etat) {
+  for (const ours of document.querySelectorAll(".ours")) {
+    ours.classList.remove("etat-joie", "etat-triste", "etat-fete", "etat-ecoute");
+    void ours.offsetWidth; // relance l'animation même si c'est la même réaction
+    ours.classList.add("etat-" + etat);
+    clearTimeout(ours._minuteur);
+    ours._minuteur = setTimeout(() => ours.classList.remove("etat-" + etat), etat === "fete" ? 2600 : 1500);
+  }
 }
 
 // Une barre d'avancement (quiz, flashcards) : « valeur » sur « total ».
@@ -113,6 +133,8 @@ function barreAvancement(valeur, total) {
 // Petite fête à l'écran : trois étoiles et un message qui apparaissent puis s'effacent.
 const MOTS_BRAVO = ["Bravo !", "Excellent !", "Bien joué !", "Parfait !", "Super !", "Great job!", "Well done!"];
 function feliciter(message) {
+  if (typeof Sons !== "undefined") Sons.juste();
+  reactionOurs("joie");
   const ancienne = document.querySelector(".felicitations");
   if (ancienne) ancienne.remove();
   const boite = el("div", "felicitations");

@@ -257,76 +257,7 @@ a { color: var(--bleu-fonce); }
   transform: translateX(-50%) rotate(45deg);
 }
 
-/* La mascotte : une tête d'ours dessinée uniquement avec des dégradés CSS */
-.mascotte {
-  flex: none;
-  width: 160px;
-  height: 185px;
-  position: relative;
-  background: #fff;
-  border-radius: 100px 100px 0 0;
-  transform: scale(0.62);
-  margin: -35px -30px;
-}
-.mascotte::after {      /* le visage : yeux, museau, nez, bouche */
-  content: "";
-  position: absolute;
-  width: 100px;
-  height: 125px;
-  left: 50%;
-  top: 25px;
-  transform: translateX(-50%);
-  background-image: radial-gradient(circle, #000 48%, transparent 55%),
-    radial-gradient(circle, #000 48%, transparent 55%),
-    radial-gradient(circle, #fff 30%, transparent 45%),
-    radial-gradient(circle, #000 48%, transparent 51%),
-    linear-gradient(#000 20px, transparent 0),
-    linear-gradient(#cfecf9 60px, transparent 0),
-    radial-gradient(circle, #cfecf9 50%, transparent 51%),
-    radial-gradient(circle, #cfecf9 50%, transparent 51%);
-  background-repeat: no-repeat;
-  background-size: 16px 16px, 16px 16px, 10px 10px, 42px 42px, 12px 3px,
-    50px 25px, 70px 70px, 70px 70px;
-  background-position: 25px 10px, 55px 10px, 36px 44px, 50% 30px, 50% 85px,
-    50% 50px, 50% 22px, 50% 45px;
-  animation: faceLift 3s linear infinite alternate;
-}
-.mascotte::before {     /* les oreilles */
-  content: "";
-  position: absolute;
-  width: 140%;
-  height: 125px;
-  left: -20%;
-  top: 0;
-  background-image: radial-gradient(circle, #fff 48%, transparent 50%),
-    radial-gradient(circle, #fff 48%, transparent 50%);
-  background-repeat: no-repeat;
-  background-size: 65px 65px;
-  background-position: 0px 12px, 145px 12px;
-  animation: earLift 3s linear infinite alternate;
-}
-/* Un disque coloré derrière la mascotte pour que sa tête blanche ressorte */
-.zone-mascotte { position: relative; z-index: 0; }
-.zone-mascotte::before {
-  content: "";
-  position: absolute;
-  top: -6px;
-  left: 50%;
-  width: 124px;
-  height: 124px;
-  border-radius: 50%;
-  background: var(--halo, var(--vert-clair));
-  transform: translateX(-50%);
-  z-index: -1;
-}
-@keyframes faceLift {
-  0% { transform: translateX(-60%); }
-  100% { transform: translateX(-30%); }
-}
-@keyframes earLift {
-  0% { transform: translateX(10px); }
-  100% { transform: translateX(0px); }
-}
+/* La mascotte (l'ours en entier) : voir la partie 19 « Thème mauve et ours ». */
 
 /* ---------- 7. Tuiles des niveaux et des sections ---------- */
 .liste-niveaux, .liste-sections { display: grid; gap: 14px; }
@@ -993,4 +924,286 @@ a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: tr
 /* Pour les personnes qui préfèrent moins d'animations (réglage du système) */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* ===================================================================
+   19. Thème mauve « Parler anglais » et l'ours en entier
+   Ces règles viennent en dernier : elles remplacent les couleurs vertes du thème de départ.
+   Le vert reste réservé aux bonnes réponses, le rouge aux erreurs.
+   =================================================================== */
+:root {
+  --mauve: #7c3aed;  --mauve-fonce: #5b21b6;  --mauve-clair: #ede9fe;  --mauve-vif: #a855f7;
+  --nuit: #1e1245;
+  --fond: #f6f3ff;
+  --bordure: #e6e0f5;
+  --texte: #2a2140;
+  --texte-doux: #6e6488;
+}
+body {
+  background:
+    radial-gradient(circle at 0% 0%, #e9ddff 0, transparent 40%),
+    radial-gradient(circle at 100% 20%, #fbe3ff 0, transparent 35%),
+    radial-gradient(circle at 50% 100%, #e0e7ff 0, transparent 45%),
+    var(--fond);
+  padding-bottom: 84px; /* la place des onglets du bas */
+}
+/* Les 3 niveaux : lilas, orchidée, indigo nuit */
+.niveau-beginner     { --niveau: #8b5cf6; --niveau-fonce: #6d28d9; --niveau-clair: #ede9fe; }
+.niveau-intermediate { --niveau: #c026d3; --niveau-fonce: #86198f; --niveau-clair: #fae8ff; }
+.niveau-advanced     { --niveau: #4338ca; --niveau-fonce: #312e81; --niveau-clair: #e0e7ff; }
+.entete {
+  background: linear-gradient(135deg, var(--niveau, var(--mauve)), var(--niveau-fonce, var(--mauve-fonce)));
+  box-shadow: 0 6px 0 var(--niveau-fonce, var(--mauve-fonce)), 0 18px 30px -18px rgba(91, 33, 182, 0.7);
+}
+.bouton-principal {
+  border-color: var(--mauve);
+  background: linear-gradient(180deg, var(--mauve-vif), var(--mauve));
+  box-shadow: 0 4px 0 var(--mauve-fonce);
+}
+.barre-titre { color: var(--mauve); }
+.barre { background: rgba(255, 255, 255, 0.85); border-bottom-color: var(--bordure); }
+.zone-mascotte::before { background: var(--halo, var(--mauve-clair)); }
+.choix input { accent-color: var(--mauve); }
+.choix-avatar.actif { border-color: var(--mauve); background: var(--mauve-clair); box-shadow: 0 3px 0 var(--mauve-fonce); }
+.carte-joueur.actif { border-color: var(--mauve); background: var(--mauve-clair); box-shadow: 0 5px 0 var(--mauve-fonce); }
+.carte-joueur-badge { color: var(--mauve); }
+.barre-modes .mode.actif, .bascule-option.actif { background: var(--nuit); }
+.carte-niveau, .carte-section { border-color: var(--bordure); box-shadow: 0 5px 0 var(--bordure); }
+.chargement { padding: 80px 0; text-align: center; font-weight: 900; color: var(--mauve); }
+
+/* Tout s'enchaîne en douceur : chaque écran arrive en glissant */
+#app > * { animation: arrivee 0.35s cubic-bezier(0.22, 1, 0.36, 1) both; }
+#app > *:nth-child(2) { animation-delay: 0.04s; }
+#app > *:nth-child(3) { animation-delay: 0.08s; }
+#app > *:nth-child(4) { animation-delay: 0.12s; }
+@keyframes arrivee { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* --- Série 🔥 et points ⚡ dans la barre du haut --- */
+.stats-barre { display: flex; gap: 6px; font-weight: 900; font-size: 0.95rem; }
+.stats-barre span { padding: 4px 9px; border-radius: 999px; background: #fff; border: 2px solid var(--bordure); white-space: nowrap; }
+.stat-serie { color: #9b8fb5; }
+.stat-serie.allumee { color: #f97316; border-color: #fed7aa !important; background: #fff7ed !important; }
+.stat-xp { color: var(--mauve); }
+.stat-xp.rebond { animation: rebond 0.5s ease; }
+@keyframes rebond { 40% { transform: scale(1.3); } }
+.egaliseur .slider { background: linear-gradient(var(--mauve-vif), #f472b6) !important; }
+
+/* --- Les onglets du bas --- */
+.onglets-bas {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px 8px max(8px, env(safe-area-inset-bottom));
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top: 2px solid var(--bordure);
+}
+.onglets-bas a {
+  flex: 1;
+  max-width: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 6px 4px;
+  border-radius: 14px;
+  color: var(--texte-doux);
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.onglet-icone { font-size: 1.45rem; line-height: 1.1; transition: transform 0.2s; }
+.onglets-bas a.actif { color: var(--mauve); background: var(--mauve-clair); box-shadow: inset 0 0 0 2px #d8ccfb; }
+.onglets-bas a.actif .onglet-icone { transform: translateY(-2px) scale(1.12); }
+.zone-messages { bottom: calc(84px + env(safe-area-inset-bottom)); }
+
+/* --- Les cases de la liste : claires, numérotées, on les touche pour tout lire --- */
+.liste-elements { gap: 10px; }
+.carte-resume {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 12px 12px 14px;
+  background: #fff;
+  border: 2px solid var(--bordure);
+  border-radius: 18px;
+  box-shadow: 0 4px 0 var(--bordure);
+  cursor: pointer;
+  transition: transform 0.12s, box-shadow 0.12s, border-color 0.12s;
+}
+.carte-resume:hover { border-color: var(--niveau, var(--mauve)); }
+.carte-resume:active { transform: translateY(4px); box-shadow: 0 0 0 var(--bordure); }
+.carte-resume:focus-visible { outline: 3px solid var(--mauve-vif); outline-offset: 2px; }
+.carte-resume-numero {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px; height: 38px;
+  border-radius: 12px;
+  background: var(--niveau-clair, var(--mauve-clair));
+  color: var(--niveau-fonce, var(--mauve-fonce));
+  font-weight: 900;
+  font-size: 0.95rem;
+}
+.carte-resume.maitrise .carte-resume-numero { background: var(--vert); color: #fff; }
+.carte-resume-textes { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.carte-resume-en { font-size: 1.12rem; font-weight: 900; line-height: 1.3; overflow-wrap: anywhere; }
+.carte-resume-fr { color: var(--texte-doux); font-weight: 700; font-size: 0.95rem; }
+.carte-resume .badge-temps { align-self: flex-start; margin-bottom: 4px; }
+.carte-resume .bouton-ecouter { width: 44px; height: 44px; min-width: 44px; font-size: 1.1rem; }
+.carte-resume-fleche { color: #b9aed3; font-size: 1.8rem; font-weight: 900; line-height: 1; }
+
+/* --- La fiche détaillée (s'ouvre par-dessus, comme une feuille qui monte) --- */
+.fiche {
+  width: min(100vw, 640px);
+  max-width: 100vw;
+  max-height: 92vh;
+  margin: auto auto 0;
+  padding: 14px 18px calc(24px + env(safe-area-inset-bottom));
+  border: none;
+  border-radius: 28px 28px 0 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: var(--police);
+  overflow-y: auto;
+  box-shadow: 0 -10px 40px rgba(30, 18, 69, 0.3);
+}
+.fiche[open] { animation: monte 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+@keyframes monte { from { transform: translateY(60%); opacity: 0.3; } to { transform: none; opacity: 1; } }
+.fiche::backdrop { background: rgba(30, 18, 69, 0.55); backdrop-filter: blur(3px); }
+@media (min-width: 700px) { .fiche { margin: auto; border-radius: 28px; } }
+.fiche-haut { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.fiche-position { flex: 1; text-align: center; font-weight: 900; color: var(--texte-doux); }
+.fiche-nav { font-size: 1.6rem; font-weight: 900; }
+.ours-fiche { margin: -4px 0 -18px; transform: scale(0.75); }
+.ours-fiche::before { display: none; }
+.carte-fiche { position: relative; border-top: 6px solid var(--niveau, var(--mauve)); }
+.carte-fiche .mot-en { font-size: 1.8rem; }
+.carte-fiche .exemple { background: var(--niveau-clair, var(--mauve-clair)); }
+.carte-fiche .exemple-fr { color: var(--texte-doux); }
+
+/* --- Enregistrer ma voix --- */
+.enregistreur {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 20px;
+  background: var(--nuit);
+  color: #fff;
+}
+.enregistreur .aide { color: #c9bfe6; margin: 8px 0 0; }
+.enregistreur-titre { margin: 0 0 10px; font-weight: 900; }
+.bouton-enregistrer { background: #f43f5e; border-color: #f43f5e; color: #fff; box-shadow: 0 4px 0 #be123c; }
+.bouton-enregistrer.en-cours { animation: ecoute 1.1s ease-in-out infinite; }
+
+/* --- Le quiz : l'ours dans le coin, secousse en cas d'erreur --- */
+.carte-question { position: relative; }
+.ours-quiz { position: absolute; top: -12px; right: -6px; transform: scale(0.5); transform-origin: top right; pointer-events: none; }
+.ours-quiz::before { display: none; }
+.carte-question .consigne { padding-right: 64px; }
+.secousse { animation: secousse 0.4s; }
+@keyframes secousse { 20%, 60% { transform: translateX(-7px); } 40%, 80% { transform: translateX(7px); } }
+
+/* ===================================================================
+   L'ours : tête, oreilles, corps, bras, jambes, et une écharpe mauve.
+   Il respire et cligne des yeux ; ses réactions : .etat-joie, .etat-triste, .etat-fete, .etat-ecoute.
+   =================================================================== */
+.ours {
+  --brun: #c98b5a; --brun-fonce: #a86d42; --creme: #f6e2c8; --rose: #f4a6b8;
+  position: relative;
+  width: 120px;
+  height: 158px;
+  flex: none;
+  animation: respire 3.2s ease-in-out infinite;
+  transform-origin: 50% 100%;
+}
+.ours div { position: absolute; }
+.ours-tete {
+  left: 18px; top: 10px; width: 84px; height: 74px;
+  border-radius: 50% 50% 46% 46%;
+  background: radial-gradient(circle at 35% 30%, #d9a072, var(--brun) 60%);
+  z-index: 3;
+  transition: transform 0.3s;
+}
+.ours-oreille { top: 2px; width: 32px; height: 32px; border-radius: 50%; z-index: 2;
+  background: radial-gradient(circle, var(--rose) 0 34%, var(--brun) 36%); transition: transform 0.3s; }
+.ours-oreille.g { left: 14px; }
+.ours-oreille.d { right: 14px; }
+.ours-oeil { top: 28px; width: 10px; height: 13px; border-radius: 50%; background: #2a1a12;
+  box-shadow: inset -2px -3px 0 0 #2a1a12, inset 2px 2px 0 0 #fff; animation: cligne 4.5s infinite; }
+.ours-oeil.g { left: 22px; }
+.ours-oeil.d { right: 22px; }
+.ours-joue { top: 46px; width: 14px; height: 8px; border-radius: 50%; background: var(--rose); opacity: 0.7; }
+.ours-joue.g { left: 9px; }
+.ours-joue.d { right: 9px; }
+.ours-museau { left: 50%; top: 38px; width: 38px; height: 28px; margin-left: -19px; border-radius: 50%; background: var(--creme); }
+.ours-nez { position: absolute; left: 50%; top: 4px; width: 14px; height: 9px; margin-left: -7px; border-radius: 50% 50% 45% 45%; background: #3b2418; }
+.ours-bouche { position: absolute; left: 50%; top: 13px; width: 14px; height: 8px; margin-left: -7px;
+  border: 3px solid #3b2418; border-top: none; border-radius: 0 0 10px 10px; transition: transform 0.2s; }
+.ours-corps { left: 24px; top: 74px; width: 72px; height: 64px; border-radius: 46% 46% 40% 40%; z-index: 1;
+  background: radial-gradient(circle at 40% 30%, #d49a6b, var(--brun) 65%); }
+.ours-ventre { position: absolute; left: 50%; top: 18px; width: 44px; height: 40px; margin-left: -22px; border-radius: 50%; background: var(--creme); }
+.ours-echarpe { position: absolute; left: 6px; right: 6px; top: 0; height: 13px; border-radius: 8px;
+  background: linear-gradient(90deg, var(--mauve), var(--mauve-vif)); }
+.ours-echarpe::after { content: ""; position: absolute; right: 8px; top: 8px; width: 12px; height: 24px; border-radius: 4px 4px 6px 6px;
+  background: var(--mauve); transform: rotate(-12deg); }
+.ours-bras { top: 82px; width: 20px; height: 44px; border-radius: 12px; background: var(--brun-fonce); z-index: 2;
+  transform-origin: 50% 8px; transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.ours-bras.g { left: 12px; transform: rotate(22deg); }
+.ours-bras.d { right: 12px; transform: rotate(-22deg); }
+.ours-jambe { top: 128px; width: 26px; height: 26px; border-radius: 13px 13px 10px 10px; background: var(--brun-fonce); z-index: 0; }
+.ours-jambe.g { left: 32px; }
+.ours-jambe.d { right: 32px; }
+.ours-jambe::after { content: ""; position: absolute; left: 6px; bottom: 4px; width: 14px; height: 9px; border-radius: 50%; background: var(--creme); }
+
+@keyframes respire { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.02, 0.985); } }
+@keyframes cligne { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+
+/* Quand la voix parle : l'ours parle aussi */
+.voix-active .ours-bouche { animation: parle 0.25s ease-in-out infinite alternate; }
+@keyframes parle { to { height: 13px; border-radius: 0 0 12px 12px; } }
+
+/* Joie : il saute, lève les bras, sourit */
+.ours.etat-joie { animation: saut 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) 2; }
+.etat-joie .ours-bras.g { transform: rotate(150deg); }
+.etat-joie .ours-bras.d { transform: rotate(-150deg); }
+.etat-joie .ours-oeil { height: 6px; top: 32px; border-radius: 10px 10px 0 0; background: none; box-shadow: none; border: 3px solid #2a1a12; border-bottom: none; animation: none; }
+.etat-joie .ours-bouche { transform: scale(1.4); background: #b5374f; }
+@keyframes saut { 0%, 100% { transform: translateY(0) scale(1); } 30% { transform: translateY(4px) scale(1.06, 0.92); } 60% { transform: translateY(-26px) scale(0.96, 1.05); } }
+
+/* Tristesse : il se tasse, baisse la tête et les oreilles */
+.ours.etat-triste { animation: tasse 1.4s ease forwards; }
+.etat-triste .ours-tete { transform: translateY(5px) rotate(-6deg); }
+.etat-triste .ours-oreille.g { transform: translate(-4px, 8px) rotate(-25deg); }
+.etat-triste .ours-oreille.d { transform: translate(4px, 8px) rotate(25deg); }
+.etat-triste .ours-bouche { transform: rotate(180deg) translateY(-4px); }
+.etat-triste .ours-bras.g { transform: rotate(6deg); }
+.etat-triste .ours-bras.d { transform: rotate(-6deg); }
+.etat-triste .ours-oeil { height: 9px; top: 31px; }
+@keyframes tasse { 15% { transform: scale(1.04, 0.92); } 100% { transform: scale(0.98, 0.95); } }
+
+/* Fête : il danse en agitant les bras */
+.ours.etat-fete { animation: danse-ours 0.5s ease-in-out 5; }
+.etat-fete .ours-bras.g { animation: agite-g 0.25s ease-in-out infinite alternate; }
+.etat-fete .ours-bras.d { animation: agite-d 0.25s ease-in-out infinite alternate; }
+.etat-fete .ours-bouche { transform: scale(1.4); background: #b5374f; }
+@keyframes danse-ours { 0%, 100% { transform: rotate(0) translateY(0); } 25% { transform: rotate(-10deg) translateY(-10px); } 75% { transform: rotate(10deg) translateY(-10px); } }
+@keyframes agite-g { from { transform: rotate(120deg); } to { transform: rotate(170deg); } }
+@keyframes agite-d { from { transform: rotate(-120deg); } to { transform: rotate(-170deg); } }
+
+/* Écoute : il penche la tête, une patte derrière l'oreille */
+.etat-ecoute .ours-tete { transform: rotate(10deg); }
+.etat-ecoute .ours-bras.d { transform: rotate(-165deg) translateY(4px); }
+
+/* La place de l'ours dans l'accueil et en fin de partie */
+.zone-mascotte::before { top: 18px; width: 140px; height: 140px; }
+.accueil-hero .ours, .mascotte-fin .ours { margin-bottom: -4px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ours, .ours * { animation: none !important; }
 }

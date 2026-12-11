@@ -45,13 +45,13 @@ const Voix = (() => {
     if (anglaises.length === 0) return { voix: null, anglaises };
     const memeAccent = anglaises.filter((v) => langue(v) === reglages.accent);
     const parmi = memeAccent.length ? memeAccent : anglaises;
-    // On préfère une voix installée sur l'appareil (marche hors ligne), puis certaines voix connues.
-    const preferees = ["Samantha", "Daniel", "Google US English", "Google UK English Female", "Karen", "Alex"];
-    parmi.sort((a, b) => {
-      const pa = preferees.findIndex((n) => a.name.includes(n));
-      const pb = preferees.findIndex((n) => b.name.includes(n));
-      return (pa === -1 ? 99 : pa) - (pb === -1 ? 99 : pb) || (b.localService - a.localService);
-    });
+    // On choisit la voix la plus claire : d'abord les voix « premium / améliorées / naturelles »
+    // (bien plus nettes, surtout sur iPhone et Mac), puis des voix connues pour leur clarté.
+    const qualite = (v) => (/premium|enhanced|améliorée|neural|natural|siri/i.test(v.name) ? 0 : 1);
+    const preferees = ["Ava", "Zoe", "Evan", "Samantha", "Serena", "Daniel", "Kate", "Google US English",
+      "Google UK English Female", "Microsoft Aria", "Microsoft Jenny", "Microsoft Sonia", "Karen", "Alex"];
+    const rang = (v) => { const i = preferees.findIndex((n) => v.name.includes(n)); return i === -1 ? 99 : i; };
+    parmi.sort((a, b) => qualite(a) - qualite(b) || rang(a) - rang(b) || (b.localService - a.localService));
     return { voix: parmi[0], anglaises, accentTrouve: memeAccent.length > 0 };
   }
 
@@ -116,7 +116,10 @@ const Voix = (() => {
     const enonce = new SpeechSynthesisUtterance(texte);
     enonce.voice = voix;
     enonce.lang = langue(voix);
-    enonce.rate = vitesse || reglages.vitesse;
+    // Un débit un peu posé et une voix légèrement plus chaude : plus clair pour apprendre.
+    enonce.rate = (vitesse || reglages.vitesse) * 0.92;
+    enonce.pitch = 1.02;
+    enonce.volume = 1;
     enCours = enonce;
 
     const mots = element ? preparerMots(element) : [];
@@ -205,7 +208,10 @@ const Voix = (() => {
       el("h2", null, "⚙️ Réglages de la voix"),
       choix("Accent", ACCENTS, reglages.accent, (v) => { reglages.accent = v; sauverReglages(); majEtat(); }),
       choix("Vitesse", VITESSES, reglages.vitesse, (v) => { reglages.vitesse = Number(v); sauverReglages(); }),
-      el("p", "aide", "Le mode lent aide à bien saisir chaque son."),
+      el("p", "aide", "Le mode lent aide à bien saisir chaque son. Pour une voix plus belle sur iPhone : " +
+        "Réglages › Accessibilité › Contenu énoncé › Voix › Anglais › choisis une voix « Améliorée » (Ava, Zoe, Evan…)."),
+      choix("Sons du jeu", { oui: "Activés", non: "Coupés" }, Sons.actifs() ? "oui" : "non",
+        (v) => { if ((v === "oui") !== Sons.actifs()) Sons.basculer(); }),
       ligneEssai,
       etat,
       bouton("Fermer", "bouton bouton-principal", () => fenetre.close()),

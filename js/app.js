@@ -223,6 +223,20 @@ function barreProgression(valeur, total) {
 
 // La pastille en haut à droite : l'avatar et le prénom de la personne qui joue.
 function majJoueurActif() {
+  // Série 🔥 et points ⚡
+  const stats = document.getElementById("stats-barre");
+  if (stats) {
+    const actif = Boolean(Profils.actif());
+    stats.hidden = !actif;
+    if (actif) {
+      const serie = Progression.serieJours();
+      stats.replaceChildren(
+        el("span", "stat-serie" + (serie ? " allumee" : ""), "🔥 " + serie),
+        el("span", "stat-xp", "⚡ " + Progression.xp()),
+      );
+      stats.title = `${compter(serie, "jour")} d'affilée · ${Progression.xp()} points`;
+    }
+  }
   const pastille = document.getElementById("joueur-actif");
   const joueur = Profils.actif();
   pastille.replaceChildren(el("span", "joueur-actif-avatar", joueur ? joueur.avatar : "👤"),
@@ -508,11 +522,71 @@ async function afficherSection(niveauId, sectionId, modeId = "") {
   if (section.elements.length === 0) {
     liste.append(el("p", "vide", "Cette section est encore vide. Le contenu arrive bientôt !"));
   }
-  for (const element of section.elements) {
-    liste.append(carteElement(element, niveauId, sectionId));
-  }
+  section.elements.forEach((element, i) => {
+    liste.append(carteResume(section.elements, i, niveauId, sectionId));
+  });
+  liste.classList.add("niveau-" + niveauId);
 
   afficher(entete, barreModes(niveauId, sectionId, ""), liste);
+}
+
+// Une case de la liste : le mot et sa traduction. Toucher la case ouvre la fiche détaillée.
+function carteResume(elements, index, niveauId, sectionId) {
+  const element = elements[index];
+  const carte = el("article", "carte-resume");
+  carte.id = element.id;
+  carte.tabIndex = 0;
+  carte.setAttribute("role", "button");
+  const maitrise = Progression.estMaitrise(niveauId, sectionId, element.id);
+  if (maitrise) carte.classList.add("maitrise");
+  const textes = el("div", "carte-resume-textes");
+  if (element.temps) textes.append(el("span", "badge-temps", element.temps));
+  textes.append(
+    el("span", "carte-resume-en", element.formes ? `${element.formes.base} · ${element.formes.past} · ${element.formes.pp}` : element.en),
+    el("span", "carte-resume-fr", element.fr),
+  );
+  carte.append(
+    el("span", "carte-resume-numero", maitrise ? "✓" : String(index + 1)),
+    textes,
+    Voix.bouton(element.formes ? element.formes.base : element.en, null),
+    el("span", "carte-resume-fleche", "›"),
+  );
+  const ouvrir = () => ouvrirFiche(elements, index, niveauId, sectionId);
+  carte.addEventListener("click", ouvrir);
+  carte.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ouvrir(); } });
+  return carte;
+}
+
+// La fiche détaillée : tout sur l'élément, l'écoute, et « Enregistrer ma voix ».
+function ouvrirFiche(elements, index, niveauId, sectionId) {
+  let fiche = document.getElementById("fiche");
+  if (!fiche) {
+    fiche = el("dialog", "fiche niveau-" + niveauId);
+    fiche.id = "fiche";
+    // Toucher le fond sombre ferme la fiche
+    fiche.addEventListener("click", (e) => { if (e.target === fiche) fiche.close(); });
+    fiche.addEventListener("close", () => Voix.arreter());
+    document.body.append(fiche);
+  }
+  fiche.className = "fiche niveau-" + niveauId;
+  const element = elements[index];
+  const haut = el("div", "fiche-haut");
+  const precedent = bouton("‹", "bouton-icone fiche-nav", () => ouvrirFiche(elements, index - 1, niveauId, sectionId));
+  const suivant = bouton("›", "bouton-icone fiche-nav", () => ouvrirFiche(elements, index + 1, niveauId, sectionId));
+  precedent.disabled = index === 0;
+  suivant.disabled = index === elements.length - 1;
+  precedent.setAttribute("aria-label", "Élément précédent");
+  suivant.setAttribute("aria-label", "Élément suivant");
+  const fermer = bouton("✕", "bouton-icone", () => fiche.close());
+  fermer.setAttribute("aria-label", "Fermer");
+  haut.append(precedent, el("span", "fiche-position", `${index + 1} / ${elements.length}`), suivant, fermer);
+
+  const carte = carteElement(element, niveauId, sectionId);
+  carte.classList.add("carte-fiche");
+  fiche.replaceChildren(haut, mascotte(null, "ours-fiche"), carte,
+    Enregistreur.controles(element.exemple_en || (element.formes ? element.formes.base : element.en)));
+  if (!fiche.open) fiche.showModal();
+  fiche.scrollTop = 0;
 }
 
 // Une ligne « texte + bouton 🔊 ».
@@ -624,6 +698,9 @@ async function router() {
   Voix.arreter();
   if (typeof Micro !== "undefined") Micro.arreterEcoute();
   majJoueurActif();
+  // L'onglet du bas correspondant à l'écran est mis en valeur.
+  const onglet = !morceaux.length ? "accueil" : ["duel", "erreurs", "profils"].includes(morceaux[0]) ? morceaux[0] : "accueil";
+  for (const a of document.querySelectorAll(".onglets-bas a")) a.classList.toggle("actif", a.dataset.onglet === onglet);
   const fete = document.querySelector(".felicitations");
   if (fete) fete.remove(); // la petite fête ne suit pas sur l'écran suivant
   try {
@@ -651,6 +728,16 @@ async function router() {
 
 // Quand l'adresse change (clic sur un lien, bouton Retour du navigateur), on réaffiche.
 window.addEventListener("hashchange", router);
+// Après chaque réponse : la barre du haut (🔥 ⚡) se met à jour, avec un petit rebond.
+window.addEventListener("progression", () => {
+  majJoueurActif();
+  const xp = document.querySelector(".stat-xp");
+  if (xp) xp.classList.add("rebond");
+});
+// Un petit « clic » sonore sur les boutons du jeu.
+document.addEventListener("click", (e) => {
+  if (e.target.closest(".bouton, .bouton-relief, .carte-niveau, .carte-section, .carte-resume, .onglets-bas a, .carte-joueur, .carte-defi")) Sons.clic();
+}, true);
 
 // Les boutons fixes de la page : Réglages et Répéter.
 document.getElementById("bouton-reglages").addEventListener("click", () => Voix.ouvrirReglages());

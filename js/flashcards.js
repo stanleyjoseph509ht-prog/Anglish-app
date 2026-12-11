@@ -64,6 +64,7 @@ const Flashcards = (() => {
       );
 
       function retourner() {
+        Sons.carte();
         const premiereFois = !carte.classList.contains("retournee");
         carte.classList.toggle("retournee");
         reponses.hidden = false;

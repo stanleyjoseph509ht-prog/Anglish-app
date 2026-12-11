@@ -43,7 +43,12 @@ const Progression = (() => {
     // juste = true (bonne réponse) ou false (erreur).
     function noterReponse(niveau, section, id, juste) {
       const fiche = etat.elements[id] || (etat.elements[id] = { niveau, section, justes: 0, faux: 0, serie: 0 });
+      // Points d'expérience (XP) et jours joués (pour la série 🔥).
+      const jour = new Date().toISOString().slice(0, 10);
+      etat.jours = etat.jours || [];
+      if (!etat.jours.includes(jour)) etat.jours.push(jour);
       if (juste) {
+        etat.xp = (etat.xp || 0) + 10;
         fiche.justes++;
         fiche.serie++;
         const erreur = etat.erreurs[id];
@@ -60,6 +65,7 @@ const Progression = (() => {
         erreur.date = new Date().toISOString();
       }
       sauver();
+      window.dispatchEvent(new Event("progression")); // la barre du haut se met à jour
     }
 
     // Le micro donne un score en % : à partir de 90 %, c'est une bonne réponse.
@@ -126,9 +132,23 @@ const Progression = (() => {
       return Object.values(etat.elements).filter((f) => f.serie >= SERIE_MAITRISE).length;
     }
 
+    function xp() {
+      return etat.xp || 0;
+    }
+
+    // Série 🔥 : nombre de jours d'affilée joués, jusqu'à aujourd'hui (ou hier).
+    function serieJours() {
+      const jours = new Set(etat.jours || []);
+      const d = new Date();
+      if (!jours.has(d.toISOString().slice(0, 10))) d.setDate(d.getDate() - 1);
+      let n = 0;
+      while (jours.has(d.toISOString().slice(0, 10))) { n++; d.setDate(d.getDate() - 1); }
+      return n;
+    }
+
     return {
       noterReponse, noterRepetition, estMaitrise, noterPartie, parties,
-      resumeSection, resumeNiveau, erreurs, toutesLesParties, reinitialiser, totalMaitrises,
+      resumeSection, resumeNiveau, erreurs, toutesLesParties, reinitialiser, totalMaitrises, xp, serieJours,
     };
   }
 
@@ -142,7 +162,7 @@ const Progression = (() => {
   }
 
   const NOMS = ["noterReponse", "noterRepetition", "estMaitrise", "noterPartie", "parties",
-    "resumeSection", "resumeNiveau", "erreurs", "toutesLesParties", "reinitialiser", "totalMaitrises"];
+    "resumeSection", "resumeNiveau", "erreurs", "toutesLesParties", "reinitialiser", "totalMaitrises", "xp", "serieJours"];
   const api = { recharger, pour };
   for (const nom of NOMS) api[nom] = (...args) => actuel[nom](...args);
   return api;

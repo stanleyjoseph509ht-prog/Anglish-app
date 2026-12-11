@@ -5,12 +5,13 @@
   <!-- viewport-fit=cover : sur iPhone, l'app utilise tout l'écran (encoche comprise) -->
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Parler anglais</title>
+  <meta name="claude:search" content="Jeu d'apprentissage pour parler anglais, en français, pour deux joueurs. On écoute des mots et des phrases, on répond à des quiz, on retourne des flashcards et on s'affronte au Défi à deux. Interface mauve et ludique avec un ours mascotte qui réagit, des points, une série de jours et des sons.">
   <!-- Pour l'ajouter à l'écran d'accueil de l'iPhone (Safari › Partager › Sur l'écran d'accueil) -->
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Parler anglais">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="theme-color" content="#58cc02">
+  <meta name="theme-color" content="#7c3aed">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icones/icone-180.png">
   <link rel="icon" type="image/png" href="icones/icone-192.png">
@@ -28,7 +29,8 @@
       <div class="slider" style="--i:3"></div>
       <div class="slider" style="--i:4"></div>
     </section>
-    <a href="#/erreurs" class="barre-lien">📝 <span class="titre-long">Mes erreurs</span></a>
+    <!-- Série de jours 🔥 et points ⚡ du joueur (remplis par app.js) -->
+    <div id="stats-barre" class="stats-barre" aria-live="polite"></div>
     <!-- Réécouter la dernière chose lue (caché tant que rien n'a été lu) -->
     <button type="button" id="bouton-repeter" class="bouton-icone bouton-repeter" hidden>🔁 <span class="titre-long">Répéter</span></button>
     <button type="button" id="bouton-reglages" class="bouton-icone" aria-label="Réglages de la voix" title="Réglages de la voix">⚙️</button>
@@ -39,11 +41,16 @@
   <!-- Une seule page HTML : JavaScript affiche l'écran demandé
        (accueil, section, flashcards, quiz...) dans <main>. -->
   <main id="app">
-    <div class="zone-mascotte chargement">
-      <div class="mascotte" aria-hidden="true"></div>
-      <p class="bulle">Chargement…</p>
-    </div>
+    <p class="chargement">Chargement…</p>
   </main>
+
+  <!-- Les onglets du bas, comme dans une app de jeu -->
+  <nav class="onglets-bas" aria-label="Navigation principale">
+    <a href="#/" data-onglet="accueil"><span class="onglet-icone">🏠</span><span>Apprendre</span></a>
+    <a href="#/duel" data-onglet="duel"><span class="onglet-icone">⚔️</span><span>Défi à deux</span></a>
+    <a href="#/erreurs" data-onglet="erreurs"><span class="onglet-icone">📝</span><span>Erreurs</span></a>
+    <a href="#/profils" data-onglet="profils"><span class="onglet-icone">👥</span><span>Joueurs</span></a>
+  </nav>
 
   <footer class="pied-de-page">
     Contenu issu de sources ouvertes :
@@ -60,6 +67,8 @@
 
   <!-- L'ordre compte : chaque fichier peut utiliser ceux chargés avant lui. -->
   <script src="js/interface.js"></script>
+  <script src="js/sons.js"></script>
+  <script src="js/enregistreur.js"></script>
   <script src="js/profils.js"></script>
   <script src="js/progression.js"></script>
   <script src="js/voix.js"></script>
