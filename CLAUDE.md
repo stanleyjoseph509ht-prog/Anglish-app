@@ -30,7 +30,8 @@ et attends son "OK" avant l'étape suivante. Résumé en 3 lignes à la fin de c
 - Contenu dans data/beginner.json, data/intermediate.json, data/advanced.json
 - Lancement local sur iMac : `python3 -m http.server 8000` puis http://localhost:8000
 - Design épuré et lisible, ordinateur et téléphone
-- Pas de serveur distant, pas d'API payante
+- En ligne sur Render (site statique gratuit, https) via render.yaml, pour l'iPhone :
+  pas de serveur applicatif, pas de base de données, pas d'API payante ; usage personnel
 - Un commit Git propre à chaque étape terminée
 
 ## Sources du contenu

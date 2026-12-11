@@ -64,12 +64,24 @@ Par le Wi-Fi de l'iMac (adresse en `http://`), l'écoute 🔊, les flashcards, l
 Défi à deux marchent, mais pas « Répète après moi » ni les questions orales
 (l'app le dit clairement et ne propose plus de questions orales). L'iMac doit rester allumé.
 
-### Option B : en ligne avec GitHub Pages (gratuit, https)
+### Option B (conseillée) : en ligne sur Render (gratuit, https)
 
-GitHub peut publier les fichiers de l'app à une adresse en `https://` : le **micro marche**,
+Render publie les fichiers de l'app à une adresse en `https://` : le **micro marche**,
 l'iMac n'a pas besoin d'être allumé, et l'app marche partout (4G comprise).
-L'adresse est publique (comme le dépôt), mais la progression reste dans chaque téléphone.
-C'est un « serveur distant » simple (il ne fait que donner les fichiers) : à décider avant de l'activer.
+Il n'y a rien à installer : Render lit le fichier `render.yaml` du dépôt.
+La progression reste dans chaque téléphone (rien n'est envoyé à Render).
+
+Une seule fois :
+1. Va sur https://render.com et crée un compte (« Get Started » › **GitHub**).
+2. Dans le tableau de bord : **New +** › **Blueprint**.
+3. Choisis le dépôt **Anglish-app** (si besoin, clique « Configure account » pour autoriser
+   Render à le voir), puis la branche **claude/jolly-planck-80z22b**.
+4. Clique **Apply** (ou « Deploy Blueprint »). Après une minute, Render affiche
+   l'adresse de l'app, du genre `https://parler-anglais.onrender.com`.
+5. Ouvre cette adresse dans **Safari** sur chaque iPhone, puis Partager › **Sur l'écran d'accueil**.
+
+Ensuite, chaque nouvelle version envoyée sur cette branche GitHub est mise en ligne
+automatiquement.
 
 ### Si le son ou le micro ne marche pas sur iPhone
 

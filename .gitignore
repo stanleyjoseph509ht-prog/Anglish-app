@@ -6,3 +6,6 @@ __pycache__/
 
 # Fiches candidates avant relecture (restent dans la session)
 data/candidats/
+
+# Dossier fabriqué par Render au moment de la mise en ligne
+public/

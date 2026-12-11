@@ -1,0 +1,16 @@
+# render.yaml — mise en ligne de l'app sur Render (site statique gratuit, adresse en https://).
+# Render lit ce fichier quand on crée un « Blueprint » à partir du dépôt GitHub.
+# Il n'y a pas de serveur applicatif : Render donne juste les fichiers de l'app.
+services:
+  - type: web
+    runtime: static
+    name: parler-anglais
+    branch: claude/jolly-planck-80z22b
+    # On ne publie que les fichiers de l'app (pas les scripts ni les notes).
+    buildCommand: mkdir -p public && cp -r index.html manifest.webmanifest css js data icones public/
+    staticPublishPath: ./public
+    headers:
+      # Toujours vérifier s'il y a une nouvelle version (sinon l'iPhone garde l'ancienne).
+      - path: /*
+        name: Cache-Control
+        value: no-cache
