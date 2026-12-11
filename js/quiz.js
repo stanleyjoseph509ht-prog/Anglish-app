@@ -333,6 +333,8 @@ const Quiz = (() => {
       const ligne = el("div", "ligne-ecoute");
       ligne.append(texte, Voix.bouton(aEcouter, texte, "Écouter la bonne réponse"));
       blocs.push(ligne);
+      // S'enregistrer sur la bonne réponse, puis se réécouter.
+      blocs.push(Enregistreur.controles(aEcouter));
       correction.replaceChildren(...blocs);
       correction.className = "correction " + (juste ? "correction-juste" : "correction-faux");
     }

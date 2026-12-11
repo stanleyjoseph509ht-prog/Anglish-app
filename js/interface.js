@@ -86,21 +86,14 @@ function boutonRelief(texte, classe, action) {
   return b;
 }
 
-// La mascotte : un ours en entier (tête, corps, bras, jambes), dessiné en CSS.
-// Il respire et cligne des yeux ; reactionOurs() le fait sauter, danser, être triste…
+// La mascotte : le premier ours (une tête d'ours polaire dessinée en CSS, qui bouge la tête).
+// Il est posé sur un support (.ours) que reactionOurs() fait sauter, danser, pencher…
 // « bulle » (facultatif) : ce qu'il dit, dans une bulle de bande dessinée.
 function mascotte(bulle, classe) {
   const zone = el("div", "zone-mascotte " + (classe || ""));
   const ours = el("div", "ours");
   ours.setAttribute("aria-hidden", "true");
-  const tete = el("div", "ours-tete");
-  const museau = el("div", "ours-museau");
-  museau.append(el("div", "ours-nez"), el("div", "ours-bouche"));
-  tete.append(el("div", "ours-oeil g"), el("div", "ours-oeil d"), el("div", "ours-joue g"), el("div", "ours-joue d"), museau);
-  const corps = el("div", "ours-corps");
-  corps.append(el("div", "ours-ventre"), el("div", "ours-echarpe"));
-  ours.append(el("div", "ours-oreille g"), el("div", "ours-oreille d"), el("div", "ours-jambe g"), el("div", "ours-jambe d"),
-    corps, el("div", "ours-bras g"), el("div", "ours-bras d"), tete);
+  ours.append(el("div", "mascotte"));
   zone.append(ours);
   if (bulle) zone.append(el("p", "bulle", bulle));
   return zone;

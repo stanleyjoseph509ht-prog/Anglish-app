@@ -89,7 +89,11 @@ const Flashcards = (() => {
         montrer();
       }
 
-      zone.replaceChildren(carte, reponses);
+      // « Ma prononciation » : s'enregistrer sur la phrase de la carte, une fois la carte retournée.
+      const enregistrement = Enregistreur.controles(element.exemple_en || (element.formes ? element.formes.base : element.en));
+      enregistrement.hidden = true;
+      new MutationObserver(() => { enregistrement.hidden = reponses.hidden; }).observe(reponses, { attributes: true, attributeFilter: ["hidden"] });
+      zone.replaceChildren(carte, reponses, enregistrement);
     }
 
     function fin() {

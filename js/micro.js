@@ -209,7 +209,8 @@ const Micro = (() => {
         bouton("🔊 Écouter", "bouton", () => Voix.dire(texte, phrase)),
         bouton("🐢 Lentement", "bouton", () => Voix.dire(texte, phrase, 0.7)),
       );
-      zoneCarte.replaceChildren(ligne, el("p", "traduction-repete", traductionAPratiquer(element, quoi)), actions);
+      zoneCarte.replaceChildren(ligne, el("p", "traduction-repete", traductionAPratiquer(element, quoi)), actions,
+        Enregistreur.controles(texte)); // s'enregistrer et se réécouter, en plus de « À toi ! »
       zoneResultat.replaceChildren(el("p", "aide", "Écoute la phrase, puis appuie sur « À toi ! » et répète-la."));
     }
 
