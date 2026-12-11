@@ -1,0 +1,320 @@
+# Choix du niveau Intermédiaire (B1-B2) — voir scripts/construire.py pour le format.
+# Le premier champ = l'élément anglais ; le dernier = la note d'usage (rédigée par l'assistant).
+
+## salutations
+How's it going? | fr=Comment ça va ? | Familier et très courant entre collègues ; réponse : « Not bad, you? ».
+What's up? | fr=Quoi de neuf ? | ex=2185188 | exfr=2185816 | Très familier ; on répond souvent « Not much » plutôt que de raconter sa vie.
+How have you been? | fr=Comment ça va ? | ex=30305 | Pour quelqu'un qu'on n'a pas vu depuis un moment.
+Long time no see | fr=Ça fait longtemps ! | Familier et amical, entre gens qui se connaissent bien.
+Pleased to meet you | fr=Enchanté | Un peu plus formel que « Nice to meet you ».
+Welcome back | fr=Bon retour | Pour quelqu'un qui revient (de vacances, d'un voyage).
+Make yourself at home | fr=Fais comme chez toi | Pour mettre un invité à l'aise.
+Help yourself | fr=Sers-toi | Pour inviter quelqu'un à se servir (à manger, à boire).
+Enjoy your meal | fr=Bon appétit | Les anglophones disent souvent simplement « Enjoy! ».
+Cheers | fr=Santé ! / Merci | En trinquant ; en anglais britannique, aussi « merci » ou « salut ».
+Thanks for your help | fr=Merci pour ton aide | ex=2621197 | exfr=3485364 | « for » + nom : thanks for your help, thanks for coming.
+Go ahead | fr=Vas-y | Pour donner la permission ou laisser quelqu'un parler en premier.
+Take your time | fr=Prends ton temps | Pour rassurer quelqu'un qui se dépêche.
+Never mind | fr=Ce n'est pas grave / Laisse tomber | Piège : ne veut pas dire « jamais », mais « oublie ça ».
+No worries | fr=Pas de souci | Très courant (surtout en Australie et au Royaume-Uni) ; familier.
+My pleasure | fr=Avec plaisir | Réponse élégante à « Thank you », un peu plus soutenue que « You're welcome ».
+Don't mention it | fr=Il n'y a pas de quoi | Réponse modeste à un remerciement.
+That's very kind of you | fr=C'est vraiment gentil à vous | ex=38401 | exfr=12329 | Pour remercier poliment d'une offre ou d'un service.
+I really appreciate it | fr=J'apprécie vraiment cela | Remerciement sincère, très utilisé au travail.
+Sorry to bother you | fr=Désolé de vous déranger | Pour aborder poliment quelqu'un d'occupé.
+Sorry I'm late | fr=Désolé d'être en retard | Pas de « for » : « Sorry I'm late », pas « Sorry for I'm late ».
+I beg your pardon? | fr=Pardon ? | Pour faire répéter, poliment (assez britannique et formel).
+Pardon? | fr=Pardon ? | Pour faire répéter ; plus poli que « What? ».
+Could you say that again? | fr=Pourriez-vous répéter ? | Formule polie et simple pour faire répéter.
+Could you speak more slowly? | fr=Pouvez-vous parler plus lentement ? | Très utile quand on apprend : n'hésite pas à la dire.
+What do you mean? | fr=Qu'est-ce que tu veux dire ? | ex=3822495 | exfr=5726762 | Pour demander une explication ; attention au ton, qui peut sembler agressif.
+I see what you mean | fr=Je vois ce que tu veux dire | ex=873815 | exfr=1462223 | Pour montrer qu'on a compris ; « I see » seul suffit souvent.
+That makes sense | fr=Cela a du sens | Pour dire qu'une explication est claire ; « make », pas « have ».
+Fair enough | fr=C'est juste / D'accord | Pour accepter l'argument de quelqu'un, même sans être enthousiaste.
+Sounds good | fr=Ça a l'air bien | ex=2250915 | exfr=2155767 | Pour accepter une proposition ; très courant à l'oral et dans les messages.
+Good idea | fr=Bonne idée | Pour approuver une suggestion.
+I agree | fr=Je suis d'accord | Piège : jamais « I am agree » ; « agree » est un verbe.
+I'm not sure | fr=Je ne suis pas sûr | ex=2541337 | exfr=8432955 | Pour exprimer un doute poliment.
+I'm afraid not | fr=J'ai bien peur que non | Façon polie de dire « non » ; « I'm afraid » n'exprime pas la peur ici.
+What a pity | fr=Quel dommage | Pour exprimer un regret ; « What a shame » veut dire la même chose.
+What a shame | fr=Quel dommage | Piège : ne parle pas de honte ; c'est « quel dommage ».
+I'm sorry to hear that | fr=Je suis désolé d'apprendre | ex=64113 | exfr=1195827 | Réponse à une mauvaise nouvelle.
+Cheer up | fr=Courage ! / Haut les cœurs | Pour remonter le moral de quelqu'un de triste.
+Get well soon | fr=Bon rétablissement | Pour quelqu'un de malade, à l'oral ou sur une carte.
+Have a safe trip | fr=Bon voyage | Pour quelqu'un qui part en voyage.
+Have a good weekend | fr=Bon week-end | Très courant le vendredi au travail ; on répond « You too ».
+Same to you | fr=Toi aussi / Pareillement | Pour renvoyer un souhait (bonne journée, bonne année…).
+Hold on | fr=Attends | Pour faire patienter, notamment au téléphone.
+Just a moment | fr=Un instant | Pour faire patienter poliment.
+Here you are | fr=Voilà / Tenez | En tendant quelque chose à quelqu'un.
+Can I help you? | fr=Puis-je vous aider ? | Phrase typique des vendeurs ; réponse : « I'm just looking, thanks ».
+Keep in touch | fr=Restons en contact | Pour dire au revoir à quelqu'un qu'on ne reverra pas bientôt.
+Thanks for coming | fr=Merci d'être venu | Pour remercier des invités qui partent.
+It was nice talking to you | fr=C'était sympa de discuter avec toi | Pour terminer poliment une conversation.
+I have to go | fr=Je dois y aller | Pour annoncer qu'on part ; « I've got to go » est encore plus courant.
+
+## adverbes
+actually | fr=en fait | Faux ami : « actually » = en fait, jamais « actuellement » (= currently).
+currently | fr=actuellement | Le vrai mot pour « actuellement » ; à l'oral, on dit aussi « at the moment ».
+eventually | fr=finalement | Faux ami : « eventually » = finalement, au bout du compte ; pas « éventuellement ».
+completely | fr=complètement | Renforce un mot : « completely different », « completely wrong ».
+immediately | fr=immédiatement | Synonyme courant à l'oral : « right away ».
+absolutely | fr=absolument | Seul, il veut dire « Oui, tout à fait ! ».
+definitely | fr=certainement | Exprime une certitude : « I'll definitely come » ; pas « définitivement ».
+especially | fr=surtout | Se place avant ce qu'il souligne : « especially in winter ».
+particularly | fr=particulièrement | Plus soutenu que « especially » ; « not particularly » = pas spécialement.
+generally | fr=généralement | Synonyme : « usually » ; souvent en début de phrase.
+otherwise | fr=sinon | Très utile pour relier deux idées : « Hurry, otherwise we'll be late ».
+obviously | fr=évidemment | Attention au ton : peut paraître condescendant.
+slightly | fr=légèrement | Contraire de « very » : « slightly better » = un peu mieux.
+suddenly | fr=soudain | Très fréquent dans les récits : « Suddenly, the lights went out ».
+honestly | fr=honnêtement | « Honestly, … » en début de phrase = franchement.
+properly | fr=correctement | Piège : ne veut pas dire « proprement » (cleanly) mais « comme il faut ».
+hopefully | fr=avec un peu de chance | Très courant : « Hopefully, it'll be sunny » = j'espère qu'il fera beau.
+personally | fr=personnellement | Pour donner son avis : « Personally, I prefer tea ».
+normally | fr=normalement | Synonyme de « usually » pour parler d'habitudes.
+frequently | fr=fréquemment | ex=1974825 | exfr=7255259 | Plus formel que « often ».
+somehow | fr=d'une façon ou d'une autre | Quand on ne sait pas comment : « We'll manage somehow ».
+barely | fr=à peine | Sens négatif : « I barely know him » = je le connais à peine.
+meanwhile | fr=pendant ce temps | Relie deux actions simultanées dans un récit.
+naturally | fr=naturellement | ex=293217 | exfr=131469 | Peut aussi vouloir dire « bien sûr ».
+shortly | ex=509625 | exfr=1788822 | fr=sous peu | Piège : « shortly » = sous peu, bientôt ; pas « brièvement » (briefly).
+rarely | fr=rarement | Se place avant le verbe principal, comme « never ».
+afterwards | fr=après | En fin de phrase : « We had dinner afterwards ».
+lately | fr=ces derniers temps | ex=509617 | exfr=546646 | Souvent avec le present perfect : « I've been busy lately ».
+occasionally | fr=occasionnellement | ex=482308 | exfr=180492 | Signifie « de temps en temps » ; plus rare que « sometimes ».
+nearly | fr=presque | Synonyme de « almost » : « nearly finished ».
+hardly | fr=à peine | Piège : « hardly » ≠ « hard » (dur) ; « I can hardly hear you » = je t'entends à peine.
+anyway | fr=de toute façon | Sert aussi à changer de sujet : « Anyway, how are you? ».
+instead | fr=à la place | ex=3128018 | exfr=11461272 | En fin de phrase : « Let's take the bus instead ».
+though | fr=néanmoins | À l'oral, souvent en fin de phrase : « It's expensive. I like it, though ».
+apparently | fr=apparemment | Pour rapporter ce qu'on a entendu dire.
+unfortunately | fr=malheureusement | Pour annoncer poliment une mauvaise nouvelle.
+fortunately | fr=heureusement | Synonyme plus familier : « luckily ».
+recently | fr=récemment | Avec le past simple ou le present perfect.
+finally | fr=enfin | Après une longue attente : « He finally arrived ».
+seriously | fr=sérieusement | « Seriously? » seul = « Sérieux ? » (surprise).
+extremely | fr=extrêmement | Plus fort que « very » ; avec des adjectifs.
+simply | fr=simplement | Peut aussi renforcer : « It's simply impossible ».
+directly | fr=directement | Contraire de « indirectly » ; « go directly to… ».
+totally | fr=totalement | ex=2540490 | exfr=6936936 | Très courant à l'oral pour dire « tout à fait » : « I totally agree ».
+nevertheless | fr=néanmoins | Un peu soutenu ; à l'oral on dit plutôt « but » ou « still ».
+surprisingly | fr=étonnamment | « Surprisingly, … » en début de phrase = chose étonnante.
+mostly | fr=surtout | Veut dire « principalement », « en majorité ».
+rather | fr=plutôt | « I'd rather… » = je préférerais.
+certainly | fr=certainement | Seul, comme réponse : « Certainly! » = bien sûr.
+anymore | fr=plus (ne… plus) | Toujours avec une négation, en fin de phrase : « I don't live there anymore ».
+
+## adjectifs
+available | fr=disponible | Pour une personne ou une chose : « Are you available on Monday? ».
+current | fr=actuel | Faux ami utile : « actuel » se dit « current », pas « actual ».
+main | fr=principal | Toujours devant le nom : « the main problem ».
+serious | fr=sérieux | Aussi « grave » : « a serious accident ».
+various | fr=divers | Suivi d'un nom au pluriel : « various reasons ».
+huge | fr=énorme | ex=2772979 | exfr=9704450 | Plus fort que « big » ; très courant à l'oral.
+amazing | fr=étonnant | Très courant pour exprimer l'enthousiasme.
+entire | fr=entier | Synonyme de « whole » : « the entire day ».
+aware | fr=conscient | Toujours suivi de « of » : « I'm aware of the problem ».
+proud | fr=fier | Suivi de « of » : « I'm proud of you ».
+patient | fr=patient | Contraire : « impatient ».
+responsible | fr=responsable | Suivi de « for » : « responsible for the team ».
+independent | fr=indépendant | Suivi de « of » ou « from ».
+previous | fr=précédent | Synonyme courant : « last » (the previous week = the week before).
+weird | fr=bizarre | Familier et très courant ; « strange » est plus neutre.
+honest | fr=honnête | Le « h » ne se prononce pas : « an honest man ».
+polite | fr=poli | Contraire : « impolite » ou « rude ».
+rude | fr=impoli | Plus fort que « impolite » : grossier.
+jealous | fr=jaloux | Suivi de « of » : « jealous of her ».
+nervous | fr=nerveux | Veut dire « anxieux, stressé » (avant un examen…), pas « énervé ».
+worried | fr=inquiet | Suivi de « about » : « I'm worried about you ».
+upset | fr=contrarié | Exprime à la fois la tristesse et la contrariété.
+embarrassed | fr=gêné | Gêné, mal à l'aise sur le moment ; « shy » = timide de nature.
+confident | fr=sûr de soi | Faux ami : « confident » = sûr de soi ; « confident » (personne) se dit « confidant ».
+reliable | fr=fiable | Pour une personne ou une machine sur qui on peut compter.
+comfortable | fr=confortable | Prononciation : « CUMF-ta-bl », en trois syllabes.
+convenient | fr=pratique | Faux ami : « convenient » = pratique, qui arrange ; pas « convenable ».
+generous | fr=généreux | Suivi de « with » : « generous with his time ».
+lazy | fr=paresseux | Familier ; peut être affectueux.
+curious | fr=curieux | Veut dire « qui veut savoir » ou « étrange ».
+disappointed | fr=déçu | Faux ami : « déçu » = disappointed ; « deceived » = trompé.
+excited | fr=enthousiaste | Piège : « excited » = impatient, enthousiaste ; rarement « excité ».
+annoyed | fr=fâché | Suivi de « with » (quelqu'un) ou « about » (quelque chose).
+relaxed | fr=détendu | Pour une personne ou une ambiance.
+surprised | fr=surpris | Suivi de « at » ou « by ».
+scared | fr=effrayé | Suivi de « of » : « scared of spiders » ; plus familier que « afraid ».
+lonely | fr=seul (et triste) | Différence : « alone » = seul (fait), « lonely » = qui se sent seul.
+crowded | fr=bondé | Pour un lieu plein de monde.
+delicious | fr=délicieux | Plus fort que « tasty » ; ne s'emploie pas avec « very ».
+awful | fr=affreux | Très courant à l'oral : « I feel awful ».
+obvious | fr=évident | « It's obvious that… » = il est évident que…
+likely | fr=probable | « He's likely to come » = il va probablement venir.
+useful | fr=utile | Contraire : « useless ».
+necessary | fr=nécessaire | « It's necessary to… » ; à l'oral on dit souvent « you need to… ».
+familiar | fr=familier | Veut dire « connu » : « This place looks familiar ».
+similar | fr=similaire | Suivi de « to » : « similar to mine ».
+sensible | fr=raisonnable | Faux ami : « sensible » = raisonnable ; « sensible » en français = sensitive.
+sensitive | fr=sensible | Le vrai mot pour « sensible » (une personne, une peau…).
+actual | fr=réel | Faux ami : « actual » = réel, véritable ; pas « actuel » (current).
+grateful | fr=reconnaissant | Suivi de « for » : « I'm grateful for your help ».
+
+## prepositions
+according to | fr=selon | ex=4811860 | exfr=13757 | Pour citer une source : « according to the news ».
+instead of | fr=au lieu de | Suivi d'un nom ou d'un verbe en -ing : « instead of going ».
+despite | fr=malgré | Jamais suivi de « of » : « despite the rain ».
+in spite of | fr=malgré | Même sens que « despite », mais avec « of ».
+because of | fr=à cause de | Suivi d'un nom ; « because » seul est suivi d'une phrase.
+due to | fr=en raison de | Plus formel que « because of ».
+apart from | fr=à part | Pour une exception : « apart from that ».
+thanks to | fr=grâce à | Toujours positif ; pour du négatif, utiliser « because of ».
+as well as | fr=en plus de | Pour ajouter un élément.
+beyond | fr=au-delà de | Aussi au sens figuré : « beyond my control ».
+throughout | fr=tout au long de | Pour une durée ou un lieu entier : « throughout the year ».
+onto | fr=sur | Avec un mouvement : « jump onto the table ».
+via | fr=via | Pour un trajet ou un moyen : « via email ».
+per | fr=par | Dans les mesures : « per hour », « per person ».
+unlike | fr=contrairement à | ex=6873425 | exfr=10711003 | Pour opposer deux choses ou personnes.
+underneath | fr=sous | Synonyme plus imagé de « under » : juste dessous.
+besides | fr=à part | ex=50966 | exfr=12007330 | Veut dire « à part » ou « en plus de ». Attention : « besides » (en plus de) ≠ « beside » (à côté de).
+ahead of | fr=devant | Dans l'espace ou le temps : « ahead of schedule ».
+close to | fr=près de | Pour un lieu, ou au figuré : « close to the truth ».
+far from | fr=loin de | Aussi au figuré : « far from perfect ».
+such as | fr=comme (par exemple) | Pour donner des exemples.
+rather than | fr=plutôt que | Pour exprimer une préférence.
+up to | fr=jusqu'à | ex=24167 | exfr=129655 | « It's up to you » = c'est toi qui décides.
+on purpose | fr=exprès | Contraire : « by accident » ou « by mistake ».
+by mistake | fr=par erreur | ex=294967 | exfr=335179 | Synonyme : « by accident ».
+in advance | fr=à l'avance | ex=9032926 | exfr=11450787 | « Book in advance » = réserver à l'avance.
+at least | fr=au moins | Aussi pour consoler : « At least you tried ».
+at last | fr=enfin | Exprime le soulagement après une longue attente.
+at first | fr=au début | Annonce un changement : « At first I didn't like it, but… ».
+in time | fr=à temps | Différence : « on time » = à l'heure prévue ; « in time » = assez tôt.
+by heart | fr=par cœur | « Learn by heart » = apprendre par cœur.
+by chance | fr=par hasard | Synonyme : « by accident ».
+out of order | fr=en panne | Pour une machine publique (ascenseur, distributeur).
+for sale | fr=à vendre | Différence : « on sale » = en soldes (US).
+in a hurry | fr=pressé | « I'm in a hurry » = je suis pressé.
+at the moment | fr=en ce moment | Avec le present continuous.
+on the way | fr=en chemin | « I'm on my way » = j'arrive.
+in the end | fr=en fin de compte | Différence : « at the end of » = à la fin de.
+in public | fr=en public | ex=270624 | exfr=390927 | Contraire : « in private ».
+on average | fr=en moyenne | Pour les chiffres et statistiques.
+in general | fr=en général | Synonyme : « generally ».
+by the way | fr=au fait | Pour introduire un nouveau sujet ; à l'écrit « BTW ».
+interested in | fr=intéressé par | ex=2793378 | exfr=6166994 | Toujours « in » : « interested in music ».
+good at | fr=doué en | ex=6796653 | exfr=3558526 | Toujours « at » : « good at maths ».
+It depends on | fr=ça dépend de | ex=3521885 | exfr=6556239 | « It depends » seul = ça dépend ; toujours « on », jamais « of ».
+listen to | fr=écouter | Toujours « to » devant un complément : « listen to me ».
+look forward to | fr=avoir hâte de | Suivi d'un nom ou d'un verbe en -ing : « I look forward to seeing you ».
+different from | fr=différent de | ex=286543 | exfr=3642507 | Aussi « different to » (britannique).
+made of | fr=fait de | ex=250635 | exfr=7794 | Pour la matière : « made of wood » = en bois.
+married to | fr=marié à | ex=288843 | exfr=781899 | Toujours « to », pas « with » : « married to Paul ».
+
+## verbes
+become | formes=become/became/become | « Become » = devenir ; piège : pas « bientôt ».
+begin | Synonyme : « start » ; plus littéraire.
+break | fr=casser | ex=5860649 | exfr=11934144 | « Break a promise » = rompre une promesse.
+build | Formes : build – built – built.
+catch | « Catch a cold » = attraper un rhume ; « catch a bus » = prendre un bus.
+choose | Prononciation : choose /tʃuːz/, chose /tʃəʊz/.
+drive | « Drive » = conduire une voiture ; « ride » = un vélo, un cheval.
+fall | « Fall asleep » = s'endormir ; « fall in love » = tomber amoureux.
+fight | Formes : fight – fought – fought.
+fly | « Fly » = voler (oiseau, avion) ou prendre l'avion.
+forgive | Suivi de « for » : « Forgive me for being late ».
+grow | « Grow up » = grandir (personne) ; « grow » = pousser (plante).
+hang | Formes : hang – hung – hung ; « hang out » = traîner avec des amis.
+hide | Formes : hide – hid – hidden.
+hold | fr=tenir | ex=325637 | exfr=136326 | « Hold on! » = attendez ! ; « hold » = tenir.
+hurt | fr=faire mal | ex=278299 | exfr=1280945 | Même forme aux trois temps : hurt – hurt – hurt.
+lead | fr=mener | formes=lead/led/led | ex=297414 | exfr=414073 | Formes : lead – led – led ; « lead » = mener, diriger.
+lend | Piège : « lend » = prêter, « borrow » = emprunter.
+lose | Piège : « lose » (perdre) ≠ « loose » (lâche, ample).
+mean | « What do you mean? » = qu'est-ce que tu veux dire ?
+ride | Pour un vélo, une moto, un cheval ; pour une voiture : « drive ».
+sell | Formes : sell – sold – sold.
+show | Formes : show – showed – shown.
+spend | fr=passer (du temps), dépenser | ex=2033475 | exfr=970640 | Pour l'argent et le temps : « spend time with friends ».
+steal | Piège : on « steal » un objet, on « rob » une personne ou une banque.
+teach | Formes : teach – taught – taught ; « apprendre à quelqu'un ».
+throw | Formes : throw – threw – thrown.
+wake | « Wake up » = se réveiller.
+wear | « Wear » = porter (un vêtement) ; pas « carry » (porter un objet).
+win | Piège : « win » un match, mais « earn » de l'argent en travaillant.
+explain | Piège : « explain something to someone », jamais « explain me ».
+suggest | Piège : « I suggest that we go » ou « I suggest going », jamais « suggest to go ».
+decide | Suivi de « to » + verbe : « I decided to stay ».
+agree | Piège : « I agree », jamais « I am agree ».
+refuse | Suivi de « to » + verbe : « She refused to answer ».
+allow | « Allow someone to do » = permettre à quelqu'un de faire.
+avoid | Suivi d'un verbe en -ing : « avoid eating late ».
+manage | « Manage to do » = réussir à faire ; aussi « gérer ».
+afford | Avec « can » : « I can't afford it » = je n'ai pas les moyens.
+improve | « Improve my English » = améliorer mon anglais.
+borrow | Piège : « borrow » = emprunter, « lend » = prêter.
+remember | « Remember to do » = ne pas oublier de faire ; « remember doing » = se souvenir d'avoir fait.
+remind | « Remind me » = rappelle-moi ; « remind me of » = me fait penser à.
+mention | Pas de « about » : « He mentioned the problem ».
+complain | Suivi de « about » : « complain about the noise ».
+apologize | Suivi de « for » : « apologize for being late » ; orthographe britannique : apologise.
+expect | Faux ami : « expect » = s'attendre à ; « attendre » = wait for.
+realize | Faux ami : « realize » = se rendre compte ; « réaliser » (un projet) = achieve.
+happen | « What happened? » = que s'est-il passé ?
+seem | « It seems that… » = il semble que… ; « You seem tired ».
+
+## temps
+@ past_continuous | Past continuous | was / were + verbe en -ing | Action en cours à un moment du passé, souvent interrompue par une autre (past simple) : « I was cooking when you called ».
+@ present_perfect_continuous | Present perfect continuous | have / has + been + verbe en -ing | Action commencée dans le passé qui dure encore (avec for / since) : « I've been waiting for an hour » = j'attends depuis une heure.
+@ past_perfect | Past perfect | had + participe passé | Action antérieure à un autre moment du passé (« le passé du passé ») : « He had already left when I arrived ».
+@ future_continuous | Future continuous | will be + verbe en -ing | Action qui sera en cours à un moment du futur : « This time tomorrow, I'll be flying to Paris ».
+@ used_to | Used to | used to + base verbale ; négation : didn't use to ; question : Did you use to… ? | Habitude ou état passé qui n'existe plus : « I used to smoke » = je fumais (avant).
+@ present_continuous_futur | Present continuous (futur) | am / is / are + verbe en -ing + moment futur | Projet déjà organisé (rendez-vous, voyage, date fixée) : « I'm meeting Paul tomorrow ».
+ex=29115 | temps=past_continuous | Action longue (was watching) interrompue par une action courte (came home).
+ex=975512 | temps=past_continuous | « was writing » = j'étais en train d'écrire au moment où il est venu.
+ex=5657503 | temps=past_continuous | « when it happened » : le past simple marque l'événement soudain.
+ex=323795 | temps=past_continuous | Négation : wasn't + -ing ; « while » + action en cours.
+ex=6531821 | temps=past_continuous | Action en cours à un moment précis : « last night ».
+ex=2547363 | temps=past_continuous | « I was looking for you » = je te cherchais.
+ex=2646785 | temps=past_continuous | Pluriel : « we were » + -ing.
+ex=247023 | temps=past_continuous | Description de la scène (was sitting) quand l'action arrive (saw).
+ex=288417 | temps=present_perfect_continuous | « for an hour » : l'attente a commencé il y a une heure et continue.
+ex=252537 | temps=present_perfect_continuous | Piège pour les francophones : « j'étudie depuis » = « I have been studying for », jamais « I study since ».
+ex=253469 | temps=present_perfect_continuous | « for » + durée (three years).
+ex=257534 | temps=present_perfect_continuous | « since » + point de départ (six this morning).
+ex=272331 | temps=present_perfect_continuous | « for a long time » : action qui dure jusqu'à maintenant.
+ex=1839494 | temps=present_perfect_continuous | Négation : « haven't been » + -ing ; « lately » = ces derniers temps.
+ex=887177 | temps=present_perfect_continuous | « has been » avec she / he / it.
+ex=10516987 | temps=present_perfect_continuous | « since » + une phrase au past simple (since I was 20).
+ex=308852 | temps=past_perfect | « had never seen » : jamais avant ce moment du passé.
+ex=465618 | temps=past_perfect | « before » renforce l'antériorité.
+ex=367022 | temps=past_perfect | « already » se place entre « had » et le participe.
+ex=520133 | temps=past_perfect | Expérience antérieure à un moment du passé.
+ex=255981 | temps=past_perfect | Deux actions : perdre (had lost) avant retrouver (found).
+ex=2331917 | temps=past_perfect | Négation : « hadn't » + participe passé.
+ex=7212674 | temps=past_perfect | Le mensonge (had lied) a eu lieu avant le constat (was obvious).
+ex=324703 | temps=past_perfect | « than I had expected » = que ce que j'avais prévu.
+ex=4751225 | temps=past_perfect | « It had never happened before » = ce n'était jamais arrivé auparavant.
+ex=261565 | temps=future_continuous | « will be waiting » : je serai là, en train d'attendre.
+ex=288764 | temps=future_continuous | Action en cours dans le futur.
+ex=304085 | temps=future_continuous | « tomorrow afternoon » : moment précis du futur.
+ex=8289294 | temps=future_continuous | Événement prévu, présenté comme une suite normale des choses.
+ex=3359697 | temps=future_continuous | « will be coming » : ton neutre et poli pour annoncer un événement.
+ex=3415329 | temps=future_continuous | « will be waiting » = sera en train d'attendre.
+ex=7653875 | temps=future_continuous | Séjour prévu sur une période (over Christmas).
+ex=2712966 | temps=future_continuous | « any moment » = d'un instant à l'autre.
+ex=293512 | temps=used_to | « He used to live here » = avant, il habitait ici (plus maintenant).
+ex=5958281 | temps=used_to | Situation passée terminée : je n'y travaille plus.
+ex=293537 | temps=used_to | Habitude passée : se lever tôt.
+ex=248381 | temps=used_to | « used to » se traduit souvent par l'imparfait.
+ex=248379 | temps=used_to | Souvenir d'enfance : « We used to play… ».
+ex=5189356 | temps=used_to | Ancien emploi : « used to work ».
+ex=255990 | temps=used_to | « every morning » : habitude répétée dans le passé.
+ex=1096337 | temps=used_to | Négation : « never used to » ou « didn't use to ».
+ex=3591349 | temps=used_to | Habitude passée : « you used to say » = tu disais (avant).
+ex=325039 | temps=present_continuous_futur | Projet organisé : « next month ».
+ex=262147 | temps=present_continuous_futur | « I'm leaving next week » = je pars la semaine prochaine (c'est prévu).
+ex=284507 | temps=present_continuous_futur | Rendez-vous fixé : « next Friday ».
+ex=4012398 | temps=present_continuous_futur | Arrivée prévue : « tomorrow ».
+ex=313743 | temps=present_continuous_futur | Événement organisé : « tonight ».
+ex=307593 | temps=present_continuous_futur | Visite prévue : « tomorrow ».
+ex=304577 | temps=present_continuous_futur | Voyage déjà réservé.
+ex=2068059 | temps=present_continuous_futur | Congé posé : « take tomorrow off ».
