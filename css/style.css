@@ -1207,3 +1207,18 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .ours, .ours * { animation: none !important; }
 }
+
+/* Barre du haut sur téléphone : tout doit tenir, même avec ⚡ 12 450 et 🔥 120 */
+.barre { gap: 8px; }
+.barre > * { flex-shrink: 0; }
+.barre-titre { flex: 1 1 auto; min-width: 0; }
+@media (max-width: 480px) {
+  .barre { gap: 6px; padding-left: max(10px, env(safe-area-inset-left)); padding-right: max(10px, env(safe-area-inset-right)); }
+  .egaliseur { display: none; }
+  .stats-barre { gap: 4px; font-size: 0.85rem; }
+  .stats-barre span { padding: 3px 7px; }
+  .barre .bouton-icone { min-width: 42px; padding: 4px 8px; }
+}
+@media (max-width: 360px) {
+  .stat-serie { display: none; }
+}
