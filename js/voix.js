@@ -1,1 +1,224 @@
-// Bouton Écouter : lit l'anglais à voix haute (speechSynthesis), accent et vitesse. Étape 4.
+// voix.js — faire parler l'app en anglais (API Web Speech : speechSynthesis).
+//
+// Ce que ce fichier offre aux autres :
+//   Voix.dire(texte, element)    lit le texte ; si on donne un élément de la page,
+//                                chaque mot y est surligné pendant qu'il est prononcé
+//   Voix.bouton(texte, element)  fabrique un petit bouton 🔊 qui appelle Voix.dire
+//   Voix.repeter()               relit la dernière chose lue
+//   Voix.ouvrirReglages()        ouvre la fenêtre de réglages (accent, vitesse)
+
+const Voix = (() => {
+  // ---------- 1. Réglages, sauvegardés dans le navigateur ----------
+  const CLE = "parler-anglais-reglages-voix";
+  const reglages = Object.assign({ accent: "en-US", vitesse: 1 }, JSON.parse(localStorage.getItem(CLE) || "{}"));
+
+  function sauverReglages() {
+    localStorage.setItem(CLE, JSON.stringify(reglages));
+  }
+
+  const ACCENTS = { "en-US": "Américain (en-US)", "en-GB": "Britannique (en-GB)" };
+  const VITESSES = { 0.7: "Lent", 1: "Normal", 1.2: "Rapide" };
+
+  // ---------- 2. Trouver une voix anglaise ----------
+  const synthese = window.speechSynthesis;
+  let dernier = null;        // { texte, element, vitesse } : pour le bouton « Répéter »
+  let enCours = null;        // garde l'énoncé en mémoire (sinon Chrome l'oublie parfois)
+
+  // Les voix arrivent parfois un peu après le chargement de la page : on les attend.
+  function voixDisponibles() {
+    return new Promise((resoudre) => {
+      if (!synthese) return resoudre([]);
+      const liste = synthese.getVoices();
+      if (liste.length) return resoudre(liste);
+      const fini = () => resoudre(synthese.getVoices());
+      synthese.addEventListener("voiceschanged", fini, { once: true });
+      setTimeout(fini, 1500);
+    });
+  }
+
+  // "en_GB" (Android) -> "en-GB"
+  const langue = (v) => v.lang.replace("_", "-");
+
+  async function choisirVoix() {
+    const toutes = await voixDisponibles();
+    const anglaises = toutes.filter((v) => langue(v).toLowerCase().startsWith("en"));
+    if (anglaises.length === 0) return { voix: null, anglaises };
+    const memeAccent = anglaises.filter((v) => langue(v) === reglages.accent);
+    const parmi = memeAccent.length ? memeAccent : anglaises;
+    // On préfère une voix installée sur l'appareil (marche hors ligne), puis certaines voix connues.
+    const preferees = ["Samantha", "Daniel", "Google US English", "Google UK English Female", "Karen", "Alex"];
+    parmi.sort((a, b) => {
+      const pa = preferees.findIndex((n) => a.name.includes(n));
+      const pb = preferees.findIndex((n) => b.name.includes(n));
+      return (pa === -1 ? 99 : pa) - (pb === -1 ? 99 : pb) || (b.localService - a.localService);
+    });
+    return { voix: parmi[0], anglaises, accentTrouve: memeAccent.length > 0 };
+  }
+
+  function messageAucuneVoix() {
+    afficherMessage("Aucune voix anglaise sur cet appareil", [
+      "Sur macOS : ouvre Réglages Système › Accessibilité › Contenu énoncé.",
+      "Clique sur « Voix du système » › « Gérer les voix… », coche une voix anglaise " +
+        "(par exemple Samantha pour l'américain ou Daniel pour le britannique), puis télécharge-la.",
+      "Recharge ensuite cette page.",
+    ], "attention");
+  }
+
+  // ---------- 3. Surlignage du mot prononcé ----------
+  // On découpe le texte de l'élément en <span class="mot"> (un par mot),
+  // en notant où chaque mot commence et finit dans le texte.
+  function preparerMots(element) {
+    if (element.dataset.motsPrets) return [...element.querySelectorAll(".mot")];
+    const texte = element.textContent;
+    element.textContent = "";
+    const regex = /\S+/g;
+    let m;
+    let fin = 0;
+    while ((m = regex.exec(texte))) {
+      if (m.index > fin) element.append(texte.slice(fin, m.index));
+      const span = el("span", "mot", m[0]);
+      span.dataset.debut = m.index;
+      span.dataset.fin = m.index + m[0].length;
+      element.append(span);
+      fin = m.index + m[0].length;
+    }
+    if (fin < texte.length) element.append(texte.slice(fin));
+    element.dataset.motsPrets = "1";
+    return [...element.querySelectorAll(".mot")];
+  }
+
+  function surligner(mots, mot) {
+    for (const m of mots) m.classList.toggle("mot-lu", m === mot);
+  }
+
+  // ---------- 4. Lire un texte ----------
+  async function dire(texte, element, vitesse) {
+    if (!synthese) {
+      afficherMessage("Lecture impossible", "Ce navigateur ne sait pas lire à voix haute. Utilise Chrome ou Safari.", "erreur");
+      return;
+    }
+    const { voix, anglaises, accentTrouve } = await choisirVoix();
+    if (anglaises.length === 0) {
+      messageAucuneVoix();
+      return;
+    }
+    if (!accentTrouve) {
+      afficherMessage("Accent indisponible",
+        `Aucune voix ${ACCENTS[reglages.accent]} n'est installée : une autre voix anglaise est utilisée.`, "info");
+    }
+
+    dernier = { texte, element, vitesse };
+    document.getElementById("bouton-repeter").hidden = false;
+
+    synthese.cancel(); // arrête une lecture déjà en cours
+    const enonce = new SpeechSynthesisUtterance(texte);
+    enonce.voice = voix;
+    enonce.lang = langue(voix);
+    enonce.rate = vitesse || reglages.vitesse;
+    enCours = enonce;
+
+    const mots = element ? preparerMots(element) : [];
+    let recuDesMots = false;
+    let minuteur = null;
+
+    return new Promise((resoudre) => {
+      // Cas 1 : le navigateur nous dit quel mot il prononce (Safari, voix installées).
+      enonce.onboundary = (e) => {
+        if (e.name && e.name !== "word") return;
+        recuDesMots = true;
+        surligner(mots, mots.find((m) => e.charIndex >= +m.dataset.debut && e.charIndex < +m.dataset.fin));
+      };
+      // Cas 2 : il ne le dit pas (certaines voix de Chrome) : on estime le moment de chaque mot.
+      enonce.onstart = () => {
+        if (!mots.length) return;
+        const debut = performance.now();
+        const msParCaractere = 70 / enonce.rate;
+        minuteur = setInterval(() => {
+          if (recuDesMots) return clearInterval(minuteur);
+          const position = (performance.now() - debut) / msParCaractere;
+          surligner(mots, mots.find((m) => position < +m.dataset.fin) || null);
+        }, 60);
+      };
+      const terminer = () => {
+        clearInterval(minuteur);
+        surligner(mots, null);
+        enCours = null;
+        resoudre();
+      };
+      enonce.onend = terminer;
+      enonce.onerror = terminer;
+      synthese.speak(enonce);
+    });
+  }
+
+  function repeter() {
+    if (dernier) dire(dernier.texte, dernier.element, dernier.vitesse);
+  }
+
+  function arreter() {
+    if (synthese) synthese.cancel();
+  }
+
+  // Le petit bouton 🔊 à côté d'un mot ou d'une phrase.
+  // « element » = la partie de la page qui contient le texte (pour le surlignage).
+  function boutonEcouter(texte, element, titre = "Écouter") {
+    const b = bouton("🔊", "bouton-ecouter", (e) => {
+      e.stopPropagation(); // ne pas déclencher le clic de la carte (ex. retourner une flashcard)
+      dire(texte, element);
+    });
+    b.setAttribute("aria-label", titre);
+    b.title = titre;
+    return b;
+  }
+
+  // ---------- 5. Fenêtre de réglages ----------
+  function choix(nom, options, valeurActuelle, quandChange) {
+    const groupe = el("fieldset", "groupe-choix");
+    groupe.append(el("legend", null, nom));
+    for (const [valeur, texte] of Object.entries(options)) {
+      const etiquette = el("label", "choix");
+      const radio = el("input");
+      radio.type = "radio";
+      radio.name = nom;
+      radio.value = valeur;
+      radio.checked = String(valeurActuelle) === valeur;
+      radio.addEventListener("change", () => quandChange(valeur));
+      etiquette.append(radio, " " + texte);
+      groupe.append(etiquette);
+    }
+    return groupe;
+  }
+
+  async function ouvrirReglages() {
+    const fenetre = document.getElementById("reglages");
+    const etat = el("p", "etat-voix", "Recherche des voix…");
+    const essai = el("p", "phrase-essai", "Hello! How are you today?");
+    const ligneEssai = el("div", "ligne-ecoute");
+    ligneEssai.append(essai, boutonEcouter(essai.textContent, essai, "Tester la voix"));
+
+    fenetre.replaceChildren(
+      el("h2", null, "⚙️ Réglages de la voix"),
+      choix("Accent", ACCENTS, reglages.accent, (v) => { reglages.accent = v; sauverReglages(); majEtat(); }),
+      choix("Vitesse", VITESSES, reglages.vitesse, (v) => { reglages.vitesse = Number(v); sauverReglages(); }),
+      el("p", "aide", "Le mode lent aide à bien saisir chaque son."),
+      ligneEssai,
+      etat,
+      bouton("Fermer", "bouton bouton-principal", () => fenetre.close()),
+    );
+    fenetre.showModal();
+
+    async function majEtat() {
+      const { voix, anglaises, accentTrouve } = await choisirVoix();
+      if (!anglaises.length) {
+        etat.textContent = "⚠️ Aucune voix anglaise installée.";
+        messageAucuneVoix();
+      } else {
+        etat.textContent = "Voix utilisée : " + voix.name + " (" + langue(voix) + ")" +
+          (accentTrouve ? "" : " — l'accent choisi n'est pas installé.");
+      }
+    }
+    majEtat();
+  }
+
+  return { dire, repeter, arreter, bouton: boutonEcouter, ouvrirReglages, reglages };
+})();

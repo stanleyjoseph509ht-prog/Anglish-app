@@ -64,46 +64,7 @@ async function chargerNiveau(niveauId) {
 
 
 // ---------------------------------------------------------------------------
-// 3. Petits outils pour fabriquer du HTML
-// ---------------------------------------------------------------------------
-
-// el("p", "note", "Bonjour") fabrique <p class="note">Bonjour</p>.
-// On utilise textContent (et pas innerHTML) : le texte est affiché tel quel,
-// sans risque qu'un caractère spécial casse la page.
-function el(balise, classe, texte) {
-  const element = document.createElement(balise);
-  if (classe) element.className = classe;
-  if (texte !== undefined && texte !== null) element.textContent = texte;
-  return element;
-}
-
-// Fabrique un lien <a> vers une autre adresse de l'app.
-function lien(adresse, classe) {
-  const a = el("a", classe);
-  a.href = adresse;
-  return a;
-}
-
-// Remplace tout le contenu de l'écran par les éléments donnés.
-function afficher(...enfants) {
-  document.getElementById("app").replaceChildren(...enfants);
-}
-
-// Le lien « ← retour » en haut des pages.
-function lienRetour(adresse, texte) {
-  const a = lien(adresse, "retour");
-  a.textContent = "← " + texte;
-  return a;
-}
-
-// "3 éléments" ou "1 élément" (singulier / pluriel).
-function compter(nombre, mot) {
-  return nombre + " " + mot + (nombre > 1 ? "s" : "");
-}
-
-
-// ---------------------------------------------------------------------------
-// 4. Écran d'accueil : choix du niveau
+// 3. Écran d'accueil : choix du niveau
 // ---------------------------------------------------------------------------
 
 async function afficherAccueil() {
@@ -131,7 +92,7 @@ async function afficherAccueil() {
 
 
 // ---------------------------------------------------------------------------
-// 5. Écran d'un niveau : les 6 sections
+// 4. Écran d'un niveau : les 6 sections
 // ---------------------------------------------------------------------------
 
 async function afficherNiveau(niveauId) {
@@ -160,14 +121,44 @@ async function afficherNiveau(niveauId) {
 
 
 // ---------------------------------------------------------------------------
-// 6. Écran d'une section : la liste des éléments
+// 5. Écran d'une section : la liste des éléments + les modes d'entraînement
 // ---------------------------------------------------------------------------
 
-async function afficherSection(niveauId, sectionId) {
+// Les modes d'entraînement. Chaque mode vient d'un autre fichier (micro.js, flashcards.js, quiz.js) ;
+// « typeof » vérifie que le fichier a bien été chargé avant de s'en servir.
+function modesDisponibles() {
+  const modes = [{ id: "", nom: "📖 Liste" }];
+  if (typeof Micro !== "undefined") modes.push({ id: "repete", nom: "🎤 Répète après moi", ecran: Micro.ecran });
+  if (typeof Flashcards !== "undefined") modes.push({ id: "flashcards", nom: "🃏 Flashcards", ecran: Flashcards.ecran });
+  if (typeof Quiz !== "undefined") modes.push({ id: "quiz", nom: "❓ Quiz", ecran: Quiz.ecranSection });
+  return modes;
+}
+
+// La barre de boutons pour passer d'un mode à l'autre.
+function barreModes(niveauId, sectionId, modeActuel) {
+  const barre = el("nav", "barre-modes");
+  for (const mode of modesDisponibles()) {
+    const adresse = `#/${niveauId}/${sectionId}` + (mode.id ? "/" + mode.id : "");
+    const a = lien(adresse, "mode" + (mode.id === modeActuel ? " actif" : ""), mode.nom);
+    barre.append(a);
+  }
+  return barre;
+}
+
+async function afficherSection(niveauId, sectionId, modeId = "") {
   const donnees = await chargerNiveau(niveauId);
   const section = donnees.sections.find((s) => s.id === sectionId);
   if (!section) {
     throw new Error("Cette section n'existe pas : " + sectionId);
+  }
+
+  // Un mode d'entraînement (Répète après moi, Flashcards, Quiz) ?
+  if (modeId) {
+    const mode = modesDisponibles().find((m) => m.id === modeId);
+    if (!mode) throw new Error("Ce mode n'existe pas : " + modeId);
+    if (section.elements.length === 0) throw new Error("Cette section est encore vide.");
+    afficher(...mode.ecran(niveauId, donnees, section), barreModes(niveauId, sectionId, modeId));
+    return;
   }
 
   const entete = el("header", "entete niveau-" + niveauId);
@@ -182,30 +173,43 @@ async function afficherSection(niveauId, sectionId) {
     liste.append(el("p", "vide", "Cette section est encore vide. Le contenu arrive bientôt !"));
   }
   for (const element of section.elements) {
-    liste.append(carteElement(element));
+    liste.append(carteElement(element, niveauId, sectionId));
   }
 
-  afficher(entete, liste);
+  afficher(entete, barreModes(niveauId, sectionId, ""), liste);
+}
+
+// Une ligne « texte + bouton 🔊 ».
+function ligneAvecEcoute(classe, texte) {
+  const ligne = el("div", "ligne-ecoute");
+  const p = el("p", classe, texte);
+  ligne.append(p, Voix.bouton(texte, p));
+  return ligne;
 }
 
 // Fabrique la carte d'un élément (mot, traduction, exemple, note...).
-function carteElement(element) {
+function carteElement(element, niveauId, sectionId) {
   const carte = el("article", "carte-element");
+  carte.id = element.id;
+
+  // Section « temps » : le nom du temps en étiquette au-dessus de la phrase.
+  if (element.temps) {
+    carte.append(el("p", "badge-temps", element.temps));
+  }
 
   // Ligne du haut : le mot anglais, ou les 3 formes pour un verbe.
   if (element.formes) {
     const f = element.formes;
-    carte.append(el("p", "mot-en", f.base + " – " + f.past + " – " + f.pp));
+    carte.append(ligneAvecEcoute("mot-en", f.base + " – " + f.past + " – " + f.pp));
   } else {
-    carte.append(el("p", "mot-en", element.en));
+    carte.append(ligneAvecEcoute("mot-en", element.en));
   }
   carte.append(el("p", "mot-fr", element.fr));
 
-  // Section « temps » : nom du temps, formation et usage.
+  // Section « temps » : formation et usage.
   if (element.temps) {
     const regle = el("dl", "regle");
     regle.append(
-      el("dt", null, "Temps"), el("dd", null, element.temps),
       el("dt", null, "Formation"), el("dd", null, element.formation),
       el("dt", null, "Quand l'utiliser"), el("dd", null, element.usage),
     );
@@ -216,7 +220,7 @@ function carteElement(element) {
   if (element.exemple_en) {
     const exemple = el("div", "exemple");
     exemple.append(
-      el("p", "exemple-en", element.exemple_en),
+      ligneAvecEcoute("exemple-en", element.exemple_en),
       el("p", "exemple-fr", element.exemple_fr),
     );
     carte.append(exemple);
@@ -227,14 +231,24 @@ function carteElement(element) {
   }
 
   if (element.a_verifier) {
-    carte.append(el("p", "a-verifier", "⚠️ Élément à vérifier"));
+    carte.append(el("p", "a-verifier", "⚠️ Élément à vérifier" + (element.raison_verif ? " : " + element.raison_verif : "")));
+  }
+
+  // Élément maîtrisé ? (la progression est enregistrée par progression.js)
+  if (typeof Progression !== "undefined" && Progression.estMaitrise(niveauId, sectionId, element.id)) {
+    carte.classList.add("maitrise");
+    carte.prepend(el("p", "etiquette-maitrise", "✅ Maîtrisé"));
   }
 
   if (element.sources) {
     const s = element.sources;
     const morceaux = [];
     if (s.mot) morceaux.push("mot : " + s.mot);
+    if (s.traduction) morceaux.push("traduction : " + s.traduction);
+    if (s.formes) morceaux.push("formes : " + s.formes);
     if (s.exemple) morceaux.push("exemple : " + s.exemple);
+    if (s.phrase) morceaux.push("phrase : " + s.phrase);
+    if (s.regle) morceaux.push("règle : " + s.regle);
     if (s.note) morceaux.push("note : " + s.note);
     carte.append(el("p", "source", "Sources — " + morceaux.join(" · ")));
   }
@@ -244,7 +258,7 @@ function carteElement(element) {
 
 
 // ---------------------------------------------------------------------------
-// 7. En cas de problème : un message clair au lieu d'une page blanche
+// 6. En cas de problème : un message clair au lieu d'une page blanche
 // ---------------------------------------------------------------------------
 
 function afficherErreur(erreur) {
@@ -265,19 +279,25 @@ function afficherErreur(erreur) {
 
 
 // ---------------------------------------------------------------------------
-// 8. Le « routeur » : choisit l'écran selon l'adresse
+// 7. Le « routeur » : choisit l'écran selon l'adresse
 // ---------------------------------------------------------------------------
 
 async function router() {
-  // "#/beginner/salutations" -> ["beginner", "salutations"]
-  const morceaux = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+  // "#/beginner/salutations/repete" -> ["beginner", "salutations", "repete"]
+  const morceaux = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
+  Voix.arreter();
+  if (typeof Micro !== "undefined") Micro.arreterEcoute();
   try {
     if (morceaux.length === 0) {
       await afficherAccueil();
+    } else if (morceaux[0] === "erreurs" && typeof Quiz !== "undefined") {
+      afficher(...(await Quiz.ecranErreurs()));
     } else if (morceaux.length === 1) {
       await afficherNiveau(morceaux[0]);
+    } else if (morceaux[1] === "quiz" && typeof Quiz !== "undefined") {
+      afficher(...Quiz.ecranNiveau(morceaux[0], await chargerNiveau(morceaux[0])));
     } else {
-      await afficherSection(morceaux[0], morceaux[1]);
+      await afficherSection(morceaux[0], morceaux[1], morceaux[2]);
     }
   } catch (erreur) {
     afficherErreur(erreur);
@@ -287,5 +307,10 @@ async function router() {
 
 // Quand l'adresse change (clic sur un lien, bouton Retour du navigateur), on réaffiche.
 window.addEventListener("hashchange", router);
+
+// Les boutons fixes de la page : Réglages et Répéter.
+document.getElementById("bouton-reglages").addEventListener("click", () => Voix.ouvrirReglages());
+document.getElementById("bouton-repeter").addEventListener("click", () => Voix.repeter());
+
 // Et au tout premier chargement de la page.
 router();

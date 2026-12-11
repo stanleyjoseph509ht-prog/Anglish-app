@@ -7,6 +7,13 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <!-- Barre du haut : retour à l'accueil et réglages de la voix -->
+  <header class="barre">
+    <a href="#/" class="barre-titre">🗣️ Parler anglais</a>
+    <a href="#/erreurs" class="barre-lien">🔁 Mes erreurs</a>
+    <button type="button" id="bouton-reglages" class="bouton-icone" aria-label="Réglages de la voix" title="Réglages de la voix">⚙️</button>
+  </header>
+
   <!-- Une seule page HTML : JavaScript affiche l'écran demandé
        (accueil, section, flashcards, quiz...) dans <main>. -->
   <main id="app">
@@ -22,7 +29,15 @@
     Notes d'usage rédigées par l'assistant. Détails : SOURCES.md.
   </footer>
 
+  <!-- Bouton flottant pour réécouter la dernière chose lue (caché au départ) -->
+  <button type="button" id="bouton-repeter" class="bouton-repeter" hidden>🔁 Répéter</button>
+
+  <!-- Fenêtre des réglages (remplie par voix.js) et zone des messages -->
+  <dialog id="reglages" class="fenetre"></dialog>
+  <div id="messages" class="zone-messages" aria-live="polite"></div>
+
   <!-- L'ordre compte : chaque fichier peut utiliser ceux chargés avant lui. -->
+  <script src="js/interface.js"></script>
   <script src="js/progression.js"></script>
   <script src="js/voix.js"></script>
   <script src="js/micro.js"></script>

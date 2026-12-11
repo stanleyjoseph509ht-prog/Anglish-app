@@ -167,3 +167,203 @@ a { color: var(--accent); }
   .liste-niveaux { grid-template-columns: repeat(3, 1fr); }
   .liste-sections { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ---------- 8. Barre du haut ---------- */
+.barre {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--carte);
+  border-bottom: 1px solid var(--bordure);
+}
+.barre-titre { flex: 1; font-weight: 800; color: var(--texte); text-decoration: none; }
+.barre-lien { text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+
+/* ---------- 9. Boutons ---------- */
+.bouton, .bouton-icone {
+  min-height: 48px;
+  padding: 10px 18px;
+  border: 1px solid var(--bordure);
+  border-radius: 12px;
+  background: var(--carte);
+  color: var(--texte);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.bouton:hover, .bouton-icone:hover { border-color: var(--accent); }
+.bouton:disabled { opacity: 0.5; cursor: not-allowed; }
+.bouton-icone { min-width: 48px; padding: 6px; font-size: 1.3rem; }
+.bouton-principal { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* Le petit bouton 🔊 à côté d'un mot ou d'une phrase */
+.bouton-ecouter {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: #e8efff;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+.bouton-ecouter:hover { background: #d4e1ff; }
+
+.ligne-ecoute { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+
+/* Bouton flottant « Répéter » */
+.bouton-repeter {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 20;
+  min-height: 52px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 999px;
+  background: var(--texte);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+/* Le mot en train d'être prononcé */
+.mot { border-radius: 4px; transition: background 0.1s; }
+.mot-lu { background: #ffe27a; }
+
+/* ---------- 10. Barre des modes (Liste, Répète, Flashcards, Quiz) ---------- */
+.barre-modes {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  margin: 0 0 16px;
+  padding-bottom: 4px;
+}
+.barre-modes .mode {
+  flex: none;
+  padding: 10px 14px;
+  border: 1px solid var(--bordure);
+  border-radius: 999px;
+  background: var(--carte);
+  color: var(--texte);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.barre-modes .mode.actif { background: var(--texte); border-color: var(--texte); color: #fff; }
+
+.badge-temps {
+  display: inline-block;
+  margin-bottom: 6px !important;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #fff1dc;
+  color: #9a4a00;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.carte-element.maitrise { border-color: #9fd9bd; }
+.etiquette-maitrise { color: var(--debutant); font-size: 0.85rem; font-weight: 700; }
+
+/* ---------- 11. Mode « Répète après moi » ---------- */
+.bascule { display: inline-flex; margin-bottom: 14px; border: 1px solid var(--bordure); border-radius: 999px; overflow: hidden; }
+.bascule-option { padding: 8px 18px; border: none; background: var(--carte); font: inherit; cursor: pointer; }
+.bascule-option.actif { background: var(--texte); color: #fff; }
+
+.carte-repete {
+  padding: 20px;
+  margin-bottom: 14px;
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+}
+.phrase-repete { margin: 0; font-size: 1.5rem; font-weight: 700; line-height: 1.4; }
+.traduction-repete { margin: 6px 0 14px; color: var(--texte-doux); font-style: italic; }
+.actions-ecoute, .navigation { display: flex; flex-wrap: wrap; gap: 10px; }
+.navigation { justify-content: space-between; margin: 18px 0; }
+
+.bouton-micro {
+  width: 100%;
+  min-height: 64px;
+  border: none;
+  background: #e5484d;
+  color: #fff;
+  font-size: 1.25rem;
+}
+.resultat-repete { margin-top: 14px; }
+.score-repete { font-size: 1.3rem; font-weight: 800; margin: 0 0 6px; }
+.mots-compares { font-size: 1.35rem; line-height: 2; margin: 0; }
+.mot-juste { color: #157a4f; font-weight: 700; }
+.mot-rate {
+  padding: 0 4px;
+  border: none;
+  border-bottom: 2px dashed #c62828;
+  background: #fde8e8;
+  color: #c62828;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.entendu { color: var(--texte-doux); }
+.aide { color: var(--texte-doux); font-size: 0.95rem; }
+.erreur-micro {
+  padding: 12px 14px;
+  background: #fff4e5;
+  border: 1px solid #f5c48a;
+  border-radius: 12px;
+  color: #7a3e00;
+}
+
+/* ---------- 12. Fenêtre de réglages et messages ---------- */
+.fenetre {
+  width: min(92vw, 440px);
+  padding: 20px;
+  border: none;
+  border-radius: var(--rayon);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+.fenetre::backdrop { background: rgba(15, 20, 35, 0.45); }
+.fenetre h2 { margin-top: 0; }
+.groupe-choix { border: 1px solid var(--bordure); border-radius: 12px; margin: 0 0 12px; padding: 8px 14px 12px; }
+.groupe-choix legend { font-weight: 700; padding: 0 4px; }
+.choix { display: flex; align-items: center; gap: 8px; min-height: 40px; cursor: pointer; }
+.choix input { width: 20px; height: 20px; }
+.phrase-essai { font-weight: 600; margin: 0; }
+.etat-voix { color: var(--texte-doux); font-size: 0.9rem; }
+
+.zone-messages {
+  position: fixed;
+  left: 50%;
+  bottom: 80px;
+  z-index: 30;
+  display: grid;
+  gap: 8px;
+  width: min(92vw, 560px);
+  transform: translateX(-50%);
+}
+.message {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #e8efff;
+  border: 1px solid #b9cdfa;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+.message-attention { background: #fff4e5; border-color: #f5c48a; }
+.message-erreur { background: #fde8e8; border-color: #f2b3b3; }
+.message-contenu { flex: 1; }
+.message-contenu p { margin: 4px 0 0; font-size: 0.95rem; }
+.message-fermer { border: none; background: none; font-size: 1.1rem; cursor: pointer; min-width: 32px; min-height: 32px; }
+
+/* Le pied de page ne doit pas être caché par le bouton « Répéter » */
+.pied-de-page { padding-bottom: 90px; }
