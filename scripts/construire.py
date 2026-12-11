@@ -49,7 +49,7 @@ CATEGORIE_SECTION = {
     "temps": None,
 }
 POS_SPACY = {"adverbe": {"ADV"}, "adjectif": {"ADJ"}, "preposition": {"ADP", "SCONJ"},
-             "verbe": {"VERB", "AUX"}}
+             "verbe": {"VERB"}}
 PREFIXES = {"beginner": "beg", "intermediate": "int", "advanced": "adv"}
 TITRES = {
     "beginner": ("Débutant", "A1-A2"),
@@ -117,7 +117,7 @@ def lire_choix(niveau):
             element = {"ligne": numero, "options": {}, "note": ""}
             libres = []
             for c in champs:
-                m = re.match(r"^(fr|ex|exfr|verif|temps)=(.*)$", c)
+                m = re.match(r"^(fr|ex|exfr|verif|temps|formes)=(.*)$", c)
                 if m:
                     element["options"][m.group(1)] = m.group(2).strip()
                 else:
@@ -162,7 +162,8 @@ def verifie_pos(paire, element, categorie, formes):
     cible = element["en"].lower()
     for t in doc:
         if t.text.lower() in formes or t.lemma_.lower() == cible:
-            if t.pos_ in POS_SPACY[categorie]:
+            permis = POS_SPACY[categorie] | ({"AUX"} if cible == "be" else set())
+            if t.pos_ in permis:
                 return True
     return False
 
@@ -212,6 +213,17 @@ def choisir_exemple(element, categorie, traductions, tatoeba, deja_utilisees):
     if not bonnes:
         return None, []
     return bonnes[0], bonnes[1:]
+
+
+def phrases_sans_verification(element, categorie, traductions, tatoeba, deja_utilisees):
+    """Dernier recours : les meilleures phrases, sans vérifier la catégorie grammaticale."""
+    candidates = {}
+    for forme in formes_a_chercher(element, categorie):
+        for p in tatoeba.chercher(forme):
+            candidates[p["id"]] = p
+    liste = sorted((p for p in candidates.values() if p["id"] not in deja_utilisees),
+                   key=lambda p: -score(p, traductions, element, categorie))
+    return (liste[0], liste[1:4]) if liste else (None, [])
 
 
 def choisir_traduction_phrase(paire, element, traductions):
@@ -281,7 +293,12 @@ def construire_element(element, section_id, niveau, numero, tatoeba, temps, deja
         alertes.append("absent du Wiktionary")
 
     # --- Formes du verbe ---
-    if categorie == "verbe":
+    if categorie == "verbe" and "formes" in opt:
+        # Formes données à la main (ex. « be/was, were/been »), recopiées du Wiktionary.
+        base, past, pp = [x.strip() for x in opt["formes"].split("/")]
+        resultat["formes"] = {"base": base, "past": past, "pp": pp}
+        sources["formes"] = "Wiktionary (recopiées à la main)"
+    elif categorie == "verbe":
         formes = outils.formes_verbe(en)
         if formes is None:
             alertes.append("formes du verbe introuvables")
@@ -291,6 +308,10 @@ def construire_element(element, section_id, niveau, numero, tatoeba, temps, deja
 
     # --- Exemple ---
     paire, autres = choisir_exemple(element, categorie, traductions, tatoeba, deja)
+    if paire is None and "ex" not in opt:
+        paire, autres = phrases_sans_verification(element, categorie, traductions, tatoeba, deja)
+        if paire:
+            alertes.append("catégorie grammaticale non vérifiée par spaCy : relire l'exemple")
     exemple_fr = None
     if paire:
         exemple_fr = choisir_traduction_phrase(paire, element, traductions)
@@ -339,7 +360,7 @@ def construire_element(element, section_id, niveau, numero, tatoeba, temps, deja
     resultat["note"] = element["note"]
     if dans_wiktionary:
         source_mot = "Wiktionary"
-    elif categorie == "expression":
+    elif categorie == "expression" or " " in en:
         source_mot = "Tatoeba (expression attestée)"
     else:
         source_mot = "liste CECRL-J"

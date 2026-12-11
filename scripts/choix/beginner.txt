@@ -52,3 +52,269 @@ I don't understand | fr=Je ne comprends pas | Ajoute « Could you say that again
 How old are you? | fr=Quel âge as-tu ? | Question personnelle : à éviter avec un inconnu adulte.
 Well done | fr=Bien joué | Piège : pour une viande, « well done » = bien cuite.
 Have a good time | ex=1773410 | exfr=1774385 | Avant une sortie, une fête, un voyage.
+
+## adverbes
+very | fr=très | Devant un adjectif ou un adverbe : « very good ». Jamais devant un verbe.
+really | fr=vraiment | Très courant à l'oral pour insister : « I really like it ».
+too | fr=trop | ex=5749877 | exfr=5750252 | En fin de phrase, il veut dire « aussi » : « Me too ».
+also | fr=aussi | Se place avant le verbe : « I also speak Spanish ».
+just | fr=juste | « I've just arrived » = je viens d'arriver.
+only | fr=seulement | Se place juste avant le mot visé : « only two days ».
+now | fr=maintenant | « right now » = tout de suite.
+then | fr=ensuite | Aussi « alors » ; ne pas confondre avec « than » (que).
+here | fr=ici | « Here you are » = voilà (en tendant quelque chose).
+there | fr=là | « over there » = là-bas ; « there is » = il y a.
+always | fr=toujours | Avant le verbe (« I always walk »), mais après « be » (« She's always late »).
+usually | fr=d'habitude | Même place que « always » : « I usually get up at 7 ».
+often | fr=souvent | Le « t » est souvent muet à l'oral.
+never | fr=jamais | Déjà négatif : « I never smoke », pas « I don't never ».
+again | fr=de nouveau | « Say it again, please » = répète, s'il te plaît.
+already | fr=déjà | Dans les phrases affirmatives : « I've already eaten ».
+still | fr=toujours (encore) | Une action qui continue : « He's still here » = il est toujours là.
+yet | fr=encore | En question ou négation, en fin de phrase : « Not yet » = pas encore.
+today | fr=aujourd'hui | ex=401813 | exfr=3922 | En début ou en fin de phrase.
+tomorrow | fr=demain | ex=1309138 | exfr=1309555 | « tomorrow morning » = demain matin (sans « the »).
+yesterday | fr=hier | ex=244399 | exfr=1540319 | Piège : hier soir = « last night », pas « yesterday night ».
+tonight | fr=ce soir | ex=243299 | exfr=3168672 | Pour le soir qui vient ; hier soir = « last night ».
+soon | fr=bientôt | « See you soon » = à bientôt.
+later | fr=plus tard | « See you later » = à plus tard.
+early | fr=tôt | Aussi « en avance » ; contraire : « late ».
+together | fr=ensemble | « Let's go together » = allons-y ensemble.
+maybe | fr=peut-être | En début de phrase à l'oral ; « perhaps » est plus soutenu.
+almost | fr=presque | « almost ready » = presque prêt.
+enough | fr=assez | Après un adjectif (« big enough »), avant un nom (« enough time »).
+ago | fr=il y a | Après la durée : « two days ago » = il y a deux jours.
+away | fr=loin | Avec un verbe : « go away » = va-t'en ; « far away » = très loin.
+far | fr=loin | ex=26049 | exfr=136605 | Surtout en question ou négation : « Is it far? »
+home | fr=à la maison | Piège : « go home », sans « to ».
+quickly | fr=rapidement | Un peu plus soigné que « fast ».
+slowly | fr=lentement | « Could you speak more slowly? » = pouvez-vous parler plus lentement ?
+well | fr=bien | ex=1462 | exfr=3278 | Adverbe de « good » : « You speak well » (pas « good »).
+fast | fr=vite | Même forme que l'adjectif : « He drives fast » (pas « fastly »).
+hard | fr=dur | « work hard » = travailler dur ; piège : « hardly » = à peine.
+carefully | fr=prudemment | ex=43349 | exfr=2053785 | « Drive carefully! » = conduis prudemment !
+easily | fr=facilement | Formé sur « easy » : le « y » devient « i ».
+outside | fr=dehors | « Let's eat outside » = mangeons dehors.
+inside | fr=dedans | « Come inside » = entre.
+upstairs | fr=en haut | À l'étage : « She's upstairs ».
+downstairs | fr=en bas | Au rez-de-chaussée : « I'll wait downstairs ».
+abroad | fr=à l'étranger | Sans préposition : « live abroad » (pas « in abroad »).
+everywhere | fr=partout | ex=250771 | exfr=7780 | « I looked everywhere » = j'ai cherché partout.
+somewhere | fr=quelque part | En question ou négation, on dit plutôt « anywhere ».
+exactly | fr=exactement | Seul, à l'oral : « Exactly! » = tout à fait !
+quite | fr=assez | ex=250874 | exfr=1189556 | Piège : ne pas confondre avec « quiet » (calme).
+probably | fr=probablement | Se place avant le verbe : « I'll probably come ».
+
+## adjectifs
+good | fr=bon | Son adverbe est « well » : « She sings well ».
+bad | fr=mauvais | « Not bad! » = pas mal !
+big | fr=gros | Pour la taille ; pour une personne grande : « tall ».
+small | fr=petit | « little » est plus affectif : « a little girl ».
+new | fr=nouveau | Aussi « neuf » : « a new car ».
+old | fr=vieux | « How old are you? » = quel âge as-tu ?
+young | fr=jeune | Contraire : « old ».
+long | fr=long | « How long? » = combien de temps ?
+short | fr=court | Aussi « petit » pour une personne : « He's short ».
+happy | fr=heureux | Plus fort que « glad » (content).
+sad | fr=triste | Contraire : « happy ».
+nice | fr=sympa | Mot passe-partout : « nice weather », « nice to meet you ».
+kind | fr=gentil | « That's very kind of you » = c'est très gentil de votre part.
+easy | fr=facile | « Take it easy » = calme-toi, ne t'en fais pas.
+difficult | fr=difficile | À l'oral, on dit souvent « hard ».
+important | fr=important | « It's important to… » = il est important de…
+different | fr=différent | « different from » (pas « different of »).
+same | fr=même | Toujours avec « the » : « the same ».
+beautiful | fr=beau | Plutôt pour une femme, un lieu ; pour un homme : « handsome ».
+free | fr=libre | Aussi « gratuit » : « free entry ».
+busy | fr=occupé | Au téléphone : « The line is busy » = c'est occupé.
+ready | fr=prêt | « Are you ready? » ; « ready to go » = prêt à partir.
+tired | fr=fatigué | « tiring » = fatigant.
+hungry | fr=avoir faim | Piège : « I'm hungry » (avec « be »), jamais « I have hungry ».
+thirsty | fr=avoir soif | Comme « hungry » : « I'm thirsty » = j'ai soif.
+hot | fr=chaud | Aussi « épicé » pour un plat ; « It's hot » = il fait chaud.
+cold | fr=froid | « I'm cold » = j'ai froid ; « a cold » = un rhume.
+warm | fr=chaud (agréable) | Agréablement chaud ; « hot » = très chaud.
+cheap | fr=bon marché | Peut être négatif : de mauvaise qualité.
+expensive | fr=cher | Pour le prix ; « dear » = cher (affection, lettre).
+open | fr=ouvert | « Are you open on Sundays? »
+closed | fr=fermé | Sur la porte d'un magasin : « Closed ».
+empty | fr=vide | ex=50316 | exfr=335757 | Contraire : « full ».
+full | fr=plein | « I'm full » = je n'ai plus faim.
+clean | fr=propre | Piège : « my own room » = ma propre chambre (à moi).
+dirty | fr=sale | Contraire : « clean ».
+quiet | fr=calme | Piège : ne pas confondre avec « quite » (assez).
+fine | fr=bien | « I'm fine » = ça va ; « Fine! » = d'accord.
+sure | fr=sûr | « Sure! » = bien sûr ! ; « Are you sure? » = tu es sûr ?
+right | fr=correct | « You're right » = tu as raison (pas « you have right »).
+wrong | fr=faux | « What's wrong? » = qu'est-ce qui ne va pas ?
+true | fr=vrai | « That's true » = c'est vrai.
+late | fr=en retard | ex=1339459 | exfr=8703598 | « I'm late » ; piège : « lately » = récemment.
+favourite | fr=préféré | ex=1218090 | exfr=13865180 | Orthographe américaine : « favorite ».
+angry | fr=en colère | « angry with someone » = fâché contre quelqu'un.
+afraid | fr=effrayé | « I'm afraid of dogs » = j'ai peur des chiens.
+interesting | fr=intéressant | « interested » = intéressé : « I'm interested in music ».
+boring | fr=ennuyeux | « bored » = qui s'ennuie : « I'm bored ».
+dangerous | fr=dangereux | Contraire : « safe ».
+safe | fr=en sécurité | Aussi « sans danger » : « Is it safe? »
+
+## prepositions
+in | fr=dans | Ville, pays, mois, année : « in Paris », « in May », « in 2020 ».
+on | fr=sur | Surface et jours : « on the table », « on Monday ».
+at | fr=à | ex=9699033 | exfr=557562 | Heure et point précis : « at 8 o'clock », « at the station ».
+to | fr=à (direction) | ex=253120 | exfr=6930 | Direction : « go to work » ; mais « go home » sans « to ».
+from | fr=de | ex=281447 | exfr=129716 | Origine : « I'm from Lyon » ; « from 9 to 5 » = de 9 h à 17 h.
+for | fr=pour | Aussi une durée : « for two hours » = pendant deux heures.
+with | fr=avec | « With or without sugar? »
+without | fr=sans | Suivi de -ing : « without saying goodbye ».
+about | fr=à propos de | ex=3202094 | exfr=3587512 | « What's it about? » = ça parle de quoi ?
+of | fr=de | « a cup of tea » ; « the end of the film ».
+by | fr=par | ex=69793 | exfr=651264 | Moyen de transport : « by bus », mais « on foot ».
+after | fr=après | Suivi de -ing : « after eating ».
+before | fr=avant | Suivi de -ing : « before leaving ».
+during | fr=pendant | Avec un nom (« during the film ») ; avec une durée : « for ».
+until | fr=jusqu'à | Pour le temps seulement : « until Monday ».
+since | fr=depuis | Point de départ : « since Monday » ; une durée : « for two days ».
+under | fr=sous | « under the table ».
+over | fr=par-dessus | ex=239154 | exfr=1254279 | Aussi « plus de » : « over 50 people ».
+above | fr=au-dessus de | Plus haut, sans contact : « above the door ».
+below | fr=en dessous de | « below zero » = en dessous de zéro.
+between | fr=entre | Entre deux ; au milieu d'un groupe : « among ».
+among | fr=parmi | « among friends » = entre amis.
+behind | fr=derrière | Contraire : « in front of ».
+in front of | fr=devant | Piège : pour un lieu, « devant » = « in front of », pas « before ».
+next to | fr=à côté de | Synonyme : « beside » ; piège : « besides » = en plus de.
+on holiday | fr=en vacances | ex=10189287 | exfr=6533 | « on holiday » (UK) = « on vacation » (US).
+near | fr=près de | Sans « of » : « near the station ».
+opposite | fr=en face de | « The bank is opposite the post office ».
+around | fr=autour de | Aussi « vers » pour l'heure : « around 8 ».
+across | fr=de l'autre côté de | ex=250530 | exfr=7810 | Traverser : « walk across the street ».
+along | fr=le long de | « walk along the river ».
+through | fr=à travers | « through the window » = par la fenêtre.
+into | fr=dans (vers l'intérieur) | Mouvement vers l'intérieur : « Get into the car ».
+out of | fr=hors de | « Get out of the car » ; « out of order » = en panne.
+up | fr=en haut de | ex=294719 | exfr=1013006 | « up the stairs » = en haut de l'escalier.
+down | fr=en bas de | « down the street » = plus loin dans la rue.
+past | fr=après (en passant devant) | Pour l'heure : « half past six » = six heures et demie.
+towards | fr=vers | Direction ; en américain : « toward ».
+against | fr=contre | « against the wall » ; « I'm against it » = je suis contre.
+except | fr=sauf | « everyone except me » = tout le monde sauf moi.
+like | fr=comme | « What's it like? » = c'est comment ?
+within | fr=d'ici | « within a week » = d'ici une semaine.
+at home | fr=à la maison | Sans « the » ; mais « go home » sans préposition.
+at work | fr=au travail | « at work » = sur place ; « to work » = vers le travail.
+at night | fr=la nuit | Mais « in the morning », « in the evening ».
+in the morning | fr=le matin | Aussi « in the afternoon », « in the evening ».
+on foot | fr=à pied | Exception : « by car », « by bus », mais « on foot ».
+by car | fr=en voiture | Sans « the » : « by car », « by train ».
+on time | fr=à l'heure | ex=35323 | exfr=3556082 | « in time » = à temps (pas trop tard).
+on the phone | fr=au téléphone | ex=2542375 | exfr=3140856 | « She's on the phone » = elle est au téléphone.
+
+## verbes
+be | formes=be/was, were/been | fr=être | ex=50767 | exfr=329749 | Le plus irrégulier : I am, you are, he is ; passé : was / were.
+have | fr=avoir | « have breakfast » = prendre le petit-déjeuner ; « have to » = devoir.
+do | fr=faire (une action) | ex=4015038 | exfr=6668571 | Sert aussi aux questions : « Do you like it? »
+go | fr=aller | « go to work », mais « go home » (sans « to »).
+get | fr=obtenir | Verbe à tout faire : « get up » (se lever), « get home » (rentrer).
+make | fr=faire (fabriquer) | ex=2775348 | exfr=3926511 | « make a cake », « make a mistake » (faire une erreur).
+know | fr=savoir | Aussi « connaître » ; le « k » ne se prononce pas.
+think | fr=penser | « I think so » = je pense que oui.
+see | fr=voir | ex=20550 | exfr=531848 | « I see » = je comprends.
+come | fr=venir | ex=11046608 | exfr=11058713 | « Come here! » ; « come back » = revenir.
+want | fr=vouloir | Plus poli : « I'd like » au lieu de « I want ».
+take | fr=prendre | ex=3312345 | exfr=6307897 | « It takes 10 minutes » = ça prend 10 minutes.
+say | fr=dire | Sans personne : « say hello » ; avec une personne : « tell me ».
+give | fr=donner | « Give me a minute » = laisse-moi une minute.
+tell | fr=dire (à quelqu'un) | Avec une personne : « tell me », « tell her the truth ».
+find | fr=trouver | « find out » = découvrir, apprendre.
+look | fr=regarder | « look at » + chose ; « look for » = chercher.
+use | fr=utiliser | ex=73640 | exfr=139022 | « Can I use your phone? »
+work | fr=travailler | Aussi « marcher » : « It doesn't work » = ça ne marche pas.
+need | fr=avoir besoin de | Sans « of » : « I need help ».
+feel | fr=se sentir | ex=5211697 | exfr=8454 | « I feel tired » ; « feel like » = avoir envie de.
+leave | fr=partir | ex=7176022 | exfr=5829895 | Aussi « laisser » : « leave a message ».
+put | fr=mettre | ex=4250653 | exfr=6843644 | Même forme partout : put / put / put.
+keep | fr=garder | « Keep going! » = continue !
+start | fr=commencer | Souvent suivi de -ing : « start working ».
+call | fr=appeler | ex=2663246 | exfr=5535081 | « I'll call you » = je t'appelle.
+try | fr=essayer | « try on » = essayer un vêtement.
+ask | fr=demander | « ask for » + chose : « ask for help » ; « ask » + personne.
+help | fr=aider | « Can I help you? » = je peux vous aider ? (au magasin)
+live | fr=habiter | Prononcé « liv » pour le verbe.
+talk | fr=parler (discuter) | « talk to someone » ; « talk about » = parler de.
+bring | fr=apporter | ex=38833 | exfr=12783 | Vers celui qui parle ; emporter = « take ».
+buy | fr=acheter | Passé « bought » ; ne pas confondre avec « brought » (bring).
+pay | fr=payer | « pay for » + chose : « I'll pay for the coffee ».
+meet | fr=rencontrer | ex=61861 | exfr=570932 | Aussi « retrouver » : « Let's meet at 6 ».
+eat | fr=manger | « eat out » = manger au restaurant.
+drink | fr=boire | Seul, « drink » sous-entend souvent l'alcool.
+sleep | fr=dormir | « go to sleep » = s'endormir.
+write | fr=écrire | Le « w » ne se prononce pas.
+speak | fr=parler (une langue) | Pour une langue : « Do you speak English? »
+read | fr=lire | Même orthographe au passé, mais prononcé « red ».
+hear | fr=entendre | Écouter (avec attention) = « listen to ».
+understand | fr=comprendre | ex=4529319 | exfr=4737128 | « Sorry, I don't understand » = désolé, je ne comprends pas.
+learn | fr=apprendre | Pour soi ; enseigner = « teach ». Passé : learned ou learnt.
+wait | fr=attendre | ex=2713046 | exfr=6175472 | « wait for » + personne : « wait for me ».
+stay | fr=rester | ex=6267201 | exfr=9996248 | Aussi « loger » : « stay at a hotel ».
+open | fr=ouvrir | Contraire : « close ».
+forget | fr=oublier | « Don't forget… » = n'oublie pas…
+sit | fr=s'asseoir | « sit down » = s'asseoir.
+send | fr=envoyer | « Send me a message » = envoie-moi un message.
+
+## temps
+@ present_simple | Present simple | Sujet + verbe (base) ; avec he / she / it : verbe + -s. Négation : don't / doesn't + base. Question : Do / Does + sujet + base ? | Habitudes, faits vrais en général, programmes : « I go to work every day ».
+@ present_continuous | Present continuous | am / is / are + verbe en -ing | Action en train de se passer (now, at the moment) ou situation temporaire.
+@ past_simple | Past simple | Verbe + -ed (réguliers) ou forme du passé (went, saw…). Négation et question : did / didn't + base verbale. | Action terminée à un moment précis du passé : yesterday, last week, two days ago.
+@ will | Future with « will » | will ('ll) + base verbale ; négation : won't | Décision prise sur le moment, promesse, prédiction : « I'll help you ».
+@ going_to | Future with « going to » | am / is / are + going to + base verbale | Projet déjà décidé, ou prédiction d'après ce qu'on voit : « I'm going to buy a car ».
+@ present_perfect | Present perfect | have / has + participe passé (seen, done, been…) | Lien passé-présent : expérience (ever, never), résultat (just, already), durée jusqu'à maintenant (for, since).
+ex=261838 | temps=present_simple | Mot-repère : « every day » = une habitude.
+ex=68922 | temps=present_simple | Question avec « do » + base verbale (get), pas « gets ».
+ex=2388200 | temps=present_simple | « never » se place avant le verbe : « I never think ».
+ex=3819925 | temps=present_simple | « always » avant le verbe ; « say » sans -s avec « you ».
+ex=1887147 | temps=present_simple | Habitude : « every day » en fin de phrase.
+ex=261829 | temps=present_simple | « I use it » : pas de « do » dans une phrase affirmative.
+ex=2336194 | temps=present_simple | Vérité générale : « We always want… ».
+ex=55767 | temps=present_simple | Négation : « don't » + base verbale.
+ex=433500 | temps=present_simple | Question : « Do you… ? » ; réponse courte : « Yes, I do ».
+ex=296490 | temps=present_continuous | Mot-repère : « now » = en ce moment.
+ex=313707 | temps=present_continuous | « is writing » : write perd son « e » devant -ing.
+ex=311618 | temps=present_continuous | « have dinner » au continu : « having dinner ».
+ex=313730 | temps=present_continuous | Situation du jour : « today » ; « wear » = porter (un vêtement).
+ex=4496441 | temps=present_continuous | Changement en cours : « are changing ».
+ex=297077 | temps=present_continuous | « look for » = chercher ; action en cours en ce moment.
+ex=6815105 | temps=present_continuous | « Everyone » + « is » (singulier en anglais).
+ex=269239 | temps=present_continuous | Projet en cours, même si on n'écrit pas à la seconde même.
+ex=16113 | temps=past_simple | Question au passé : « Did » + base verbale (go, pas went).
+ex=3413265 | temps=past_simple | « left » = passé de « leave » ; mot-repère : « last night ».
+ex=4665606 | temps=past_simple | Négation : « didn't » + base verbale.
+ex=2300088 | temps=past_simple | Verbe régulier : call → called.
+ex=69492 | temps=past_simple | Mot-repère : « last year » = l'an dernier.
+ex=3201538 | temps=past_simple | « told » = passé de « tell » ; « last week ».
+ex=1140034 | temps=past_simple | Question très courante : « Where did you go? »
+ex=308673 | temps=past_simple | « did » + « see » (base), pas « saw ».
+ex=2612084 | temps=past_simple | Moment précis et terminé : « last night ».
+ex=325057 | temps=will | Futur simple ; à l'oral : « I'll go ».
+ex=58891 | temps=will | Prédiction ou promesse : « next time ».
+ex=394248 | temps=will | « will » + base verbale, sans « to ».
+ex=4499395 | temps=will | Espoir pour le futur : « I hope… will… ».
+ex=71246 | temps=will | Décision prise sur le moment : « I'll come with you ».
+ex=2064702 | temps=will | Promesse : « I'll think of something ».
+ex=1887959 | temps=will | Au magasin, pour décider : « I'll take it » = je le prends.
+ex=2891765 | temps=will | « No one will… » : la négation vient de « no one ».
+ex=258819 | temps=going_to | Projet déjà décidé : « I'm going to buy… ».
+ex=262154 | temps=going_to | « going to go » est correct ; à l'oral : « gonna go ».
+ex=304580 | temps=going_to | Mot-repère : « next week ».
+ex=247851 | temps=going_to | Projet : « We're going to leave tomorrow ».
+ex=261936 | temps=going_to | Intention déjà décidée pour demain.
+ex=257613 | temps=going_to | Projet pour ce soir : « this evening ».
+ex=3819703 | temps=going_to | Prédiction d'après ce qu'on voit : ça va être long.
+ex=1358610 | temps=going_to | Question : « Is it going to… ? » / « Are you sure… ? »
+ex=21630 | temps=present_perfect | « have just » + participe = venir de (faire).
+ex=293096 | temps=present_perfect | « already » = déjà ; résultat visible maintenant.
+ex=887186 | temps=present_perfect | Expérience : « never » + participe passé (seen).
+ex=260369 | temps=present_perfect | Durée jusqu'à maintenant : « for a long time ».
+ex=290307 | temps=present_perfect | « has already said » : résultat présent.
+ex=55715 | temps=present_perfect | Expérience : « the best… I have ever read ».
+ex=249085 | temps=present_perfect | Piège : « depuis » + durée = « for », avec le present perfect.
+ex=261113 | temps=present_perfect | « I have known her for five years » = je la connais depuis cinq ans.

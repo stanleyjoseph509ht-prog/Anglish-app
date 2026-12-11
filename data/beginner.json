@@ -6,27 +6,4082 @@
     {
       "id": "adverbes",
       "titre": "Adverbes",
-      "elements": []
+      "elements": [
+        {
+          "id": "beg-adverbes-001",
+          "en": "very",
+          "fr": "très",
+          "exemple_en": "It's very important to get enough rest.",
+          "exemple_fr": "Il est très important d'avoir suffisamment de repos.",
+          "note": "Devant un adjectif ou un adverbe : « very good ». Jamais devant un verbe.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #266520 (CK) / #433257 (chtof)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-002",
+          "en": "really",
+          "fr": "vraiment",
+          "exemple_en": "I had a really good time yesterday.",
+          "exemple_fr": "J'ai vraiment passé du bon temps, hier.",
+          "note": "Très courant à l'oral pour insister : « I really like it ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2331619 (CK) / #2429241 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-003",
+          "en": "too",
+          "fr": "trop",
+          "exemple_en": "This bed is too soft for me.",
+          "exemple_fr": "Ce lit est trop mou pour moi.",
+          "note": "En fin de phrase, il veut dire « aussi » : « Me too ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5749877 (CK) / #5750252 (Petrus)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-004",
+          "en": "also",
+          "fr": "aussi",
+          "exemple_en": "I also had a very good time.",
+          "exemple_fr": "J'ai aussi passé un très bon moment.",
+          "note": "Se place avant le verbe : « I also speak Spanish ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #262347 (CK) / #14705 (nimfeo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-005",
+          "en": "just",
+          "fr": "juste",
+          "exemple_en": "I have just washed all the dishes.",
+          "exemple_fr": "Je viens juste de laver tous les plats.",
+          "note": "« I've just arrived » = je viens d'arriver.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #255021 (CK) / #1076425 (sysko)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-006",
+          "en": "only",
+          "fr": "seulement",
+          "exemple_en": "We need only a few more minutes.",
+          "exemple_fr": "Il nous faut seulement quelques minutes supplémentaires.",
+          "note": "Se place juste avant le mot visé : « only two days ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2642273 (CK) / #7448871 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-007",
+          "en": "now",
+          "fr": "maintenant",
+          "exemple_en": "I have a little more time now.",
+          "exemple_fr": "J'ai un peu plus de temps maintenant.",
+          "note": "« right now » = tout de suite.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2358746 (CK) / #8954267 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-008",
+          "en": "then",
+          "fr": "ensuite",
+          "exemple_en": "\"Tom isn't here.\" \"Then where is he?\"",
+          "exemple_fr": "« Tom n'est pas là. » « Alors, où est-il ? »",
+          "note": "Aussi « alors » ; ne pas confondre avec « than » (que).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1858691 (CK) / #11335469 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-009",
+          "en": "here",
+          "fr": "ici",
+          "exemple_en": "Everyone here except you has done that.",
+          "exemple_fr": "Tout le monde ici sauf toi l'a fait.",
+          "note": "« Here you are » = voilà (en tendant quelque chose).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6912098 (CK) / #7236813 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-010",
+          "en": "there",
+          "fr": "là",
+          "exemple_en": "That girl over there is my sister.",
+          "exemple_fr": "La fille là-bas, est ma sœur.",
+          "note": "« over there » = là-bas ; « there is » = il y a.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3590987 (CK) / #3602555 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-011",
+          "en": "always",
+          "fr": "toujours",
+          "exemple_en": "His store is always crowded with customers.",
+          "exemple_fr": "Son magasin est toujours rempli de clients.",
+          "note": "Avant le verbe (« I always walk »), mais après « be » (« She's always late »).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #287208 (CK) / #130382 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-012",
+          "en": "usually",
+          "fr": "d'habitude",
+          "exemple_en": "I don't usually burn incense at home.",
+          "exemple_fr": "Je ne brûle pas d'encens à la maison, habituellement.",
+          "note": "Même place que « always » : « I usually get up at 7 ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2315338 (CK) / #2316243 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-013",
+          "en": "often",
+          "fr": "souvent",
+          "exemple_en": "Tom often borrows money from his friends.",
+          "exemple_fr": "Tom emprunte souvent de la monnaie à ses amis.",
+          "note": "Le « t » est souvent muet à l'oral.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3956163 (CK) / #4022105 (mouche)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-014",
+          "en": "never",
+          "fr": "jamais",
+          "exemple_en": "I've never been so proud of you.",
+          "exemple_fr": "Je n'ai jamais été aussi fier de toi.",
+          "note": "Déjà négatif : « I never smoke », pas « I don't never ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2360012 (CK) / #13264083 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-015",
+          "en": "again",
+          "fr": "de nouveau",
+          "exemple_en": "We read the letter again and again.",
+          "exemple_fr": "Nous lisons la lettre encore et encore.",
+          "note": "« Say it again, please » = répète, s'il te plaît.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #262776 (CK) / #431183 (JnRouvignac)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-016",
+          "en": "already",
+          "fr": "déjà",
+          "exemple_en": "I think Tom has been here already.",
+          "exemple_fr": "Je pense que Tom est déjà venu ici.",
+          "note": "Dans les phrases affirmatives : « I've already eaten ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2408244 (CK) / #2433478 (maurel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-017",
+          "en": "still",
+          "fr": "toujours (encore)",
+          "exemple_en": "I still go there once a week.",
+          "exemple_fr": "J'y vais toujours une fois par semaine.",
+          "note": "Une action qui continue : « He's still here » = il est toujours là.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2406630 (CK) / #7448522 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-018",
+          "en": "yet",
+          "fr": "encore",
+          "exemple_en": "Tom is not yet able to swim.",
+          "exemple_fr": "Tom ne sait pas encore nager.",
+          "note": "En question ou négation, en fin de phrase : « Not yet » = pas encore.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #37212 (CK) / #181301 (Romira)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-019",
+          "en": "today",
+          "fr": "aujourd'hui",
+          "exemple_en": "What did you eat for lunch today?",
+          "exemple_fr": "Qu’as-tu mangé au déjeuner aujourd'hui ?",
+          "note": "En début ou en fin de phrase.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #401813 (CK) / #3922 (zmoo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-020",
+          "en": "tomorrow",
+          "fr": "demain",
+          "exemple_en": "Could you please call me back tomorrow?",
+          "exemple_fr": "Pourriez-vous me rappeler demain, je vous prie ?",
+          "note": "« tomorrow morning » = demain matin (sans « the »).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1309138 (CK) / #1309555 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-021",
+          "en": "yesterday",
+          "fr": "hier",
+          "exemple_en": "We had a lot of rain yesterday.",
+          "exemple_fr": "On a eu beaucoup de pluie hier.",
+          "note": "Piège : hier soir = « last night », pas « yesterday night ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #244399 (CK) / #1540319 (GeeZ)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-022",
+          "en": "tonight",
+          "fr": "ce soir",
+          "exemple_en": "Is there a room available for tonight?",
+          "exemple_fr": "Avez-vous une chambre de libre ce soir?",
+          "note": "Pour le soir qui vient ; hier soir = « last night ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #243299 (CK) / #3168672 (Apex)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-023",
+          "en": "soon",
+          "fr": "bientôt",
+          "exemple_en": "It soon began to rain very hard.",
+          "exemple_fr": "Il se mit bientôt à pleuvoir très fort.",
+          "note": "« See you soon » = à bientôt.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #32469 (CK) / #4628010 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-024",
+          "en": "later",
+          "fr": "plus tard",
+          "exemple_en": "Tom got home later than usual today.",
+          "exemple_fr": "Tom est rentré chez lui plus tard que d'habitude aujourd'hui.",
+          "note": "« See you later » = à plus tard.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #4715890 (CK) / #4716344 (Scorpionvenin14)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-025",
+          "en": "early",
+          "fr": "tôt",
+          "exemple_en": "Get up as early as you can.",
+          "exemple_fr": "Lève-toi le plus tôt que tu peux.",
+          "note": "Aussi « en avance » ; contraire : « late ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #39525 (CK) / #332237 (TRANG)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-026",
+          "en": "together",
+          "fr": "ensemble",
+          "exemple_en": "Tom and I'll go to Boston together.",
+          "exemple_fr": "Tom et moi irons ensemble à Boston.",
+          "note": "« Let's go together » = allons-y ensemble.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6658310 (CK) / #13853843 (cathorne)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-027",
+          "en": "maybe",
+          "fr": "peut-être",
+          "exemple_en": "Maybe Tom will give me a job.",
+          "exemple_fr": "Peut-être que Tom me donnera un emploi.",
+          "note": "En début de phrase à l'oral ; « perhaps » est plus soutenu.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5216294 (CK) / #5802896 (Toynop)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-028",
+          "en": "almost",
+          "fr": "presque",
+          "exemple_en": "I think that Tom is almost deaf.",
+          "exemple_fr": "Je pense que Tom est quasiment sourd.",
+          "note": "« almost ready » = presque prêt.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #7519699 (CK) / #7526522 (tras)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-029",
+          "en": "enough",
+          "fr": "assez",
+          "exemple_en": "I wasn't brave enough to do that.",
+          "exemple_fr": "Je n'ai pas été assez courageux pour le faire.",
+          "note": "Après un adjectif (« big enough »), avant un nom (« enough time »).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6255066 (CK) / #11178788 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-030",
+          "en": "ago",
+          "fr": "il y a",
+          "exemple_en": "He came back home a while ago.",
+          "exemple_fr": "Il est rentré chez lui il y a un moment.",
+          "note": "Après la durée : « two days ago » = il y a deux jours.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #300662 (CK) / #1347750 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-031",
+          "en": "away",
+          "fr": "loin",
+          "exemple_en": "He lives far away from my house.",
+          "exemple_fr": "Il vit très loin de chez moi.",
+          "note": "Avec un verbe : « go away » = va-t'en ; « far away » = très loin.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #297788 (CK) / #1420060 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-032",
+          "en": "far",
+          "fr": "loin",
+          "exemple_en": "The station is not far from here.",
+          "exemple_fr": "La gare n'est pas loin d'ici.",
+          "note": "Surtout en question ou négation : « Is it far? »",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #26049 (CK) / #136605 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-033",
+          "en": "home",
+          "fr": "à la maison",
+          "exemple_en": "I haven't been home in a while.",
+          "exemple_fr": "Je ne suis pas rentré à la maison depuis un moment.",
+          "note": "Piège : « go home », sans « to ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5645053 (CK) / #5645548 (narnar)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-034",
+          "en": "quickly",
+          "fr": "rapidement",
+          "exemple_en": "I've never heard English spoken so quickly.",
+          "exemple_fr": "Je n'ai jamais entendu parler anglais si vite.",
+          "note": "Un peu plus soigné que « fast ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #66930 (CK) / #4115390 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-035",
+          "en": "slowly",
+          "fr": "lentement",
+          "exemple_en": "The sun sank slowly below the horizon.",
+          "exemple_fr": "Le soleil disparut lentement sous l'horizon.",
+          "note": "« Could you speak more slowly? » = pouvez-vous parler plus lentement ?",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #275117 (CK) / #465693 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-036",
+          "en": "well",
+          "fr": "bien",
+          "exemple_en": "My mom doesn't speak English very well.",
+          "exemple_fr": "Ma maman ne parle pas très bien anglais.",
+          "note": "Adverbe de « good » : « You speak well » (pas « good »).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1462 (CK) / #3278 (SUZIE)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-037",
+          "en": "fast",
+          "fr": "vite",
+          "exemple_en": "He ran as fast as he could.",
+          "exemple_fr": "Il courut aussi vite qu'il put.",
+          "note": "Même forme que l'adjectif : « He drives fast » (pas « fastly »).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #291831 (CK) / #131198 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-038",
+          "en": "hard",
+          "fr": "dur",
+          "exemple_en": "Do you find the work too hard?",
+          "exemple_fr": "Trouves-tu le travail trop dur ?",
+          "note": "« work hard » = travailler dur ; piège : « hardly » = à peine.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1886108 (CK) / #2579735 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-039",
+          "en": "carefully",
+          "fr": "prudemment",
+          "exemple_en": "The old man walked across the road carefully.",
+          "exemple_fr": "Le vieil homme traversa la route prudemment.",
+          "note": "« Drive carefully! » = conduis prudemment !",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #43349 (CK) / #2053785 (Gijom)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-040",
+          "en": "easily",
+          "fr": "facilement",
+          "exemple_en": "You can easily get there by bus.",
+          "exemple_fr": "Tu peux t'y rendre facilement en bus.",
+          "note": "Formé sur « easy » : le « y » devient « i ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #8438467 (CK) / #12654261 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-041",
+          "en": "outside",
+          "fr": "dehors",
+          "exemple_en": "I'd like to take a look outside.",
+          "exemple_fr": "J'aimerais jeter un œil dehors.",
+          "note": "« Let's eat outside » = mangeons dehors.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1936337 (CK) / #6324184 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-042",
+          "en": "inside",
+          "fr": "dedans",
+          "exemple_en": "I think we should all go inside.",
+          "exemple_fr": "Je pense que nous devrions tous aller à l'intérieur.",
+          "note": "« Come inside » = entre.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2408451 (CK) / #2412152 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-043",
+          "en": "upstairs",
+          "fr": "en haut",
+          "exemple_en": "Go upstairs and bring down my trunk.",
+          "exemple_fr": "Monte à l'étage et ramène ma malle.",
+          "note": "À l'étage : « She's upstairs ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #72895 (CK) / #10774257 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-044",
+          "en": "downstairs",
+          "fr": "en bas",
+          "exemple_en": "A group of children is playing downstairs.",
+          "exemple_fr": "Un groupe d'enfants jouent en bas.",
+          "note": "Au rez-de-chaussée : « I'll wait downstairs ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2909118 (auteur inconnu) / #3846211 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-045",
+          "en": "abroad",
+          "fr": "à l'étranger",
+          "exemple_en": "My parents objected to my studying abroad.",
+          "exemple_fr": "Mes parents se sont opposés à ce que j'aille étudier à l'étranger.",
+          "note": "Sans préposition : « live abroad » (pas « in abroad »).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #325711 (CK) / #7830491 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-046",
+          "en": "everywhere",
+          "fr": "partout",
+          "exemple_en": "My dog goes everywhere with me.",
+          "exemple_fr": "Mon chien va partout avec moi.",
+          "note": "« I looked everywhere » = j'ai cherché partout.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #250771 (CK) / #7780 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-047",
+          "en": "somewhere",
+          "fr": "quelque part",
+          "exemple_en": "I lost my wallet somewhere around here.",
+          "exemple_fr": "J'ai perdu mon portefeuille quelque part par ici.",
+          "note": "En question ou négation, on dit plutôt « anywhere ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #244283 (CK) / #8310 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-048",
+          "en": "exactly",
+          "fr": "exactement",
+          "exemple_en": "Tom doesn't know exactly where Mary lives.",
+          "exemple_fr": "Tom ne sait pas exactement où vit Marie.",
+          "note": "Seul, à l'oral : « Exactly! » = tout à fait !",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1029165 (CK) / #3414980 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-049",
+          "en": "quite",
+          "fr": "assez",
+          "exemple_en": "My idea is quite different from yours.",
+          "exemple_fr": "Mon idée est assez différente de la vôtre.",
+          "note": "Piège : ne pas confondre avec « quiet » (calme).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #250874 (CK) / #1189556 (rene1596)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adverbes-050",
+          "en": "probably",
+          "fr": "probablement",
+          "exemple_en": "I probably speak French better than Tom.",
+          "exemple_fr": "Je parle probablement mieux français que Tom.",
+          "note": "Se place avant le verbe : « I'll probably come ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5643187 (CK) / #5643892 (narnar)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     },
     {
       "id": "adjectifs",
       "titre": "Adjectifs",
-      "elements": []
+      "elements": [
+        {
+          "id": "beg-adjectifs-001",
+          "en": "good",
+          "fr": "bon",
+          "exemple_en": "He said good night to his parents.",
+          "exemple_fr": "Il souhaita la bonne nuit à ses parents.",
+          "note": "Son adverbe est « well » : « She sings well ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #304718 (CK) / #1196758 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-002",
+          "en": "bad",
+          "fr": "mauvais",
+          "exemple_en": "I knew Tom was a bad loser.",
+          "exemple_fr": "Je savais que Tom était mauvais perdant.",
+          "note": "« Not bad! » = pas mal !",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #7521355 (CK) / #7526128 (tras)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-003",
+          "en": "big",
+          "fr": "gros",
+          "exemple_en": "It was all just a big misunderstanding.",
+          "exemple_fr": "Tout cela ne fut qu'un gros malentendu.",
+          "note": "Pour la taille ; pour une personne grande : « tall ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2772941 (CK) / #6638166 (GB3)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-004",
+          "en": "small",
+          "fr": "petit",
+          "exemple_en": "The girl is small for her age.",
+          "exemple_fr": "La fille est petite pour son âge.",
+          "note": "« little » est plus affectif : « a little girl ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #46433 (CK) / #1512456 (martin9)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-005",
+          "en": "new",
+          "fr": "nouveau",
+          "exemple_en": "Have you met the new French teacher?",
+          "exemple_fr": "As-tu rencontré le nouveau professeur de français ?",
+          "note": "Aussi « neuf » : « a new car ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #8352280 (CK) / #8352818 (zarisi)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-006",
+          "en": "old",
+          "fr": "vieux",
+          "exemple_en": "The old man asked me the time.",
+          "exemple_fr": "Le vieil homme me demanda l'heure.",
+          "note": "« How old are you? » = quel âge as-tu ?",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #43367 (CK) / #452692 (Clavain)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-007",
+          "en": "young",
+          "fr": "jeune",
+          "exemple_en": "I did smoke when I was young.",
+          "exemple_fr": "Je fumais quand j'étais jeune.",
+          "note": "Contraire : « old ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #258425 (CK) / #6359 (Archibald)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-008",
+          "en": "long",
+          "fr": "long",
+          "exemple_en": "Long hair is out of fashion now.",
+          "exemple_fr": "Les cheveux longs sont démodés.",
+          "note": "« How long? » = combien de temps ?",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #278138 (CK) / #129398 (nimfeo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-009",
+          "en": "short",
+          "fr": "court",
+          "exemple_en": "I'm going to take a short walk.",
+          "exemple_fr": "Je vais faire une petite promenade.",
+          "note": "Aussi « petit » pour une personne : « He's short ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #8812589 (CK) / #11480232 (Adelpa)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-010",
+          "en": "happy",
+          "fr": "heureux",
+          "exemple_en": "I'm quite happy to be in Boston.",
+          "exemple_fr": "Je suis très heureux d'être à Boston.",
+          "note": "Plus fort que « glad » (content).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5680264 (CK) / #9497686 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-011",
+          "en": "sad",
+          "fr": "triste",
+          "exemple_en": "\"You look sad.\" \"Actually, I'm quite happy.\"",
+          "exemple_fr": "« Tu as l'air triste. » « En fait, je suis plutôt heureux. »",
+          "note": "Contraire : « happy ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1975657 (CK) / #11436056 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-012",
+          "en": "nice",
+          "fr": "sympa",
+          "exemple_en": "I think this is a nice place.",
+          "exemple_fr": "Je pense que c'est un endroit sympa.",
+          "note": "Mot passe-partout : « nice weather », « nice to meet you ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5275465 (CK) / #6275618 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-013",
+          "en": "kind",
+          "fr": "gentil",
+          "exemple_en": "She was kind enough to help me.",
+          "exemple_fr": "Elle a été assez gentille pour m'aider.",
+          "note": "« That's very kind of you » = c'est très gentil de votre part.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #315189 (CK) / #134489 (dominiko)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-014",
+          "en": "easy",
+          "fr": "facile",
+          "exemple_en": "It's not easy to understand his ideas.",
+          "exemple_fr": "Il n'est pas facile de comprendre ses idées.",
+          "note": "« Take it easy » = calme-toi, ne t'en fais pas.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1409191 (CK) / #1409289 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-015",
+          "en": "difficult",
+          "fr": "difficile",
+          "exemple_en": "This book is especially difficult to read.",
+          "exemple_fr": "Ce livre est particulièrement difficile à lire.",
+          "note": "À l'oral, on dit souvent « hard ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #56892 (CK) / #12589842 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-016",
+          "en": "important",
+          "fr": "important",
+          "exemple_en": "I know that that's important to you.",
+          "exemple_fr": "Je sais que c'est important pour toi.",
+          "note": "« It's important to… » = il est important de…",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #7240111 (CK) / #2468035 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-017",
+          "en": "different",
+          "fr": "différent",
+          "exemple_en": "His bicycle is different from this one.",
+          "exemple_fr": "Son vélo est différent de celui-ci.",
+          "note": "« different from » (pas « different of »).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #286543 (CK) / #3642507 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-018",
+          "en": "same",
+          "fr": "même",
+          "exemple_en": "Didn't you wear that same shirt yesterday?",
+          "exemple_fr": "Ne portais-tu pas la même chemise, hier ?",
+          "note": "Toujours avec « the » : « the same ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2395958 (CK) / #2402375 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-019",
+          "en": "beautiful",
+          "fr": "beau",
+          "exemple_en": "That ugly man has a beautiful wife.",
+          "exemple_fr": "Cet homme laid a une femme belle.",
+          "note": "Plutôt pour une femme, un lieu ; pour un homme : « handsome ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2045836 (CK) / #6556286 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-020",
+          "en": "free",
+          "fr": "libre",
+          "exemple_en": "Come and see me whenever you're free.",
+          "exemple_fr": "Venez me voir dès que vous êtes libre.",
+          "note": "Aussi « gratuit » : « free entry ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #10276597 (CK) / #330850 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-021",
+          "en": "busy",
+          "fr": "occupé",
+          "exemple_en": "I'm not as busy as Tom is.",
+          "exemple_fr": "Je ne suis pas aussi occupé que Tom.",
+          "note": "Au téléphone : « The line is busy » = c'est occupé.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3314145 (CK) / #5707279 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-022",
+          "en": "ready",
+          "fr": "prêt",
+          "exemple_en": "When will dinner be ready? I'm hungry.",
+          "exemple_fr": "Quand est-ce que le dîner sera prêt ? J'ai faim.",
+          "note": "« Are you ready? » ; « ready to go » = prêt à partir.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6245872 (CK) / #10494891 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-023",
+          "en": "tired",
+          "fr": "fatigué",
+          "exemple_en": "He was tired, but he kept working.",
+          "exemple_fr": "Il était fatigué, mais il continua à travailler.",
+          "note": "« tiring » = fatigant.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #388560 (CK) / #1359170 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-024",
+          "en": "hungry",
+          "fr": "avoir faim",
+          "exemple_en": "I'm not the only one who's hungry.",
+          "exemple_fr": "Je ne suis pas le seul à avoir faim.",
+          "note": "Piège : « I'm hungry » (avec « be »), jamais « I have hungry ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3168228 (CK) / #8954344 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-025",
+          "en": "thirsty",
+          "fr": "avoir soif",
+          "exemple_en": "It looks like your dog is thirsty.",
+          "exemple_fr": "Ton chien semble avoir soif.",
+          "note": "Comme « hungry » : « I'm thirsty » = j'ai soif.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1459374 (CK) / #5125447 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-026",
+          "en": "hot",
+          "fr": "chaud",
+          "exemple_en": "Tom said the soup was too hot.",
+          "exemple_fr": "Tom a dit que la soupe était trop chaude.",
+          "note": "Aussi « épicé » pour un plat ; « It's hot » = il fait chaud.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2958008 (CK) / #4716361 (Scorpionvenin14)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-027",
+          "en": "cold",
+          "fr": "froid",
+          "exemple_en": "My joints ache when it gets cold.",
+          "exemple_fr": "Mes articulations me font mal quand il se met à faire froid.",
+          "note": "« I'm cold » = j'ai froid ; « a cold » = un rhume.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #20353 (CK) / #452711 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-028",
+          "en": "warm",
+          "fr": "chaud (agréable)",
+          "exemple_en": "It's warm for this time of year.",
+          "exemple_fr": "Il fait chaud pour la saison.",
+          "note": "Agréablement chaud ; « hot » = très chaud.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #242060 (CK) / #237254 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-029",
+          "en": "cheap",
+          "fr": "bon marché",
+          "exemple_en": "It's easy to make and it's cheap.",
+          "exemple_fr": "C'est facile à faire et c'est bon marché.",
+          "note": "Peut être négatif : de mauvaise qualité.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #42426 (CK) / #139241 (nimfeo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-030",
+          "en": "expensive",
+          "fr": "cher",
+          "exemple_en": "Why did you buy this expensive dictionary?",
+          "exemple_fr": "Pourquoi as-tu acheté ce dictionnaire qui coûte cher ?",
+          "note": "Pour le prix ; « dear » = cher (affection, lettre).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #401786 (CK) / #1345362 (Yemana)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-031",
+          "en": "open",
+          "fr": "ouvert",
+          "exemple_en": "The museum is not open on Monday.",
+          "exemple_fr": "Le musée n'est pas ouvert le lundi.",
+          "note": "« Are you open on Sundays? »",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #44493 (CK) / #136478 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-032",
+          "en": "closed",
+          "fr": "fermé",
+          "exemple_en": "Tom didn't know the bridge was closed.",
+          "exemple_fr": "Tom ne savait pas que le pont était fermé.",
+          "note": "Sur la porte d'un magasin : « Closed ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #7516344 (CK) / #7419941 (Rockaround)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-033",
+          "en": "empty",
+          "fr": "vide",
+          "exemple_en": "One of the suitcases is completely empty.",
+          "exemple_fr": "L'une des valises est entièrement vide.",
+          "note": "Contraire : « full ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #50316 (CK) / #335757 (TRANG)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-034",
+          "en": "full",
+          "fr": "plein",
+          "exemple_en": "I take full responsibility for my actions.",
+          "exemple_fr": "J'assume l'entière responsabilité de mes actes.",
+          "note": "« I'm full » = je n'ai plus faim.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #8864297 (CK) / #12488360 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-035",
+          "en": "clean",
+          "fr": "propre",
+          "exemple_en": "Grab a broom and help us clean.",
+          "exemple_fr": "Saisis un balai et aide-nous à nettoyer !",
+          "note": "Piège : « my own room » = ma propre chambre (à moi).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2396049 (CK) / #2399977 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-036",
+          "en": "dirty",
+          "fr": "sale",
+          "exemple_en": "She wanted to wash the dirty clothes.",
+          "exemple_fr": "Elle voulait laver les vêtements sales.",
+          "note": "Contraire : « clean ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #312725 (CK) / #332375 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-037",
+          "en": "quiet",
+          "fr": "calme",
+          "exemple_en": "I live in a very quiet neighborhood.",
+          "exemple_fr": "J'habite dans un quartier très tranquille.",
+          "note": "Piège : ne pas confondre avec « quite » (assez).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3618600 (CK) / #11169247 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-038",
+          "en": "fine",
+          "fr": "bien",
+          "exemple_en": "Don't worry. It's going to be fine.",
+          "exemple_fr": "T'inquiète. Ça va bien se passer.",
+          "note": "« I'm fine » = ça va ; « Fine! » = d'accord.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3098912 (CK) / #5320697 (Blabla)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-039",
+          "en": "sure",
+          "fr": "sûr",
+          "exemple_en": "Are you sure there's nothing in there?",
+          "exemple_fr": "Vous êtes sûr qu'il n'y a rien là-dedans ?",
+          "note": "« Sure! » = bien sûr ! ; « Are you sure? » = tu es sûr ?",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3287269 (CK) / #11599736 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-040",
+          "en": "right",
+          "fr": "correct",
+          "exemple_en": "Let's hope we did the right thing.",
+          "exemple_fr": "Espérons qu'on a fait le bon choix.",
+          "note": "« You're right » = tu as raison (pas « you have right »).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2007307 (CK) / #3474131 (Scorpionvenin14)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-041",
+          "en": "wrong",
+          "fr": "faux",
+          "exemple_en": "The general feeling is that it's wrong.",
+          "exemple_fr": "Le sentiment général est que cela est incorrect.",
+          "note": "« What's wrong? » = qu'est-ce qui ne va pas ?",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #27348 (CK) / #1966315 (nimfeo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-042",
+          "en": "true",
+          "fr": "vrai",
+          "exemple_en": "She said that it might be true.",
+          "exemple_fr": "Elle dit que cela pouvait être vrai.",
+          "note": "« That's true » = c'est vrai.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #42094 (CK) / #1351609 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-043",
+          "en": "late",
+          "fr": "en retard",
+          "exemple_en": "Why are you always late for school?",
+          "exemple_fr": "Pourquoi es-tu toujours en retard à l'école ?",
+          "note": "« I'm late » ; piège : « lately » = récemment.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1339459 (CK) / #8703598 (Julien_PDC)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-044",
+          "en": "favourite",
+          "fr": "préféré",
+          "exemple_en": "What were your favourite subjects at school?",
+          "exemple_fr": "Quelles étaient vos matières préférées à l'école ?",
+          "note": "Orthographe américaine : « favorite ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1218090 (sundown) / #13865180 (tieguy)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-045",
+          "en": "angry",
+          "fr": "en colère",
+          "exemple_en": "I was angry because he was late.",
+          "exemple_fr": "J'étais en colère parce qu'il était en retard.",
+          "note": "« angry with someone » = fâché contre quelqu'un.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #260121 (CK) / #11643308 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-046",
+          "en": "afraid",
+          "fr": "effrayé",
+          "exemple_en": "I know that you must be afraid.",
+          "exemple_fr": "Je sais que tu dois être effrayé.",
+          "note": "« I'm afraid of dogs » = j'ai peur des chiens.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #7520133 (CK) / #2565806 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-047",
+          "en": "interesting",
+          "fr": "intéressant",
+          "exemple_en": "Tom told us a very interesting story.",
+          "exemple_fr": "Tom nous a raconté une histoire très intéressante.",
+          "note": "« interested » = intéressé : « I'm interested in music ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6663833 (CK) / #12216835 (Rovo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-048",
+          "en": "boring",
+          "fr": "ennuyeux",
+          "exemple_en": "I can't settle for this boring life.",
+          "exemple_fr": "Je ne peux me résoudre à cette vie ennuyeuse.",
+          "note": "« bored » = qui s'ennuie : « I'm bored ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #253837 (CK) / #1075866 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-049",
+          "en": "dangerous",
+          "fr": "dangereux",
+          "exemple_en": "A dog is sometimes a dangerous animal.",
+          "exemple_fr": "Un chien peut être parfois un animal dangereux.",
+          "note": "Contraire : « safe ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #239202 (CK) / #8776 (Sbgodin)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-adjectifs-050",
+          "en": "safe",
+          "fr": "en sécurité",
+          "exemple_en": "Are you in a safe place now?",
+          "exemple_fr": "Êtes-vous à présent en lieu sûr ?",
+          "note": "Aussi « sans danger » : « Is it safe? »",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #11900904 (CK) / #11900914 (zogwarg)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     },
     {
       "id": "prepositions",
       "titre": "Prépositions",
-      "elements": []
+      "elements": [
+        {
+          "id": "beg-prepositions-001",
+          "en": "in",
+          "fr": "dans",
+          "exemple_en": "The police will put you in prison.",
+          "exemple_fr": "La police te mettra en prison.",
+          "note": "Ville, pays, mois, année : « in Paris », « in May », « in 2020 ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #919859 (CK) / #1537834 (Thib)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-002",
+          "en": "on",
+          "fr": "sur",
+          "exemple_en": "There are no oranges on the table.",
+          "exemple_fr": "Il n’y a pas d’orange sur la table.",
+          "note": "Surface et jours : « on the table », « on Monday ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #39614 (CK) / #427366 (Zyd)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-003",
+          "en": "at",
+          "fr": "à",
+          "exemple_en": "I'll meet you at the station tomorrow.",
+          "exemple_fr": "Je te rencontrerai à la gare demain.",
+          "note": "Heure et point précis : « at 8 o'clock », « at the station ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #9699033 (CK) / #557562 (niq)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-004",
+          "en": "to",
+          "fr": "à (direction)",
+          "exemple_en": "I usually go to school by bus.",
+          "exemple_fr": "Habituellement, je vais à l'école en bus.",
+          "note": "Direction : « go to work » ; mais « go home » sans « to ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #253120 (CK) / #6930 (sysko)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-005",
+          "en": "from",
+          "fr": "de",
+          "exemple_en": "I'm from Tokyo, Japan.",
+          "exemple_fr": "Je viens de Tokyo, Japon.",
+          "note": "Origine : « I'm from Lyon » ; « from 9 to 5 » = de 9 h à 17 h.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #281447 (CK) / #129716 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-006",
+          "en": "for",
+          "fr": "pour",
+          "exemple_en": "This passport is valid for five years.",
+          "exemple_fr": "Ce passeport est valide pendant cinq ans.",
+          "note": "Aussi une durée : « for two hours » = pendant deux heures.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #60673 (CK) / #181407 (Romira)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-007",
+          "en": "with",
+          "fr": "avec",
+          "exemple_en": "I really enjoy spending time with you.",
+          "exemple_fr": "J'adore vraiment passer du temps avec toi.",
+          "note": "« With or without sugar? »",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2390829 (CK) / #6678054 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-008",
+          "en": "without",
+          "fr": "sans",
+          "exemple_en": "Without her advice, he would have failed.",
+          "exemple_fr": "Sans son conseil, il aurait échoué.",
+          "note": "Suivi de -ing : « without saying goodbye ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #309403 (CK) / #1099089 (negichan)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-009",
+          "en": "about",
+          "fr": "à propos de",
+          "exemple_en": "Can you tell me anything about Tom?",
+          "exemple_fr": "Est-ce que vous pouvez me raconter quelque chose à propos de Tom ?",
+          "note": "« What's it about? » = ça parle de quoi ?",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3202094 (CK) / #3587512 (Eldad)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-010",
+          "en": "of",
+          "fr": "de",
+          "exemple_en": "I am ashamed of my son's laziness.",
+          "exemple_fr": "J'ai honte de la paresse de mon fils.",
+          "note": "« a cup of tea » ; « the end of the film ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #259209 (CK) / #6223 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-011",
+          "en": "by",
+          "fr": "par",
+          "exemple_en": "Do you go to school by bus?",
+          "exemple_fr": "Allez-vous à l'école en bus ?",
+          "note": "Moyen de transport : « by bus », mais « on foot ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #69793 (CK) / #651264 (Ondine)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-012",
+          "en": "after",
+          "fr": "après",
+          "exemple_en": "We became Americanized after World War II.",
+          "exemple_fr": "Nous avons obtenu la nationalité Américaine après la Seconde Guerre mondiale.",
+          "note": "Suivi de -ing : « after eating ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #276062 (CK) / #1147892 (Wittydev)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-013",
+          "en": "before",
+          "fr": "avant",
+          "exemple_en": "Let's go before I change my mind.",
+          "exemple_fr": "Allons-y avant que je change d'avis.",
+          "note": "Suivi de -ing : « before leaving ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2007324 (CK) / #7267108 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-014",
+          "en": "during",
+          "fr": "pendant",
+          "exemple_en": "She changed her hairstyle during summer vacation.",
+          "exemple_fr": "Elle changea son style de coiffure pendant les vacances d’été.",
+          "note": "Avec un nom (« during the film ») ; avec une durée : « for ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #312839 (CK) / #1645933 (belgavox)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-015",
+          "en": "until",
+          "fr": "jusqu'à",
+          "exemple_en": "He waited for me until I arrived.",
+          "exemple_fr": "Il m'a attendu jusqu'à mon arrivée.",
+          "note": "Pour le temps seulement : « until Monday ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #246968 (CK) / #8046 (autuno)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-016",
+          "en": "since",
+          "fr": "depuis",
+          "exemple_en": "I've been working since six this morning.",
+          "exemple_fr": "Je travaille depuis six heures ce matin.",
+          "note": "Point de départ : « since Monday » ; une durée : « for two days ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #7715218 (CK) / #6529 (Cocorico)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-017",
+          "en": "under",
+          "fr": "sous",
+          "exemple_en": "There is a cookie under the table.",
+          "exemple_fr": "Il y a un biscuit sous la table.",
+          "note": "« under the table ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1312953 (CK) / #3285641 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-018",
+          "en": "over",
+          "fr": "par-dessus",
+          "exemple_en": "The dog jumped over a chair.",
+          "exemple_fr": "Le chien a sauté par-dessus une chaise.",
+          "note": "Aussi « plus de » : « over 50 people ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #239154 (CK) / #1254279 (GeeZ)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-019",
+          "en": "above",
+          "fr": "au-dessus de",
+          "exemple_en": "A plane is flying above the city.",
+          "exemple_fr": "Un avion vole au-dessus de la ville.",
+          "note": "Plus haut, sans contact : « above the door ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #277864 (CK) / #129377 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-020",
+          "en": "below",
+          "fr": "en dessous de",
+          "exemple_en": "The temperature fell below zero last night.",
+          "exemple_fr": "La température est tombée en dessous de zéro, la nuit dernière.",
+          "note": "« below zero » = en dessous de zéro.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #244752 (CK) / #7838985 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-021",
+          "en": "between",
+          "fr": "entre",
+          "exemple_en": "I don't want you eating between meals.",
+          "exemple_fr": "Je ne veux pas que tu manges entre les repas.",
+          "note": "Entre deux ; au milieu d'un groupe : « among ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #953446 (CK) / #1368069 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-022",
+          "en": "among",
+          "fr": "parmi",
+          "exemple_en": "She was chosen from among many students.",
+          "exemple_fr": "Elle a été choisie parmi beaucoup d'étudiants.",
+          "note": "« among friends » = entre amis.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #315633 (CK) / #7028955 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-023",
+          "en": "behind",
+          "fr": "derrière",
+          "exemple_en": "His dog appeared from behind the door.",
+          "exemple_fr": "Son chien est apparu de derrière la porte.",
+          "note": "Contraire : « in front of ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #285992 (CK) / #11522529 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-024",
+          "en": "in front of",
+          "fr": "devant",
+          "exemple_en": "Let's meet in front of the library.",
+          "exemple_fr": "On se retrouve en face de la bibliothèque.",
+          "note": "Piège : pour un lieu, « devant » = « in front of », pas « before ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #4098154 (CK) / #4099779 (Scorpionvenin14)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-025",
+          "en": "next to",
+          "fr": "à côté de",
+          "exemple_en": "I'd rather she sat next to me.",
+          "exemple_fr": "J'aurais préféré qu'elle s'asseye à côté de moi.",
+          "note": "Synonyme : « beside » ; piège : « besides » = en plus de.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #308323 (CK) / #134378 (Sbgodin)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-026",
+          "en": "on holiday",
+          "fr": "en vacances",
+          "exemple_en": "I'm on holiday this week.",
+          "exemple_fr": "Je suis en vacances cette semaine.",
+          "note": "« on holiday » (UK) = « on vacation » (US).",
+          "sources": {
+            "mot": "liste CECRL-J",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #10189287 (CK) / #6533 (sysko)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-027",
+          "en": "near",
+          "fr": "près de",
+          "exemple_en": "Is there a post office near here?",
+          "exemple_fr": "Est-ce qu'il y a un bureau de poste près d'ici  ?",
+          "note": "Sans « of » : « near the station ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #59625 (CK) / #590163 (human600)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-028",
+          "en": "opposite",
+          "fr": "en face de",
+          "exemple_en": "A dozen people gathered opposite the station.",
+          "exemple_fr": "Une dizaine de personnes se sont rassemblées en face de la gare.",
+          "note": "« The bank is opposite the post office ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1225239 (AlanF_US) / #8453702 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-029",
+          "en": "around",
+          "fr": "autour de",
+          "exemple_en": "The Sphinx began to walk around him.",
+          "exemple_fr": "Le sphinx se mit à marcher autour de lui.",
+          "note": "Aussi « vers » pour l'heure : « around 8 ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #51819 (CK) / #15183 (nimfeo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-030",
+          "en": "across",
+          "fr": "de l'autre côté de",
+          "exemple_en": "My house is just across the street.",
+          "exemple_fr": "Ma maison est juste de l'autre côté de la rue.",
+          "note": "Traverser : « walk across the street ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #250530 (CK) / #7810 (dreameuze)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-031",
+          "en": "along",
+          "fr": "le long de",
+          "exemple_en": "Cherry trees are planted along the street.",
+          "exemple_fr": "Des cerisiers sont plantés le long de la rue.",
+          "note": "« walk along the river ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #278348 (CK) / #129432 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-032",
+          "en": "through",
+          "fr": "à travers",
+          "exemple_en": "There is a path through the wood.",
+          "exemple_fr": "Il y a un sentier qui passe à travers le bois.",
+          "note": "« through the window » = par la fenêtre.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #269494 (CK) / #391739 (Scott)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-033",
+          "en": "into",
+          "fr": "dans (vers l'intérieur)",
+          "exemple_en": "Tom threw a stone into the pond.",
+          "exemple_fr": "Tom a lancé une pierre dans l'étang.",
+          "note": "Mouvement vers l'intérieur : « Get into the car ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1024104 (CK) / #1334841 (Scott)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-034",
+          "en": "out of",
+          "fr": "hors de",
+          "exemple_en": "A fish leaped out of the water.",
+          "exemple_fr": "Un poisson bondit hors de l'eau.",
+          "note": "« Get out of the car » ; « out of order » = en panne.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #19366 (CK) / #863733 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-035",
+          "en": "up",
+          "fr": "en haut de",
+          "exemple_en": "He ran up the stairs.",
+          "exemple_fr": "Il courut en haut de l'escalier.",
+          "note": "« up the stairs » = en haut de l'escalier.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #294719 (CK) / #1013006 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-036",
+          "en": "down",
+          "fr": "en bas de",
+          "exemple_en": "My car is parked down the street.",
+          "exemple_fr": "Ma voiture est garée en bas de la rue.",
+          "note": "« down the street » = plus loin dans la rue.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3448711 (CK) / #8110908 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-037",
+          "en": "past",
+          "fr": "après (en passant devant)",
+          "exemple_en": "I walk past the church every day.",
+          "exemple_fr": "Je passe devant l'église tous les jours.",
+          "note": "Pour l'heure : « half past six » = six heures et demie.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #11341163 (sundown) / #11365442 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-038",
+          "en": "towards",
+          "fr": "vers",
+          "exemple_en": "The road curves gently towards the west.",
+          "exemple_fr": "La route vire légèrement vers l'ouest.",
+          "note": "Direction ; en américain : « toward ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #44681 (CK) / #236557 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-039",
+          "en": "against",
+          "fr": "contre",
+          "exemple_en": "He made me go against my will.",
+          "exemple_fr": "Il m'y a fait aller contre ma volonté.",
+          "note": "« against the wall » ; « I'm against it » = je suis contre.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #304006 (CK) / #1347778 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-040",
+          "en": "except",
+          "fr": "sauf",
+          "exemple_en": "I don't know anyone here, except Tom.",
+          "exemple_fr": "Je ne connais personne ici excepté Tom.",
+          "note": "« everyone except me » = tout le monde sauf moi.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #7537292 (CK) / #12258851 (Rovo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-041",
+          "en": "like",
+          "fr": "comme",
+          "exemple_en": "You don't know what Tom is like.",
+          "exemple_fr": "Vous ne savez pas comment Tom est.",
+          "note": "« What's it like? » = c'est comment ?",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1895765 (CK) / #2531972 (Jio15)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-042",
+          "en": "within",
+          "fr": "d'ici",
+          "exemple_en": "She will be back within a week.",
+          "exemple_fr": "Elle sera de retour d'ici une semaine.",
+          "note": "« within a week » = d'ici une semaine.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #310095 (CK) / #1594004 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-043",
+          "en": "at home",
+          "fr": "à la maison",
+          "exemple_en": "We can talk about this at home.",
+          "exemple_fr": "Nous pouvons discuter de ceci à la maison.",
+          "note": "Sans « the » ; mais « go home » sans préposition.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3181764 (CK) / #6841248 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-044",
+          "en": "at work",
+          "fr": "au travail",
+          "exemple_en": "I speak French every day at work.",
+          "exemple_fr": "Je parle le français tous les jours au travail.",
+          "note": "« at work » = sur place ; « to work » = vers le travail.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2424283 (CK) / #2424487 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-045",
+          "en": "at night",
+          "fr": "la nuit",
+          "exemple_en": "I don't like to drive at night.",
+          "exemple_fr": "Je n'aime pas conduire de nuit.",
+          "note": "Mais « in the morning », « in the evening ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #11541548 (CK) / #11561687 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-046",
+          "en": "in the morning",
+          "fr": "le matin",
+          "exemple_en": "We left home early in the morning.",
+          "exemple_fr": "Nous quittâmes la maison de bon matin.",
+          "note": "Aussi « in the afternoon », « in the evening ».",
+          "sources": {
+            "mot": "liste CECRL-J",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #249076 (CK) / #1619007 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-047",
+          "en": "on foot",
+          "fr": "à pied",
+          "exemple_en": "How long does it take on foot?",
+          "exemple_fr": "Combien de temps cela prend-il à pied ?",
+          "note": "Exception : « by car », « by bus », mais « on foot ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #320494 (CK) / #341856 (TRANG)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-048",
+          "en": "by car",
+          "fr": "en voiture",
+          "exemple_en": "How long does it take by car?",
+          "exemple_fr": "Combien ça prend de temps en voiture ?",
+          "note": "Sans « the » : « by car », « by train ».",
+          "sources": {
+            "mot": "liste CECRL-J",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #265454 (CK) / #1344997 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-049",
+          "en": "on time",
+          "fr": "à l'heure",
+          "exemple_en": "The bus doesn't always come on time.",
+          "exemple_fr": "Le bus ne vient pas toujours à l'heure.",
+          "note": "« in time » = à temps (pas trop tard).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #35323 (CK) / #3556082 (fleur74)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-prepositions-050",
+          "en": "on the phone",
+          "fr": "au téléphone",
+          "exemple_en": "I'm on the phone with Tom now.",
+          "exemple_fr": "Je suis actuellement au téléphone avec Tom.",
+          "note": "« She's on the phone » = elle est au téléphone.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #2542375 (CK) / #3140856 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     },
     {
       "id": "verbes",
       "titre": "Verbes essentiels",
-      "elements": []
+      "elements": [
+        {
+          "id": "beg-verbes-001",
+          "en": "be",
+          "formes": {
+            "base": "be",
+            "past": "was, were",
+            "pp": "been"
+          },
+          "fr": "être",
+          "exemple_en": "I'll be there at five p.m.",
+          "exemple_fr": "Je serai là-bas à cinq heures.",
+          "note": "Le plus irrégulier : I am, you are, he is ; passé : was / were.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary (recopiées à la main)",
+            "exemple": "Tatoeba #50767 (CK) / #329749 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-002",
+          "en": "have",
+          "formes": {
+            "base": "have",
+            "past": "had",
+            "pp": "had"
+          },
+          "fr": "avoir",
+          "exemple_en": "Tom has the right to be here.",
+          "exemple_fr": "Tom a le droit d'être ici.",
+          "note": "« have breakfast » = prendre le petit-déjeuner ; « have to » = devoir.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #10972075 (CK) / #13778235 (mervert1)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-003",
+          "en": "do",
+          "formes": {
+            "base": "do",
+            "past": "did",
+            "pp": "done"
+          },
+          "fr": "faire (une action)",
+          "exemple_en": "Are you sure you can do it?",
+          "exemple_fr": "Es-tu certain de pouvoir le faire ?",
+          "note": "Sert aussi aux questions : « Do you like it? »",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #4015038 (CK) / #6668571 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-004",
+          "en": "go",
+          "formes": {
+            "base": "go",
+            "past": "went",
+            "pp": "gone"
+          },
+          "fr": "aller",
+          "exemple_en": "Why does Tom want to go there?",
+          "exemple_fr": "Pourquoi est-ce que Tom veut y aller ?",
+          "note": "« go to work », mais « go home » (sans « to »).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #4012804 (CK) / #5389813 (pititnatole)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-005",
+          "en": "get",
+          "formes": {
+            "base": "get",
+            "past": "got",
+            "pp": "got"
+          },
+          "fr": "obtenir",
+          "exemple_en": "She succeeded in getting what she wanted.",
+          "exemple_fr": "Elle a réussi à obtenir ce qu'elle voulait.",
+          "note": "Verbe à tout faire : « get up » (se lever), « get home » (rentrer).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #317348 (CK) / #139591 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-006",
+          "en": "make",
+          "formes": {
+            "base": "make",
+            "past": "made",
+            "pp": "made"
+          },
+          "fr": "faire (fabriquer)",
+          "exemple_en": "Whose turn is it to make dinner tonight?",
+          "exemple_fr": "C'est au tour de qui de préparer le dîner pour ce soir?",
+          "note": "« make a cake », « make a mistake » (faire une erreur).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2775348 (CK) / #3926511 (Scorpionvenin14)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-007",
+          "en": "know",
+          "formes": {
+            "base": "know",
+            "past": "knew",
+            "pp": "known"
+          },
+          "fr": "savoir",
+          "exemple_en": "I should've known you couldn't be trusted.",
+          "exemple_fr": "J'aurais dû savoir qu'on ne pouvait pas te faire confiance.",
+          "note": "Aussi « connaître » ; le « k » ne se prononce pas.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2718522 (CK) / #12723054 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-008",
+          "en": "think",
+          "formes": {
+            "base": "think",
+            "past": "thought",
+            "pp": "thought"
+          },
+          "fr": "penser",
+          "exemple_en": "I think Tom has been very lucky.",
+          "exemple_fr": "Je pense que Tom a été très chanceux.",
+          "note": "« I think so » = je pense que oui.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #5293407 (CK) / #5800817 (Toynop)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-009",
+          "en": "see",
+          "formes": {
+            "base": "see",
+            "past": "saw",
+            "pp": "seen"
+          },
+          "fr": "voir",
+          "exemple_en": "I see a book on the desk.",
+          "exemple_fr": "Je vois un livre sur le bureau.",
+          "note": "« I see » = je comprends.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #20550 (CK) / #531848 (Snout)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-010",
+          "en": "come",
+          "formes": {
+            "base": "come",
+            "past": "came",
+            "pp": "come"
+          },
+          "fr": "venir",
+          "exemple_en": "Come here and let me hug you.",
+          "exemple_fr": "Viens ici que je te prenne dans mes bras.",
+          "note": "« Come here! » ; « come back » = revenir.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #11046608 (CK) / #11058713 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-011",
+          "en": "want",
+          "formes": {
+            "base": "want",
+            "past": "wanted",
+            "pp": "wanted"
+          },
+          "fr": "vouloir",
+          "exemple_en": "Are you sure you don't want anything?",
+          "exemple_fr": "Es-tu sûr de ne rien vouloir ?",
+          "note": "Plus poli : « I'd like » au lieu de « I want ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2019099 (CK) / #6171805 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-012",
+          "en": "take",
+          "formes": {
+            "base": "take",
+            "past": "took",
+            "pp": "taken"
+          },
+          "fr": "prendre",
+          "exemple_en": "We have to take the stairs.",
+          "exemple_fr": "Nous devons prendre les escaliers.",
+          "note": "« It takes 10 minutes » = ça prend 10 minutes.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #3312345 (CK) / #6307897 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-013",
+          "en": "say",
+          "formes": {
+            "base": "say",
+            "past": "said",
+            "pp": "said"
+          },
+          "fr": "dire",
+          "exemple_en": "I regret saying that you were wrong.",
+          "exemple_fr": "Je regrette de vous dire que vous aviez tort.",
+          "note": "Sans personne : « say hello » ; avec une personne : « tell me ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #257034 (CK) / #6627 (Cocorico)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-014",
+          "en": "give",
+          "formes": {
+            "base": "give",
+            "past": "gave",
+            "pp": "given"
+          },
+          "fr": "donner",
+          "exemple_en": "Tom usually gives easy-to-understand explanations.",
+          "exemple_fr": "Tom donne souvent des explications faciles à comprendre.",
+          "note": "« Give me a minute » = laisse-moi une minute.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #1025684 (CK) / #3892613 (Scorpionvenin14)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-015",
+          "en": "tell",
+          "formes": {
+            "base": "tell",
+            "past": "told",
+            "pp": "told"
+          },
+          "fr": "dire (à quelqu'un)",
+          "exemple_en": "I don't remember Tom telling me that.",
+          "exemple_fr": "Je ne me rappelle pas Tom me dire ça.",
+          "note": "Avec une personne : « tell me », « tell her the truth ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #6849415 (CK) / #6849797 (GB3)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-016",
+          "en": "find",
+          "formes": {
+            "base": "find",
+            "past": "found",
+            "pp": "found"
+          },
+          "fr": "trouver",
+          "exemple_en": "I had no trouble finding his office.",
+          "exemple_fr": "Je n'ai eu aucun mal à trouver son bureau.",
+          "note": "« find out » = découvrir, apprendre.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #1075509 (CK) / #11145686 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-017",
+          "en": "look",
+          "formes": {
+            "base": "look",
+            "past": "looked",
+            "pp": "looked"
+          },
+          "fr": "regarder",
+          "exemple_en": "It looks like you've regained your confidence.",
+          "exemple_fr": "Il semble que tu aies retrouvé ton assurance.",
+          "note": "« look at » + chose ; « look for » = chercher.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2537870 (CK) / #6169110 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-018",
+          "en": "use",
+          "formes": {
+            "base": "use",
+            "past": "used",
+            "pp": "used"
+          },
+          "fr": "utiliser",
+          "exemple_en": "\"Can I use your car?\" \"Sure. Go ahead.\"",
+          "exemple_fr": "« Puis-je utiliser ta voiture ? » « Bien sûr. Vas-y. »",
+          "note": "« Can I use your phone? »",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #73640 (CK) / #139022 (kurisutofu)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-019",
+          "en": "work",
+          "formes": {
+            "base": "work",
+            "past": "worked",
+            "pp": "worked"
+          },
+          "fr": "travailler",
+          "exemple_en": "I thought you said you worked here.",
+          "exemple_fr": "Je pensais que tu avais dit que tu travaillais ici.",
+          "note": "Aussi « marcher » : « It doesn't work » = ça ne marche pas.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2540259 (CK) / #5707553 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-020",
+          "en": "need",
+          "formes": {
+            "base": "need",
+            "past": "needed",
+            "pp": "needed"
+          },
+          "fr": "avoir besoin de",
+          "exemple_en": "Tom will never stop needing our help.",
+          "exemple_fr": "Tom n'arrêtera jamais d'avoir besoin de notre aide.",
+          "note": "Sans « of » : « I need help ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #6123958 (CK) / #6827101 (Rockaround)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-021",
+          "en": "feel",
+          "formes": {
+            "base": "feel",
+            "past": "felt",
+            "pp": "felt"
+          },
+          "fr": "se sentir",
+          "exemple_en": "I feel a whole lot better today.",
+          "exemple_fr": "Je me sens beaucoup mieux aujourd'hui.",
+          "note": "« I feel tired » ; « feel like » = avoir envie de.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #5211697 (CK) / #8454 (Archibald)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-022",
+          "en": "leave",
+          "formes": {
+            "base": "leave",
+            "past": "left",
+            "pp": "left"
+          },
+          "fr": "partir",
+          "exemple_en": "Tom thinks that we should leave early.",
+          "exemple_fr": "Tom pense que nous devrions partir tôt.",
+          "note": "Aussi « laisser » : « leave a message ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #7176022 (CK) / #5829895 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-023",
+          "en": "put",
+          "formes": {
+            "base": "put",
+            "past": "put",
+            "pp": "put"
+          },
+          "fr": "mettre",
+          "exemple_en": "Do you put sugar in your coffee?",
+          "exemple_fr": "Mets-tu du sucre dans ton café ?",
+          "note": "Même forme partout : put / put / put.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #4250653 (CK) / #6843644 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-024",
+          "en": "keep",
+          "formes": {
+            "base": "keep",
+            "past": "kept",
+            "pp": "kept"
+          },
+          "fr": "garder",
+          "exemple_en": "Tom is not good at keeping secrets.",
+          "exemple_fr": "Tom n'est pas bon pour garder des secrets.",
+          "note": "« Keep going! » = continue !",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #4664258 (CK) / #3604311 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-025",
+          "en": "start",
+          "formes": {
+            "base": "start",
+            "past": "started",
+            "pp": "started"
+          },
+          "fr": "commencer",
+          "exemple_en": "I'm ready to start a new life.",
+          "exemple_fr": "Je suis prêt à commencer une nouvelle vie.",
+          "note": "Souvent suivi de -ing : « start working ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #11633057 (CK) / #13341759 (genes1s)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-026",
+          "en": "call",
+          "formes": {
+            "base": "call",
+            "past": "called",
+            "pp": "called"
+          },
+          "fr": "appeler",
+          "exemple_en": "Call me if you have any problems.",
+          "exemple_fr": "Appelle-moi si tu as des problèmes.",
+          "note": "« I'll call you » = je t'appelle.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2663246 (CK) / #5535081 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-027",
+          "en": "try",
+          "formes": {
+            "base": "try",
+            "past": "tried",
+            "pp": "tried"
+          },
+          "fr": "essayer",
+          "exemple_en": "I've been trying to handle this myself.",
+          "exemple_fr": "J'ai essayé de gérer ça moi-même.",
+          "note": "« try on » = essayer un vêtement.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #4935570 (CK) / #10713114 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-028",
+          "en": "ask",
+          "formes": {
+            "base": "ask",
+            "past": "asked",
+            "pp": "asked"
+          },
+          "fr": "demander",
+          "exemple_en": "Tom asked me to give you something.",
+          "exemple_fr": "Tom m'a demandé de te donner quelque chose.",
+          "note": "« ask for » + chose : « ask for help » ; « ask » + personne.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2063377 (CK) / #5800760 (Toynop)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-029",
+          "en": "help",
+          "formes": {
+            "base": "help",
+            "past": "helped",
+            "pp": "helped"
+          },
+          "fr": "aider",
+          "exemple_en": "I helped my father wash his car.",
+          "exemple_fr": "J'ai aidé mon père à laver la voiture.",
+          "note": "« Can I help you? » = je peux vous aider ? (au magasin)",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #261523 (CK) / #6933780 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-030",
+          "en": "live",
+          "formes": {
+            "base": "live",
+            "past": "lived",
+            "pp": "lived"
+          },
+          "fr": "habiter",
+          "exemple_en": "Tom has gotten used to living here.",
+          "exemple_fr": "Tom s'est habitué à vivre ici.",
+          "note": "Prononcé « liv » pour le verbe.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #6436665 (CK) / #6728006 (GB3)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-031",
+          "en": "talk",
+          "formes": {
+            "base": "talk",
+            "past": "talked",
+            "pp": "talked"
+          },
+          "fr": "parler (discuter)",
+          "exemple_en": "I don't like to talk about it.",
+          "exemple_fr": "Je n'aime pas en parler.",
+          "note": "« talk to someone » ; « talk about » = parler de.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #9044339 (CK) / #12175826 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-032",
+          "en": "bring",
+          "formes": {
+            "base": "bring",
+            "past": "brought",
+            "pp": "brought"
+          },
+          "fr": "apporter",
+          "exemple_en": "Bring me a glass of water, please.",
+          "exemple_fr": "Apportez-moi un verre d'eau, s'il vous plaît.",
+          "note": "Vers celui qui parle ; emporter = « take ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #38833 (CK) / #12783 (mouche)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-033",
+          "en": "buy",
+          "formes": {
+            "base": "buy",
+            "past": "bought",
+            "pp": "bought"
+          },
+          "fr": "acheter",
+          "exemple_en": "She bought a handkerchief for ten dollars.",
+          "exemple_fr": "Elle a acheté un mouchoir pour dix dollars.",
+          "note": "Passé « bought » ; ne pas confondre avec « brought » (bring).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #310052 (CK) / #2879643 (Popolon)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-034",
+          "en": "pay",
+          "formes": {
+            "base": "pay",
+            "past": "paid",
+            "pp": "paid"
+          },
+          "fr": "payer",
+          "exemple_en": "Are you being paid to do this?",
+          "exemple_fr": "Tu es payé pour faire ça ?",
+          "note": "« pay for » + chose : « I'll pay for the coffee ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #9012616 (CK) / #11046788 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-035",
+          "en": "meet",
+          "formes": {
+            "base": "meet",
+            "past": "met",
+            "pp": "met"
+          },
+          "fr": "rencontrer",
+          "exemple_en": "Let's meet here again tomorrow.",
+          "exemple_fr": "Retrouvons-nous à nouveau ici demain.",
+          "note": "Aussi « retrouver » : « Let's meet at 6 ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #61861 (CK) / #570932 (Alico)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-036",
+          "en": "eat",
+          "formes": {
+            "base": "eat",
+            "past": "ate",
+            "pp": "eaten"
+          },
+          "fr": "manger",
+          "exemple_en": "He often eats out on Saturday nights.",
+          "exemple_fr": "Il mange souvent à l'extérieur les samedis soirs.",
+          "note": "« eat out » = manger au restaurant.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #293302 (CK) / #131489 (dominiko)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-037",
+          "en": "drink",
+          "formes": {
+            "base": "drink",
+            "past": "drank",
+            "pp": "drunk"
+          },
+          "fr": "boire",
+          "exemple_en": "He was always drinking in those days.",
+          "exemple_fr": "Il était toujours en train de boire à cette époque.",
+          "note": "Seul, « drink » sous-entend souvent l'alcool.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #50376 (CK) / #12045 (Lulantis)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-038",
+          "en": "sleep",
+          "formes": {
+            "base": "sleep",
+            "past": "slept",
+            "pp": "slept"
+          },
+          "fr": "dormir",
+          "exemple_en": "I don't think that I've slept enough.",
+          "exemple_fr": "Je ne crois pas avoir assez dormi.",
+          "note": "« go to sleep » = s'endormir.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #7231575 (CK) / #6614266 (GB3)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-039",
+          "en": "write",
+          "formes": {
+            "base": "write",
+            "past": "wrote",
+            "pp": "written"
+          },
+          "fr": "écrire",
+          "exemple_en": "No one I know writes letters anymore.",
+          "exemple_fr": "Personne que je connaisse n'écrit plus de lettres.",
+          "note": "Le « w » ne se prononce pas.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #1937687 (CK) / #1939196 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-040",
+          "en": "speak",
+          "formes": {
+            "base": "speak",
+            "past": "spoke",
+            "pp": "spoken"
+          },
+          "fr": "parler (une langue)",
+          "exemple_en": "He speaks as if he knew everything.",
+          "exemple_fr": "Il parle comme s'il savait tout.",
+          "note": "Pour une langue : « Do you speak English? »",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #292948 (CK) / #131677 (fucongcong)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-041",
+          "en": "read",
+          "formes": {
+            "base": "read",
+            "past": "read",
+            "pp": "read"
+          },
+          "fr": "lire",
+          "exemple_en": "Can you read this without your glasses?",
+          "exemple_fr": "Peux-tu lire ça sans tes lunettes ?",
+          "note": "Même orthographe au passé, mais prononcé « red ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #4695608 (CK) / #6287727 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-042",
+          "en": "hear",
+          "formes": {
+            "base": "hear",
+            "past": "heard",
+            "pp": "heard"
+          },
+          "fr": "entendre",
+          "exemple_en": "That isn't the way I heard it.",
+          "exemple_fr": "Ce n'est pas ainsi que je l'ai entendu.",
+          "note": "Écouter (avec attention) = « listen to ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #3591699 (CK) / #3602249 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-043",
+          "en": "understand",
+          "formes": {
+            "base": "understand",
+            "past": "understood",
+            "pp": "understood"
+          },
+          "fr": "comprendre",
+          "exemple_en": "Do you understand what Tom is saying?",
+          "exemple_fr": "Tu comprends ce que dit Tom ?",
+          "note": "« Sorry, I don't understand » = désolé, je ne comprends pas.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #4529319 (CK) / #4737128 (lovasoa)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-044",
+          "en": "learn",
+          "formes": {
+            "base": "learn",
+            "past": "learned",
+            "pp": "learned"
+          },
+          "fr": "apprendre",
+          "exemple_en": "It's never too early to start learning.",
+          "exemple_fr": "Il n'est jamais trop tôt pour apprendre.",
+          "note": "Pour soi ; enseigner = « teach ». Passé : learned ou learnt.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #3635969 (CK) / #7677863 (tras)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-045",
+          "en": "wait",
+          "formes": {
+            "base": "wait",
+            "past": "waited",
+            "pp": "waited"
+          },
+          "fr": "attendre",
+          "exemple_en": "I'll wait for you in the lobby.",
+          "exemple_fr": "Je t'attends dans le hall.",
+          "note": "« wait for » + personne : « wait for me ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2713046 (CK) / #6175472 (ApollineB)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-046",
+          "en": "stay",
+          "formes": {
+            "base": "stay",
+            "past": "stayed",
+            "pp": "stayed"
+          },
+          "fr": "rester",
+          "exemple_en": "You can stay if you want to.",
+          "exemple_fr": "Tu peux rester si tu veux.",
+          "note": "Aussi « loger » : « stay at a hotel ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #6267201 (CK) / #9996248 (felix63)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-047",
+          "en": "open",
+          "formes": {
+            "base": "open",
+            "past": "opened",
+            "pp": "opened"
+          },
+          "fr": "ouvrir",
+          "exemple_en": "Our family opens gifts on Christmas Eve.",
+          "exemple_fr": "Notre famille ouvre les cadeaux la veille de Noël.",
+          "note": "Contraire : « close ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #5679158 (CK) / #9526335 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-048",
+          "en": "forget",
+          "formes": {
+            "base": "forget",
+            "past": "forgot",
+            "pp": "forgotten"
+          },
+          "fr": "oublier",
+          "exemple_en": "My mother is constantly forgetting people's names.",
+          "exemple_fr": "Ma mère oublie constamment le nom des gens.",
+          "note": "« Don't forget… » = n'oublie pas…",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #251817 (CK) / #1186690 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-049",
+          "en": "sit",
+          "formes": {
+            "base": "sit",
+            "past": "sat",
+            "pp": "sat"
+          },
+          "fr": "s'asseoir",
+          "exemple_en": "I want to sit by the window.",
+          "exemple_fr": "Je veux m'asseoir à côté de la fenêtre.",
+          "note": "« sit down » = s'asseoir.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #6264524 (CK) / #6929940 (Rockaround)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-verbes-050",
+          "en": "send",
+          "formes": {
+            "base": "send",
+            "past": "sent",
+            "pp": "sent"
+          },
+          "fr": "envoyer",
+          "exemple_en": "Are you sending Christmas cards this year?",
+          "exemple_fr": "Envoyez-vous des cartes de Noël cette année ?",
+          "note": "« Send me a message » = envoie-moi un message.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #5679182 (CK) / #9526342 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     },
     {
       "id": "temps",
       "titre": "Temps (tenses)",
-      "elements": []
+      "elements": [
+        {
+          "id": "beg-temps-001",
+          "en": "I go to work every day.",
+          "fr": "Je vais au travail chaque jour.",
+          "temps": "Present simple",
+          "formation": "Sujet + verbe (base) ; avec he / she / it : verbe + -s. Négation : don't / doesn't + base. Question : Do / Does + sujet + base ?",
+          "usage": "Habitudes, faits vrais en général, programmes : « I go to work every day ».",
+          "note": "Mot-repère : « every day » = une habitude.",
+          "sources": {
+            "phrase": "Tatoeba #261838 (CK) / #582718 (adynee)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-002",
+          "en": "What time do you get up every day?",
+          "fr": "À quelle heure te lèves-tu chaque jour ?",
+          "temps": "Present simple",
+          "formation": "Sujet + verbe (base) ; avec he / she / it : verbe + -s. Négation : don't / doesn't + base. Question : Do / Does + sujet + base ?",
+          "usage": "Habitudes, faits vrais en général, programmes : « I go to work every day ».",
+          "note": "Question avec « do » + base verbale (get), pas « gets ».",
+          "sources": {
+            "phrase": "Tatoeba #68922 (CK) / #1364506 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-003",
+          "en": "I never think about it.",
+          "fr": "Je n’y pense jamais.",
+          "temps": "Present simple",
+          "formation": "Sujet + verbe (base) ; avec he / she / it : verbe + -s. Négation : don't / doesn't + base. Question : Do / Does + sujet + base ?",
+          "usage": "Habitudes, faits vrais en général, programmes : « I go to work every day ».",
+          "note": "« never » se place avant le verbe : « I never think ».",
+          "sources": {
+            "phrase": "Tatoeba #2388200 (CK) / #2388616 (gillux)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-004",
+          "en": "You always say the same thing.",
+          "fr": "Tu dis toujours la même chose.",
+          "temps": "Present simple",
+          "formation": "Sujet + verbe (base) ; avec he / she / it : verbe + -s. Négation : don't / doesn't + base. Question : Do / Does + sujet + base ?",
+          "usage": "Habitudes, faits vrais en général, programmes : « I go to work every day ».",
+          "note": "« always » avant le verbe ; « say » sans -s avec « you ».",
+          "sources": {
+            "phrase": "Tatoeba #3819925 (CK) / #5835163 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-005",
+          "en": "I come here every day.",
+          "fr": "Je viens ici chaque jour.",
+          "temps": "Present simple",
+          "formation": "Sujet + verbe (base) ; avec he / she / it : verbe + -s. Négation : don't / doesn't + base. Question : Do / Does + sujet + base ?",
+          "usage": "Habitudes, faits vrais en général, programmes : « I go to work every day ».",
+          "note": "Habitude : « every day » en fin de phrase.",
+          "sources": {
+            "phrase": "Tatoeba #1887147 (CK) / #2069634 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-006",
+          "en": "I use it every day.",
+          "fr": "Je l'utilise tous les jours.",
+          "temps": "Present simple",
+          "formation": "Sujet + verbe (base) ; avec he / she / it : verbe + -s. Négation : don't / doesn't + base. Question : Do / Does + sujet + base ?",
+          "usage": "Habitudes, faits vrais en général, programmes : « I go to work every day ».",
+          "note": "« I use it » : pas de « do » dans une phrase affirmative.",
+          "sources": {
+            "phrase": "Tatoeba #261829 (CK) / #452949 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-007",
+          "en": "We always want what we don't have.",
+          "fr": "On veut toujours ce qu'on n'a pas.",
+          "temps": "Present simple",
+          "formation": "Sujet + verbe (base) ; avec he / she / it : verbe + -s. Négation : don't / doesn't + base. Question : Do / Does + sujet + base ?",
+          "usage": "Habitudes, faits vrais en général, programmes : « I go to work every day ».",
+          "note": "Vérité générale : « We always want… ».",
+          "sources": {
+            "phrase": "Tatoeba #2336194 (CK) / #8469546 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-008",
+          "en": "I don't like this.",
+          "fr": "Je n'aime pas ça.",
+          "temps": "Present simple",
+          "formation": "Sujet + verbe (base) ; avec he / she / it : verbe + -s. Négation : don't / doesn't + base. Question : Do / Does + sujet + base ?",
+          "usage": "Habitudes, faits vrais en général, programmes : « I go to work every day ».",
+          "note": "Négation : « don't » + base verbale.",
+          "sources": {
+            "phrase": "Tatoeba #55767 (CK) / #1121502 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-009",
+          "en": "Do you like it?",
+          "fr": "Tu aimes ?",
+          "temps": "Present simple",
+          "formation": "Sujet + verbe (base) ; avec he / she / it : verbe + -s. Négation : don't / doesn't + base. Question : Do / Does + sujet + base ?",
+          "usage": "Habitudes, faits vrais en général, programmes : « I go to work every day ».",
+          "note": "Question : « Do you… ? » ; réponse courte : « Yes, I do ».",
+          "sources": {
+            "phrase": "Tatoeba #433500 (CK) / #330353 (hortusdei)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-010",
+          "en": "He is watching TV now.",
+          "fr": "Maintenant il regarde la télé.",
+          "temps": "Present continuous",
+          "formation": "am / is / are + verbe en -ing",
+          "usage": "Action en train de se passer (now, at the moment) ou situation temporaire.",
+          "note": "Mot-repère : « now » = en ce moment.",
+          "sources": {
+            "phrase": "Tatoeba #296490 (CK) / #132051 (dominiko)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-011",
+          "en": "She is writing a letter now.",
+          "fr": "Elle écrit une lettre maintenant.",
+          "temps": "Present continuous",
+          "formation": "am / is / are + verbe en -ing",
+          "usage": "Action en train de se passer (now, at the moment) ou situation temporaire.",
+          "note": "« is writing » : write perd son « e » devant -ing.",
+          "sources": {
+            "phrase": "Tatoeba #313707 (CK) / #397632 (sysko)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-012",
+          "en": "She is having dinner now.",
+          "fr": "Elle est en train de dîner.",
+          "temps": "Present continuous",
+          "formation": "am / is / are + verbe en -ing",
+          "usage": "Action en train de se passer (now, at the moment) ou situation temporaire.",
+          "note": "« have dinner » au continu : « having dinner ».",
+          "sources": {
+            "phrase": "Tatoeba #311618 (CK) / #1174398 (mookeee)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-013",
+          "en": "She is wearing a white dress today.",
+          "fr": "Elle porte une robe blanche aujourd'hui.",
+          "temps": "Present continuous",
+          "formation": "am / is / are + verbe en -ing",
+          "usage": "Action en train de se passer (now, at the moment) ou situation temporaire.",
+          "note": "Situation du jour : « today » ; « wear » = porter (un vêtement).",
+          "sources": {
+            "phrase": "Tatoeba #313730 (CK) / #7427472 (Micsmithel)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-014",
+          "en": "Things are changing now.",
+          "fr": "Les choses sont en train de changer maintenant.",
+          "temps": "Present continuous",
+          "formation": "am / is / are + verbe en -ing",
+          "usage": "Action en train de se passer (now, at the moment) ou situation temporaire.",
+          "note": "Changement en cours : « are changing ».",
+          "sources": {
+            "phrase": "Tatoeba #4496441 (CK) / #7243019 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-015",
+          "en": "He is looking for a job.",
+          "fr": "Il est à la recherche d'un emploi.",
+          "temps": "Present continuous",
+          "formation": "am / is / are + verbe en -ing",
+          "usage": "Action en train de se passer (now, at the moment) ou situation temporaire.",
+          "note": "« look for » = chercher ; action en cours en ce moment.",
+          "sources": {
+            "phrase": "Tatoeba #297077 (CK) / #4603352 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-016",
+          "en": "Everyone is looking at me.",
+          "fr": "Tout le monde me regarde.",
+          "temps": "Present continuous",
+          "formation": "am / is / are + verbe en -ing",
+          "usage": "Action en train de se passer (now, at the moment) ou situation temporaire.",
+          "note": "« Everyone » + « is » (singulier en anglais).",
+          "sources": {
+            "phrase": "Tatoeba #6815105 (CK) / #6380945 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-017",
+          "en": "I am working on my new book.",
+          "fr": "Je travaille à mon nouveau livre.",
+          "temps": "Present continuous",
+          "formation": "am / is / are + verbe en -ing",
+          "usage": "Action en train de se passer (now, at the moment) ou situation temporaire.",
+          "note": "Projet en cours, même si on n'écrit pas à la seconde même.",
+          "sources": {
+            "phrase": "Tatoeba #269239 (CK) / #1182281 (rene1596)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-018",
+          "en": "Did you go out last night?",
+          "fr": "Es-tu sorti la nuit dernière ?",
+          "temps": "Past simple",
+          "formation": "Verbe + -ed (réguliers) ou forme du passé (went, saw…). Négation et question : did / didn't + base verbale.",
+          "usage": "Action terminée à un moment précis du passé : yesterday, last week, two days ago.",
+          "note": "Question au passé : « Did » + base verbale (go, pas went).",
+          "sources": {
+            "phrase": "Tatoeba #16113 (CK) / #464708 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-019",
+          "en": "They left last night.",
+          "fr": "Ils sont partis hier soir.",
+          "temps": "Past simple",
+          "formation": "Verbe + -ed (réguliers) ou forme du passé (went, saw…). Négation et question : did / didn't + base verbale.",
+          "usage": "Action terminée à un moment précis du passé : yesterday, last week, two days ago.",
+          "note": "« left » = passé de « leave » ; mot-repère : « last night ».",
+          "sources": {
+            "phrase": "Tatoeba #3413265 (CK) / #8790543 (Julien_PDC)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-020",
+          "en": "We didn't go out last night.",
+          "fr": "On n'est pas sortis hier soir.",
+          "temps": "Past simple",
+          "formation": "Verbe + -ed (réguliers) ou forme du passé (went, saw…). Négation et question : did / didn't + base verbale.",
+          "usage": "Action terminée à un moment précis du passé : yesterday, last week, two days ago.",
+          "note": "Négation : « didn't » + base verbale.",
+          "sources": {
+            "phrase": "Tatoeba #4665606 (CK) / #11228329 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-021",
+          "en": "I called you at home last night.",
+          "fr": "Je t'ai appelé à la maison hier soir.",
+          "temps": "Past simple",
+          "formation": "Verbe + -ed (réguliers) ou forme du passé (went, saw…). Négation et question : did / didn't + base verbale.",
+          "usage": "Action terminée à un moment précis du passé : yesterday, last week, two days ago.",
+          "note": "Verbe régulier : call → called.",
+          "sources": {
+            "phrase": "Tatoeba #2300088 (CK) / #7889039 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-022",
+          "en": "Where did you live last year?",
+          "fr": "Où habitiez-vous l'an passé ?",
+          "temps": "Past simple",
+          "formation": "Verbe + -ed (réguliers) ou forme du passé (went, saw…). Négation et question : did / didn't + base verbale.",
+          "usage": "Action terminée à un moment précis du passé : yesterday, last week, two days ago.",
+          "note": "Mot-repère : « last year » = l'an dernier.",
+          "sources": {
+            "phrase": "Tatoeba #69492 (CK) / #7789167 (Iccu)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-023",
+          "en": "I told you about this last week.",
+          "fr": "Je t'ai parlé de ça la semaine dernière.",
+          "temps": "Past simple",
+          "formation": "Verbe + -ed (réguliers) ou forme du passé (went, saw…). Négation et question : did / didn't + base verbale.",
+          "usage": "Action terminée à un moment précis du passé : yesterday, last week, two days ago.",
+          "note": "« told » = passé de « tell » ; « last week ».",
+          "sources": {
+            "phrase": "Tatoeba #3201538 (CK) / #6219253 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-024",
+          "en": "Where did you go?",
+          "fr": "Où es-tu allé ?",
+          "temps": "Past simple",
+          "formation": "Verbe + -ed (réguliers) ou forme du passé (went, saw…). Négation et question : did / didn't + base verbale.",
+          "usage": "Action terminée à un moment précis du passé : yesterday, last week, two days ago.",
+          "note": "Question très courante : « Where did you go? »",
+          "sources": {
+            "phrase": "Tatoeba #1140034 (CK) / #1140703 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-025",
+          "en": "Where did you see her?",
+          "fr": "Où l'as-tu vue ?",
+          "temps": "Past simple",
+          "formation": "Verbe + -ed (réguliers) ou forme du passé (went, saw…). Négation et question : did / didn't + base verbale.",
+          "usage": "Action terminée à un moment précis du passé : yesterday, last week, two days ago.",
+          "note": "« did » + « see » (base), pas « saw ».",
+          "sources": {
+            "phrase": "Tatoeba #308673 (CK) / #119962 (9h0ost)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-026",
+          "en": "Did you work last night?",
+          "fr": "As-tu travaillé hier soir ?",
+          "temps": "Past simple",
+          "formation": "Verbe + -ed (réguliers) ou forme du passé (went, saw…). Négation et question : did / didn't + base verbale.",
+          "usage": "Action terminée à un moment précis du passé : yesterday, last week, two days ago.",
+          "note": "Moment précis et terminé : « last night ».",
+          "sources": {
+            "phrase": "Tatoeba #2612084 (CK) / #10741479 (nimfeo)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-027",
+          "en": "I will go to New York next week.",
+          "fr": "J'irai à New York la semaine prochaine.",
+          "temps": "Future with « will »",
+          "formation": "will ('ll) + base verbale ; négation : won't",
+          "usage": "Décision prise sur le moment, promesse, prédiction : « I'll help you ».",
+          "note": "Futur simple ; à l'oral : « I'll go ».",
+          "sources": {
+            "phrase": "Tatoeba #325057 (CK) / #135546 (nimfeo)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-028",
+          "en": "I will win the game next time.",
+          "fr": "La prochaine fois je gagnerai la partie.",
+          "temps": "Future with « will »",
+          "formation": "will ('ll) + base verbale ; négation : won't",
+          "usage": "Décision prise sur le moment, promesse, prédiction : « I'll help you ».",
+          "note": "Prédiction ou promesse : « next time ».",
+          "sources": {
+            "phrase": "Tatoeba #58891 (CK) / #2161217 (Sisyphe)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-029",
+          "en": "He will come soon.",
+          "fr": "Il viendra bientôt.",
+          "temps": "Future with « will »",
+          "formation": "will ('ll) + base verbale ; négation : won't",
+          "usage": "Décision prise sur le moment, promesse, prédiction : « I'll help you ».",
+          "note": "« will » + base verbale, sans « to ».",
+          "sources": {
+            "phrase": "Tatoeba #394248 (CK) / #130938 (Julien_PDC)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-030",
+          "en": "I hope next year will be better.",
+          "fr": "J'espère que l'année prochaine sera meilleure.",
+          "temps": "Future with « will »",
+          "formation": "will ('ll) + base verbale ; négation : won't",
+          "usage": "Décision prise sur le moment, promesse, prédiction : « I'll help you ».",
+          "note": "Espoir pour le futur : « I hope… will… ».",
+          "sources": {
+            "phrase": "Tatoeba #4499395 (CK) / #8314969 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-031",
+          "en": "I will come with you.",
+          "fr": "J'irai avec toi.",
+          "temps": "Future with « will »",
+          "formation": "will ('ll) + base verbale ; négation : won't",
+          "usage": "Décision prise sur le moment, promesse, prédiction : « I'll help you ».",
+          "note": "Décision prise sur le moment : « I'll come with you ».",
+          "sources": {
+            "phrase": "Tatoeba #71246 (CK) / #1998820 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-032",
+          "en": "I will think of something.",
+          "fr": "Je penserai à quelque chose.",
+          "temps": "Future with « will »",
+          "formation": "will ('ll) + base verbale ; négation : won't",
+          "usage": "Décision prise sur le moment, promesse, prédiction : « I'll help you ».",
+          "note": "Promesse : « I'll think of something ».",
+          "sources": {
+            "phrase": "Tatoeba #2064702 (CK) / #2590271 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-033",
+          "en": "I will take it.",
+          "fr": "Je le prendrai.",
+          "temps": "Future with « will »",
+          "formation": "will ('ll) + base verbale ; négation : won't",
+          "usage": "Décision prise sur le moment, promesse, prédiction : « I'll help you ».",
+          "note": "Au magasin, pour décider : « I'll take it » = je le prends.",
+          "sources": {
+            "phrase": "Tatoeba #1887959 (CK) / #1997491 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-034",
+          "en": "No one will help us.",
+          "fr": "Personne ne nous aidera.",
+          "temps": "Future with « will »",
+          "formation": "will ('ll) + base verbale ; négation : won't",
+          "usage": "Décision prise sur le moment, promesse, prédiction : « I'll help you ».",
+          "note": "« No one will… » : la négation vient de « no one ».",
+          "sources": {
+            "phrase": "Tatoeba #2891765 (CK) / #4910615 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-035",
+          "en": "I am going to buy a new car.",
+          "fr": "Je vais acheter une nouvelle voiture.",
+          "temps": "Future with « going to »",
+          "formation": "am / is / are + going to + base verbale",
+          "usage": "Projet déjà décidé, ou prédiction d'après ce qu'on voit : « I'm going to buy a car ».",
+          "note": "Projet déjà décidé : « I'm going to buy… ».",
+          "sources": {
+            "phrase": "Tatoeba #258819 (CK) / #6296 (Wakano)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-036",
+          "en": "I am going to go to America next year.",
+          "fr": "Je vais aller en Amérique l'année prochaine.",
+          "temps": "Future with « going to »",
+          "formation": "am / is / are + going to + base verbale",
+          "usage": "Projet déjà décidé, ou prédiction d'après ce qu'on voit : « I'm going to buy a car ».",
+          "note": "« going to go » est correct ; à l'oral : « gonna go ».",
+          "sources": {
+            "phrase": "Tatoeba #262154 (CK) / #127994 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-037",
+          "en": "He is going to study English next week.",
+          "fr": "Il va étudier l'anglais la semaine prochaine.",
+          "temps": "Future with « going to »",
+          "formation": "am / is / are + going to + base verbale",
+          "usage": "Projet déjà décidé, ou prédiction d'après ce qu'on voit : « I'm going to buy a car ».",
+          "note": "Mot-repère : « next week ».",
+          "sources": {
+            "phrase": "Tatoeba #304580 (CK) / #6380845 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-038",
+          "en": "We are going to leave tomorrow.",
+          "fr": "Nous allons partir demain.",
+          "temps": "Future with « going to »",
+          "formation": "am / is / are + going to + base verbale",
+          "usage": "Projet déjà décidé, ou prédiction d'après ce qu'on voit : « I'm going to buy a car ».",
+          "note": "Projet : « We're going to leave tomorrow ».",
+          "sources": {
+            "phrase": "Tatoeba #247851 (CK) / #1383121 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-039",
+          "en": "I am going to write a letter tomorrow.",
+          "fr": "Je vais écrire une lettre demain.",
+          "temps": "Future with « going to »",
+          "formation": "am / is / are + going to + base verbale",
+          "usage": "Projet déjà décidé, ou prédiction d'après ce qu'on voit : « I'm going to buy a car ».",
+          "note": "Intention déjà décidée pour demain.",
+          "sources": {
+            "phrase": "Tatoeba #261936 (CK) / #1074732 (Anthony)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-040",
+          "en": "I am going to watch TV this evening.",
+          "fr": "Je vais regarder la télé ce soir.",
+          "temps": "Future with « going to »",
+          "formation": "am / is / are + going to + base verbale",
+          "usage": "Projet déjà décidé, ou prédiction d'après ce qu'on voit : « I'm going to buy a car ».",
+          "note": "Projet pour ce soir : « this evening ».",
+          "sources": {
+            "phrase": "Tatoeba #257613 (CK) / #6510 (Cocorico)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-041",
+          "en": "This is going to take a long time.",
+          "fr": "Cela va prendre beaucoup de temps.",
+          "temps": "Future with « going to »",
+          "formation": "am / is / are + going to + base verbale",
+          "usage": "Projet déjà décidé, ou prédiction d'après ce qu'on voit : « I'm going to buy a car ».",
+          "note": "Prédiction d'après ce qu'on voit : ça va être long.",
+          "sources": {
+            "phrase": "Tatoeba #3819703 (CK) / #11534024 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-042",
+          "en": "Are you sure this is going to work?",
+          "fr": "Es-tu sûr que ça va marcher ?",
+          "temps": "Future with « going to »",
+          "formation": "am / is / are + going to + base verbale",
+          "usage": "Projet déjà décidé, ou prédiction d'après ce qu'on voit : « I'm going to buy a car ».",
+          "note": "Question : « Is it going to… ? » / « Are you sure… ? »",
+          "sources": {
+            "phrase": "Tatoeba #1358610 (CK) / #11698442 (lbdx)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-043",
+          "en": "I have just come back from school.",
+          "fr": "Je viens de rentrer de l'école.",
+          "temps": "Present perfect",
+          "formation": "have / has + participe passé (seen, done, been…)",
+          "usage": "Lien passé-présent : expérience (ever, never), résultat (just, already), durée jusqu'à maintenant (for, since).",
+          "note": "« have just » + participe = venir de (faire).",
+          "sources": {
+            "phrase": "Tatoeba #21630 (CK) / #794433 (melospawn)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-044",
+          "en": "He has left already.",
+          "fr": "Il est déjà parti.",
+          "temps": "Present perfect",
+          "formation": "have / has + participe passé (seen, done, been…)",
+          "usage": "Lien passé-présent : expérience (ever, never), résultat (just, already), durée jusqu'à maintenant (for, since).",
+          "note": "« already » = déjà ; résultat visible maintenant.",
+          "sources": {
+            "phrase": "Tatoeba #293096 (CK) / #131438 (nimfeo)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-045",
+          "en": "She has never seen him.",
+          "fr": "Elle ne l'a jamais vu.",
+          "temps": "Present perfect",
+          "formation": "have / has + participe passé (seen, done, been…)",
+          "usage": "Lien passé-présent : expérience (ever, never), résultat (just, already), durée jusqu'à maintenant (for, since).",
+          "note": "Expérience : « never » + participe passé (seen).",
+          "sources": {
+            "phrase": "Tatoeba #887186 (CK) / #1328830 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-046",
+          "en": "I have not seen him for a long time.",
+          "fr": "Je ne l'ai pas vu depuis longtemps.",
+          "temps": "Present perfect",
+          "formation": "have / has + participe passé (seen, done, been…)",
+          "usage": "Lien passé-présent : expérience (ever, never), résultat (just, already), durée jusqu'à maintenant (for, since).",
+          "note": "Durée jusqu'à maintenant : « for a long time ».",
+          "sources": {
+            "phrase": "Tatoeba #260369 (CK) / #127663 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-047",
+          "en": "He has already said yes.",
+          "fr": "Il a déjà dit oui.",
+          "temps": "Present perfect",
+          "formation": "have / has + participe passé (seen, done, been…)",
+          "usage": "Lien passé-présent : expérience (ever, never), résultat (just, already), durée jusqu'à maintenant (for, since).",
+          "note": "« has already said » : résultat présent.",
+          "sources": {
+            "phrase": "Tatoeba #290307 (CK) / #130954 (Julien_PDC)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-048",
+          "en": "This is the best book I have ever read.",
+          "fr": "C'est le meilleur livre que j'aie jamais lu.",
+          "temps": "Present perfect",
+          "formation": "have / has + participe passé (seen, done, been…)",
+          "usage": "Lien passé-présent : expérience (ever, never), résultat (just, already), durée jusqu'à maintenant (for, since).",
+          "note": "Expérience : « the best… I have ever read ».",
+          "sources": {
+            "phrase": "Tatoeba #55715 (CK) / #463952 (lbdx)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-049",
+          "en": "We have known each other for years.",
+          "fr": "Nous nous connaissons depuis des années.",
+          "temps": "Present perfect",
+          "formation": "have / has + participe passé (seen, done, been…)",
+          "usage": "Lien passé-présent : expérience (ever, never), résultat (just, already), durée jusqu'à maintenant (for, since).",
+          "note": "Piège : « depuis » + durée = « for », avec le present perfect.",
+          "sources": {
+            "phrase": "Tatoeba #249085 (CK) / #126669 (TRANG)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-temps-050",
+          "en": "I have known her for five years.",
+          "fr": "Je la connais depuis cinq ans.",
+          "temps": "Present perfect",
+          "formation": "have / has + participe passé (seen, done, been…)",
+          "usage": "Lien passé-présent : expérience (ever, never), résultat (just, already), durée jusqu'à maintenant (for, since).",
+          "note": "« I have known her for five years » = je la connais depuis cinq ans.",
+          "sources": {
+            "phrase": "Tatoeba #261113 (CK) / #8405327 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     },
     {
       "id": "salutations",
@@ -51,13 +4106,13 @@
           "id": "beg-salutations-002",
           "en": "Hi",
           "fr": "Salut",
-          "exemple_en": "Hi, you asked for a new password.",
-          "exemple_fr": "Salut, tu as demandé un nouveau mot de passe.",
+          "exemple_en": "Hi! You are Peter's friend, aren't you?",
+          "exemple_fr": "Salut ! Tu es l'ami de Pierre, n'est-ce pas ?",
           "note": "Familier mais très courant, même avec des collègues.",
           "sources": {
             "mot": "Wiktionary",
             "traduction": "Wiktionary",
-            "exemple": "Tatoeba #13572329 (rul) / #13418715 (Rovo)",
+            "exemple": "Tatoeba #1656880 (auteur inconnu) / #1675936 (Scott)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -171,13 +4226,13 @@
           "id": "beg-salutations-010",
           "en": "Nice to see you",
           "fr": "Je suis heureux de vous rencontrer à nouveau.",
-          "exemple_en": "It's nice to see you smile again.",
-          "exemple_fr": "Ça fait plaisir de te voir sourire à nouveau.",
+          "exemple_en": "It's very nice to see you again.",
+          "exemple_fr": "C'est un plaisir de vous revoir.",
           "note": "Pour quelqu'un que tu connais déjà (pas « meet »).",
           "sources": {
             "mot": "Tatoeba (expression attestée)",
             "traduction": "Tatoeba #32688 / #13434 (dominiko)",
-            "exemple": "Tatoeba #10682328 (CK) / #12174663 (lbdx)",
+            "exemple": "Tatoeba #3527968 (CK) / #7553076 (Aiji)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -186,13 +4241,13 @@
           "id": "beg-salutations-011",
           "en": "My name is",
           "fr": "Je m'appelle",
-          "exemple_en": "My name is Tom, and this is Mary.",
-          "exemple_fr": "Je m'appelle Tom et voici Marie.",
+          "exemple_en": "My name is on the door.",
+          "exemple_fr": "Mon nom est sur la porte.",
           "note": "À l'oral, « I'm Paul » est plus naturel que « My name is Paul ».",
           "sources": {
             "mot": "Wiktionary",
             "traduction": "Wiktionary",
-            "exemple": "Tatoeba #5640521 (CK) / #8332347 (theachaean)",
+            "exemple": "Tatoeba #3426167 (CK) / #5418891 (Aiji)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -201,13 +4256,13 @@
           "id": "beg-salutations-012",
           "en": "What's your name?",
           "fr": "Quel est ton nom ?",
-          "exemple_en": "Hi, my name is Tom. What's your name?",
-          "exemple_fr": "Salut, je suis Tom. Quel est ton nom ?",
+          "exemple_en": "Hello, my name is Pekka. What's your name?",
+          "exemple_fr": "Bonjour, je m'appelle Pekka. Quel est ton nom?",
           "note": "Direct ; plus poli : « Sorry, what was your name again? »",
           "sources": {
             "mot": "Wiktionary",
             "traduction": "Tatoeba #408293 / #1097924 (nimfeo)",
-            "exemple": "Tatoeba #7587437 (Hybrid) / #7644765 (tras)",
+            "exemple": "Tatoeba #6900617 (kaiperkins271) / #6775565 (Micsmithel)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -216,13 +4271,13 @@
           "id": "beg-salutations-013",
           "en": "Where are you from?",
           "fr": "D'où viens-tu ?",
-          "exemple_en": "\"Where are you from?\" \"I come from England.\"",
-          "exemple_fr": "« D'où venez-vous ? » « Je viens d' Angleterre. »",
+          "exemple_en": "Where are you from, Tom?",
+          "exemple_fr": "D'où viens-tu, Tom ?",
           "note": "Piège : « from » se place à la fin de la question.",
           "sources": {
             "mot": "Wiktionary",
             "traduction": "Wiktionary",
-            "exemple": "Tatoeba #6089453 (AsaeP) / #6085242 (christian63)",
+            "exemple": "Tatoeba #2645171 (CK) / #2859855 (Scott)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -411,13 +4466,13 @@
           "id": "beg-salutations-026",
           "en": "No problem",
           "fr": "Pas de problème",
-          "exemple_en": "No problem! I like to help you!",
-          "exemple_fr": "Pas de problème ! J'aime vous aider !",
+          "exemple_en": "I can handle this, no problem.",
+          "exemple_fr": "Je peux gérer ça, pas de problème.",
           "note": "Réponse décontractée à « Thank you ».",
           "sources": {
             "mot": "Wiktionary",
             "traduction": "Wiktionary",
-            "exemple": "Tatoeba #14038789 (Ioan_Cristian) / #14038790 (Ioan_Cristian)",
+            "exemple": "Tatoeba #2301230 (CK) / #6153721 (Aiji)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -441,13 +4496,13 @@
           "id": "beg-salutations-028",
           "en": "I'm sorry",
           "fr": "Je suis désolé(e)",
-          "exemple_en": "I'm sorry, but I'm already dating someone.",
-          "exemple_fr": "Je suis désolée mais j'ai déjà un petit ami.",
+          "exemple_en": "I'm sorry, Tom, I can't do that.",
+          "exemple_fr": "Je suis désolé, Tom, je ne peux pas faire ça.",
           "note": "Pour une vraie excuse ; « I'm so sorry » renforce.",
           "sources": {
             "mot": "Wiktionary",
             "traduction": "Wiktionary",
-            "exemple": "Tatoeba #2240039 (CK) / #2266783 (sacredceltic)",
+            "exemple": "Tatoeba #2541319 (CK) / #3692588 (Elliv)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -471,13 +4526,13 @@
           "id": "beg-salutations-030",
           "en": "Please",
           "fr": "S'il vous plaît",
-          "exemple_en": "Could I see you a minute, please?",
-          "exemple_fr": "Pourrais-je vous voir une minute, s'il vous plaît ?",
+          "exemple_en": "Could you pass me the salt, please?",
+          "exemple_fr": "Peux-tu me passer le sel, s'il te plait ?",
           "note": "Indispensable : une demande sans « please » sonne brusque.",
           "sources": {
             "mot": "Wiktionary",
             "traduction": "Wiktionary",
-            "exemple": "Tatoeba #33054 (CK) / #6069325 (Aiji)",
+            "exemple": "Tatoeba #25740 (CK) / #332620 (popolady)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -500,14 +4555,14 @@
         {
           "id": "beg-salutations-032",
           "en": "No, thank you",
-          "fr": "Non, merci.",
-          "exemple_en": "No, thank you. I don't drink coffee.",
-          "exemple_fr": "Non merci, je ne bois pas de café.",
+          "fr": "Sans façon.",
+          "exemple_en": "No, thank you. I've had enough.",
+          "exemple_fr": "Non, merci. Je suis rassasié.",
           "note": "Pour refuser poliment ; plus familier : « No, thanks ».",
           "sources": {
             "mot": "Wiktionary",
-            "traduction": "Tatoeba #31390 / #10658 (lilygilder)",
-            "exemple": "Tatoeba #2534593 (_undertoad) / #914151 (sysko)",
+            "traduction": "Tatoeba #14013751 / #11945832 (Fenrir)",
+            "exemple": "Tatoeba #66818 (CK) / #10643 (sacredceltic)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -531,13 +4586,13 @@
           "id": "beg-salutations-034",
           "en": "Come in",
           "fr": "Entrez",
-          "exemple_en": "Come in. The door is open.",
-          "exemple_fr": "Entre. La porte est ouverte.",
+          "exemple_en": "Don't just stand there. Come in.",
+          "exemple_fr": "Ne restez pas là. Entrez.",
           "note": "Quand on frappe à la porte ; « Come in, please » est plus poli.",
           "sources": {
             "mot": "Wiktionary",
             "traduction": "Tatoeba #1157672 (sacredceltic)",
-            "exemple": "Tatoeba #1905347 (Dejo) / #1907815 (sacredceltic)",
+            "exemple": "Tatoeba #4627267 (Hybrid) / #12437773 (lbdx)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -651,13 +4706,13 @@
           "id": "beg-salutations-042",
           "en": "Don't worry",
           "fr": "Ne t'inquiète pas",
-          "exemple_en": "Don't worry. It's going to be fine.",
-          "exemple_fr": "T'inquiète. Ça va bien se passer.",
+          "exemple_en": "Don't worry. You can count on me.",
+          "exemple_fr": "Ne t'inquiète pas, tu peux me faire confiance.",
           "note": "Pour rassurer ; « Don't worry about it » après une excuse.",
           "sources": {
             "mot": "Wiktionary",
             "traduction": "Wiktionary",
-            "exemple": "Tatoeba #3098912 (CK) / #5320697 (Blabla)",
+            "exemple": "Tatoeba #269017 (CK) / #10479848 (Adelpa)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -681,13 +4736,13 @@
           "id": "beg-salutations-044",
           "en": "Of course",
           "fr": "Bien sûr",
-          "exemple_en": "Of course, I'm going to help Tom.",
-          "exemple_fr": "Bien sûr, je vais aider Tom.",
+          "exemple_en": "Of course, I'm going to do that.",
+          "exemple_fr": "Bien sûr que je vais le faire.",
           "note": "Pour accepter une demande ; « Sure » est plus décontracté.",
           "sources": {
             "mot": "Wiktionary",
             "traduction": "Wiktionary",
-            "exemple": "Tatoeba #6844965 (CK) / #12669464 (Olcyx)",
+            "exemple": "Tatoeba #6844874 (CK) / #6847374 (GB3)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
@@ -741,13 +4796,13 @@
           "id": "beg-salutations-048",
           "en": "How old are you?",
           "fr": "Quel âge as-tu ?",
-          "exemple_en": "\"How old are you?\" \"I'm 16 years old.\"",
-          "exemple_fr": "« Quel âge as-tu ? » « Seize ans. »",
+          "exemple_en": "By the way, how old are you?",
+          "exemple_fr": "Quel âge as-tu, au fait ?",
           "note": "Question personnelle : à éviter avec un inconnu adulte.",
           "sources": {
             "mot": "Wiktionary",
             "traduction": "Wiktionary",
-            "exemple": "Tatoeba #758863 (CK) / #418676 (jerom)",
+            "exemple": "Tatoeba #38064 (CK) / #889897 (sacredceltic)",
             "note": "rédigé par l'assistant"
           },
           "a_verifier": false
