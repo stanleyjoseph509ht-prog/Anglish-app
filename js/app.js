@@ -30,7 +30,6 @@ const ICONES_SECTIONS = {
   salutations: "👋",
 };
 
-const ELEMENTS_PAR_SECTION = 50;
 
 
 // ---------------------------------------------------------------------------
@@ -74,20 +73,41 @@ async function afficherAccueil() {
 
   for (const niveau of NIVEAUX) {
     const donnees = await chargerNiveau(niveau.id);
-    const total = donnees.sections.reduce((somme, s) => somme + s.elements.length, 0);
-    const maximum = donnees.sections.length * ELEMENTS_PAR_SECTION;
+    const resume = Progression.resumeNiveau(niveau.id, donnees);
 
     const carte = lien("#/" + niveau.id, "carte-niveau niveau-" + niveau.id);
     carte.append(
       el("span", "badge-cecrl", donnees.cecrl),
       el("span", "carte-titre", donnees.titre),
       el("span", "carte-texte", niveau.description),
-      el("span", "carte-compteur", total + " / " + maximum + " éléments"),
+      el("span", "carte-compteur", `✅ ${resume.maitrises} / ${resume.total} maîtrisés`),
+      barreProgression(resume.maitrises, resume.total),
     );
     liste.append(carte);
   }
 
-  afficher(titre, intro, liste);
+  const nbErreurs = Progression.erreurs().length;
+  const raccourcis = el("div", "raccourcis");
+  raccourcis.append(lien("#/erreurs", "bouton", `📝 Refaire mes erreurs (${nbErreurs})`));
+
+  const remiseAZero = bouton("Remettre ma progression à zéro", "lien-discret", () => {
+    if (confirm("Effacer toute ta progression (éléments maîtrisés, scores, erreurs) ?")) {
+      Progression.reinitialiser();
+      router();
+    }
+  });
+
+  afficher(titre, intro, liste, raccourcis, remiseAZero);
+}
+
+// Une petite barre qui se remplit selon le nombre d'éléments maîtrisés.
+function barreProgression(valeur, total) {
+  const barre = el("span", "barre-progression");
+  const remplie = el("span", "barre-remplie");
+  remplie.style.width = (total ? Math.round((100 * valeur) / total) : 0) + "%";
+  barre.append(remplie);
+  barre.setAttribute("aria-hidden", "true");
+  return barre;
 }
 
 
@@ -97,26 +117,35 @@ async function afficherAccueil() {
 
 async function afficherNiveau(niveauId) {
   const donnees = await chargerNiveau(niveauId);
+  const resume = Progression.resumeNiveau(niveauId, donnees);
 
   const entete = el("header", "entete niveau-" + niveauId);
   entete.append(
     lienRetour("#/", "Niveaux"),
     el("h1", "titre", donnees.titre),
-    el("p", "intro", "Niveau " + donnees.cecrl + " · choisis une section."),
+    el("p", "intro", `Niveau ${donnees.cecrl} · ✅ ${resume.maitrises} / ${resume.total} maîtrisés`),
   );
 
   const liste = el("nav", "liste-sections");
   for (const section of donnees.sections) {
+    const r = Progression.resumeSection(niveauId, section);
     const carte = lien("#/" + niveauId + "/" + section.id, "carte-section");
-    carte.append(
-      el("span", "carte-icone", ICONES_SECTIONS[section.id] || "📘"),
+    const textes = el("span", "carte-textes");
+    textes.append(
       el("span", "carte-titre", section.titre),
-      el("span", "carte-compteur", section.elements.length + " / " + ELEMENTS_PAR_SECTION),
+      el("span", "carte-compteur",
+        `${section.elements.length} éléments · ✅ ${r.maitrises} maîtrisés` +
+        (r.dernier ? ` · dernier quiz ${r.dernier.score}/${r.dernier.total}` : "")),
+      barreProgression(r.maitrises, r.total),
     );
+    carte.append(el("span", "carte-icone", ICONES_SECTIONS[section.id] || "📘"), textes);
     liste.append(carte);
   }
 
-  afficher(entete, liste);
+  const quizNiveau = lien(`#/${niveauId}/quiz`, "bouton bouton-principal bouton-large",
+    "❓ Quiz sur tout le niveau" + (resume.dernier ? ` (dernier : ${resume.dernier.score}/${resume.dernier.total})` : ""));
+
+  afficher(entete, quizNiveau, liste);
 }
 
 
