@@ -179,6 +179,7 @@ const Quiz = (() => {
     const erreurs = [];
 
     const compteur = el("p", "intro");
+    const avancement = el("div", "zone-avancement");
     const zone = el("div", "zone-quiz");
 
     function montrer() {
@@ -186,6 +187,7 @@ const Quiz = (() => {
       const q = questions[position];
       const e = q.item.element;
       compteur.textContent = `Question ${position + 1} / ${questions.length} · Score : ${score}`;
+      avancement.replaceChildren(barreAvancement(position, questions.length));
 
       const carte = el("div", "carte-question");
       carte.append(el("p", "consigne", q.consigne));
@@ -222,8 +224,9 @@ const Quiz = (() => {
       function valider(juste, reponseDonnee) {
         if (repondu) return;
         repondu = true;
-        if (juste) score++;
+        if (juste) { score++; feliciter(); }
         else erreurs.push(q.item);
+        avancement.replaceChildren(barreAvancement(position + 1, questions.length));
         Progression.noterReponse(q.item.niveau, q.item.sectionId, e.id, juste);
         compteur.textContent = `Question ${position + 1} / ${questions.length} · Score : ${score}`;
         montrerCorrection(correction, q, juste, reponseDonnee);
@@ -252,7 +255,8 @@ const Quiz = (() => {
         const grille = el("div", "grille-choix");
         for (const texte of q.choix) {
           const ligne = el("div", "ligne-choix");
-          const b = bouton(texte, "choix-quiz", () => {
+          // Bouton en relief (deux couches : back et front), voir boutonRelief() dans interface.js
+          const b = boutonRelief(texte, "choix-quiz", () => {
             const juste = texte === q.bonne;
             b.classList.add(juste ? "choix-juste" : "choix-faux");
             for (const autre of grille.querySelectorAll(".choix-quiz")) {
@@ -303,7 +307,9 @@ const Quiz = (() => {
       Voix.arreter();
       Progression.noterPartie(cle, score, questions.length);
       compteur.textContent = "Partie terminée";
-      const blocs = [el("p", "score-final", `${score} / ${questions.length}`)];
+      const bulle = score === questions.length ? "Incroyable, sans faute !" : score >= questions.length * 0.7 ? "Très bien joué !" : "On continue, tu progresses !";
+      const blocs = [mascotte(bulle, "mascotte-fin"), el("p", "score-final", `${score} / ${questions.length}`)];
+      if (score >= questions.length * 0.7) feliciter(score === questions.length ? "🏆 Sans faute !" : "Bravo !");
       blocs.push(el("p", "aide", score === questions.length ? "🏆 Sans faute, bravo !"
         : score >= questions.length * 0.7 ? "👍 Très bien ! Revois tes erreurs ci-dessous." : "💪 Continue, revois tes erreurs ci-dessous."));
 
@@ -331,7 +337,7 @@ const Quiz = (() => {
     }
 
     const entete = el("header", "entete " + (niveauClasse || ""));
-    entete.append(lienRetour(retour, retourTexte), el("h1", "titre", "❓ " + titre), compteur);
+    entete.append(lienRetour(retour, retourTexte), el("h1", "titre", "❓ " + titre), compteur, avancement);
     montrer();
     return [entete, zone];
   }

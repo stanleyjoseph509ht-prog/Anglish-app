@@ -25,6 +25,16 @@ Pourquoi un serveur ? Si tu ouvres `index.html` par double-clic, le navigateur
 refuse de lire les fichiers `data/*.json` (sécurité). Le serveur local règle ça,
 et le micro ne marche que sur `localhost` ou en `https`.
 
+## Le style de l'interface
+
+Un style ludique, « comme un jeu », tout en CSS (aucune image ni police téléchargée) :
+- une mascotte (tête d'ours dessinée en CSS) sur l'accueil, au chargement et en fin de partie ;
+- de gros boutons en relief qui s'enfoncent quand on appuie (réponses du quiz) ;
+- une carte sombre « Ma progression » avec la courbe des derniers quiz ;
+- un égaliseur dans la barre du haut qui bouge pendant que la voix parle ;
+- des onglets en pilule pour passer de Liste à Répète, Flashcards et Quiz ;
+- des étoiles « Bravo ! » à chaque bonne réponse.
+
 ## Organisation des fichiers
 
 ```

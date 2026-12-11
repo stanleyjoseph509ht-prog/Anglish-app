@@ -1,331 +1,801 @@
-/* style.css — l'apparence de l'app.
-   Pensé d'abord pour le téléphone (une colonne), puis élargi sur ordinateur. */
+/* style.css — l'apparence de l'app : un style ludique, coloré, « comme un jeu ».
+   Pensé d'abord pour le téléphone (une colonne), puis élargi sur ordinateur.
+   Aucune police ni image téléchargée : tout est dessiné ici, l'app marche hors ligne. */
 
 /* ---------- 1. Les couleurs et tailles, réunies en un seul endroit ---------- */
 /* Ce sont des « variables CSS » : on les change ici, tout le site suit. */
 :root {
-  --fond: #f6f7fb;
+  --fond: #f7f7f5;
   --carte: #ffffff;
-  --texte: #1d2433;
-  --texte-doux: #5b6478;
-  --bordure: #e3e6ee;
-  --accent: #2f6fde;
-  --debutant: #1f9d6b;
-  --intermediaire: #2f6fde;
-  --soutenu: #7a4cd6;
-  --rayon: 14px;
-  --ombre: 0 1px 3px rgba(20, 30, 60, 0.08);
+  --texte: #3c3c3c;
+  --texte-doux: #777777;
+  --bordure: #e5e5e5;
+
+  --vert: #58cc02;         --vert-fonce: #46a302;     --vert-clair: #d7ffb8;
+  --bleu: #1cb0f6;         --bleu-fonce: #1899d6;     --bleu-clair: #ddf4ff;
+  --violet: #a560e8;       --violet-fonce: #8a45cc;   --violet-clair: #f3e7ff;
+  --rouge: #ff4b4b;        --rouge-fonce: #ea2b2b;    --rouge-clair: #ffdfe0;
+  --jaune: #ffc800;        --orange-clair: #fff4d6;
+
+  --accent: var(--bleu);
+  --rayon: 16px;
+  --police: ui-rounded, "SF Pro Rounded", "Nunito", "Arial Rounded MT Bold", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 /* ---------- 2. Base de la page ---------- */
 * { box-sizing: border-box; }
+/* Un élément marqué « hidden » reste caché, même si un style lui donne un affichage. */
+[hidden] { display: none !important; }
 
 body {
   margin: 0;
-  background: var(--fond);
+  background:
+    radial-gradient(circle at 10% 0%, #eaffd9 0, transparent 35%),
+    radial-gradient(circle at 100% 30%, #e3f5ff 0, transparent 30%),
+    var(--fond);
+  background-attachment: fixed;
   color: var(--texte);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--police);
   font-size: 17px;
   line-height: 1.5;
 }
 
-/* Le contenu reste centré et ne s'étire pas trop sur grand écran. */
 #app, .pied-de-page {
   max-width: 760px;
   margin: 0 auto;
   padding: 20px 16px;
 }
 
-.titre { font-size: 1.8rem; margin: 8px 0 4px; }
-.intro { color: var(--texte-doux); margin: 0 0 20px; }
-
-a { color: var(--accent); }
+.titre { font-size: 1.9rem; font-weight: 900; margin: 6px 0 4px; letter-spacing: -0.01em; }
+.intro { color: var(--texte-doux); margin: 0 0 16px; font-weight: 600; }
+.sous-titre { font-size: 1.25rem; font-weight: 900; margin: 26px 0 12px; }
+a { color: var(--bleu-fonce); }
 
 .retour {
   display: inline-block;
-  padding: 8px 0;
+  padding: 6px 0;
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.85rem;
 }
 
 /* ---------- 3. Couleur propre à chaque niveau ---------- */
-/* La variable --niveau prend une couleur différente selon la classe. */
-.niveau-beginner     { --niveau: var(--debutant); }
-.niveau-intermediate { --niveau: var(--intermediaire); }
-.niveau-advanced     { --niveau: var(--soutenu); }
+.niveau-beginner     { --niveau: var(--vert);   --niveau-fonce: var(--vert-fonce);   --niveau-clair: var(--vert-clair); }
+.niveau-intermediate { --niveau: var(--bleu);   --niveau-fonce: var(--bleu-fonce);   --niveau-clair: var(--bleu-clair); }
+.niveau-advanced     { --niveau: var(--violet); --niveau-fonce: var(--violet-fonce); --niveau-clair: var(--violet-clair); }
 
-.entete { border-bottom: 3px solid var(--niveau); margin-bottom: 20px; }
-.entete .retour { color: var(--niveau); }
-
-/* ---------- 4. Cartes cliquables (niveaux et sections) ---------- */
-.liste-niveaux, .liste-sections {
-  display: grid;
-  gap: 12px;
-}
-
-.carte-niveau, .carte-section {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  padding: 18px 20px;
-  min-height: 64px;            /* assez grand pour un doigt */
-  background: var(--carte);
-  border: 1px solid var(--bordure);
-  border-radius: var(--rayon);
-  box-shadow: var(--ombre);
-  color: var(--texte);
-  text-decoration: none;
-  transition: transform 0.1s, border-color 0.1s;
-}
-
-.carte-niveau:hover, .carte-section:hover,
-.carte-niveau:focus-visible, .carte-section:focus-visible {
-  border-color: var(--accent);
-  transform: translateY(-1px);
-}
-
-.carte-niveau { border-left: 6px solid var(--niveau); }
-
-.badge-cecrl {
-  align-self: flex-start;
-  padding: 2px 10px;
-  border-radius: 999px;
-  background: var(--niveau);
+/* L'en-tête des pages d'un niveau : un grand bandeau coloré. */
+.entete {
+  margin-bottom: 18px;
+  padding: 16px 20px 18px;
+  border-radius: 22px;
+  background: var(--niveau, var(--vert));
+  box-shadow: 0 6px 0 var(--niveau-fonce, var(--vert-fonce));
   color: #fff;
-  font-size: 0.8rem;
-  font-weight: 700;
 }
+.entete .retour { color: rgba(255, 255, 255, 0.9); }
+.entete .titre { color: #fff; }
+.entete .intro { color: rgba(255, 255, 255, 0.92); margin-bottom: 0; }
 
-.carte-titre { font-size: 1.25rem; font-weight: 700; }
-.carte-texte { color: var(--texte-doux); }
-.carte-compteur { color: var(--texte-doux); font-size: 0.9rem; }
-
-/* Les sections : icône à gauche, titre au milieu, compteur à droite. */
-.carte-section {
-  flex-direction: row;
+/* ---------- 4. Les boutons « en relief » (on a l'impression d'enfoncer une touche) ---------- */
+.bouton, .bouton-icone {
+  display: inline-flex;
   align-items: center;
-  gap: 14px;
-}
-.carte-section .carte-icone { font-size: 1.6rem; }
-.carte-section .carte-titre { flex: 1; font-size: 1.1rem; }
-
-/* ---------- 5. Cartes des éléments (mot, exemple, note) ---------- */
-.liste-elements { display: grid; gap: 12px; }
-
-.carte-element {
-  padding: 16px 18px;
+  justify-content: center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 10px 18px;
+  border: 2px solid var(--bordure);
+  border-radius: 14px;
   background: var(--carte);
-  border: 1px solid var(--bordure);
-  border-radius: var(--rayon);
-  box-shadow: var(--ombre);
+  box-shadow: 0 4px 0 var(--bordure);
+  color: var(--texte);
+  font: inherit;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.08s, box-shadow 0.08s, filter 0.15s;
 }
+.bouton:hover, .bouton-icone:hover { filter: brightness(0.97); }
+.bouton:active:not(:disabled), .bouton-icone:active { transform: translateY(4px); box-shadow: 0 0 0 transparent; }
+.bouton:disabled { opacity: 0.5; cursor: not-allowed; }
+.bouton-icone { min-width: 48px; padding: 6px 10px; font-size: 1.2rem; }
 
-.carte-element p { margin: 0; }
-.mot-en { font-size: 1.3rem; font-weight: 700; }
-.mot-fr { color: var(--texte-doux); margin-bottom: 10px !important; }
-
-.exemple {
-  padding: 10px 12px;
-  margin: 10px 0;
-  background: var(--fond);
-  border-radius: 10px;
+.bouton-principal {
+  border-color: var(--vert);
+  background: var(--vert);
+  box-shadow: 0 4px 0 var(--vert-fonce);
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
-.exemple-en { font-weight: 600; }
-.exemple-fr { color: var(--texte-doux); font-style: italic; }
+.bouton-large { display: flex; width: 100%; margin-bottom: 18px; min-height: 56px; }
 
-.regle {
-  display: grid;
-  grid-template-columns: max-content 1fr;
-  gap: 4px 12px;
-  margin: 8px 0;
+/* Bouton à deux couches (back = l'ombre, front = le dessus qui s'enfonce) */
+.bouton-relief {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  outline-offset: 4px;
+  -webkit-tap-highlight-color: transparent;
 }
-.regle dt { font-weight: 700; color: var(--texte-doux); }
-.regle dd { margin: 0; }
-
-.note { font-size: 0.95rem; }
-.a-verifier { color: #b45309; font-size: 0.9rem; margin-top: 6px !important; }
-.source { color: var(--texte-doux); font-size: 0.78rem; margin-top: 8px !important; }
-
-.vide, .erreur {
-  padding: 24px;
-  background: var(--carte);
-  border: 1px dashed var(--bordure);
-  border-radius: var(--rayon);
-  color: var(--texte-doux);
-  text-align: center;
+.bouton-relief .back {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  background: var(--relief-ombre, #e5e5e5);
 }
-
-/* ---------- 6. Pied de page (crédits des sources) ---------- */
-.pied-de-page {
-  color: var(--texte-doux);
-  font-size: 0.8rem;
-  border-top: 1px solid var(--bordure);
+.bouton-relief .front {
+  position: relative;
+  display: block;
+  padding: 14px 18px;
+  border: 2px solid var(--relief-bord, #e5e5e5);
+  border-radius: 16px;
+  background: var(--relief-fond, #fff);
+  color: var(--relief-texte, var(--texte));
+  font-weight: 800;
+  text-align: left;
+  transform: translateY(-4px);
+  transition: transform 0.12s cubic-bezier(0.3, 0.7, 0.4, 1);
 }
+.bouton-relief:hover:not(:disabled) .front { transform: translateY(-6px); }
+.bouton-relief:active:not(:disabled) .front { transform: translateY(-1px); transition-duration: 0.04s; }
+.bouton-relief:disabled { cursor: default; }
+.bouton-relief:disabled:not(.choix-juste):not(.choix-faux) .front { opacity: 0.6; }
 
-/* ---------- 7. Sur un écran large : les niveaux côte à côte ---------- */
-@media (min-width: 700px) {
-  .liste-niveaux { grid-template-columns: repeat(3, 1fr); }
-  .liste-sections { grid-template-columns: repeat(2, 1fr); }
+/* Le petit bouton 🔊 */
+.bouton-ecouter {
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 14px;
+  background: var(--bleu);
+  box-shadow: 0 4px 0 var(--bleu-fonce);
+  font-size: 1.15rem;
+  cursor: pointer;
+  transition: transform 0.08s, box-shadow 0.08s;
 }
+.bouton-ecouter:active { transform: translateY(4px); box-shadow: none; }
+.ligne-ecoute { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 
-/* ---------- 8. Barre du haut ---------- */
+/* Le mot en train d'être prononcé */
+.mot { border-radius: 6px; transition: background 0.1s; }
+.mot-lu { background: var(--jaune); color: #3c3c3c; }
+
+/* ---------- 5. Barre du haut ---------- */
 .barre {
   position: sticky;
   top: 0;
   z-index: 10;
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   padding: 10px 16px;
-  background: var(--carte);
-  border-bottom: 1px solid var(--bordure);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 2px solid var(--bordure);
 }
-.barre-titre { flex: 1; font-weight: 800; color: var(--texte); text-decoration: none; }
-.barre-lien { text-decoration: none; font-weight: 600; font-size: 0.95rem; }
-
-/* ---------- 9. Boutons ---------- */
-.bouton, .bouton-icone {
-  min-height: 48px;
-  padding: 10px 18px;
-  border: 1px solid var(--bordure);
-  border-radius: 12px;
-  background: var(--carte);
-  color: var(--texte);
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-}
-.bouton:hover, .bouton-icone:hover { border-color: var(--accent); }
-.bouton:disabled { opacity: 0.5; cursor: not-allowed; }
-.bouton-icone { min-width: 48px; padding: 6px; font-size: 1.3rem; }
-.bouton-principal { background: var(--accent); border-color: var(--accent); color: #fff; }
-
-/* Le petit bouton 🔊 à côté d'un mot ou d'une phrase */
-.bouton-ecouter {
-  flex: none;
-  width: 44px;
-  height: 44px;
-  border: none;
-  border-radius: 50%;
-  background: #e8efff;
-  font-size: 1.15rem;
-  cursor: pointer;
-}
-.bouton-ecouter:hover { background: #d4e1ff; }
-
-.ligne-ecoute { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-
-/* Bouton « Répéter » (dans la barre du haut) */
-.bouton-repeter { padding: 6px 12px; font-size: 0.95rem; white-space: nowrap; }
+.barre-titre { flex: 1; font-weight: 900; font-size: 1.15rem; color: var(--vert); text-decoration: none; }
+.barre-lien { font-weight: 800; font-size: 0.95rem; text-decoration: none; color: var(--texte-doux); }
+.bouton-repeter { font-size: 0.95rem; white-space: nowrap; }
 .bouton-repeter[hidden] { display: none; }
 @media (max-width: 480px) {
-  .titre-long { display: none; }   /* sur petit écran, on garde seulement l'icône 🗣️ */
+  .titre-long { display: none; }
 }
 
-/* Le mot en train d'être prononcé */
-.mot { border-radius: 4px; transition: background 0.1s; }
-.mot-lu { background: #ffe27a; }
-
-/* ---------- 10. Barre des modes (Liste, Répète, Flashcards, Quiz) ---------- */
-.barre-modes {
+/* L'égaliseur : 5 barres qui dansent pendant que la voix parle */
+.egaliseur {
   display: flex;
-  gap: 8px;
-  overflow-x: auto;
-  margin: 0 0 16px;
-  padding-bottom: 4px;
+  align-items: center;
+  gap: 3px;
+  height: 26px;
+  opacity: 0;
+  transition: opacity 0.2s;
 }
-.barre-modes .mode {
-  flex: none;
-  padding: 10px 14px;
-  border: 1px solid var(--bordure);
+.voix-active .egaliseur { opacity: 1; }
+.egaliseur .slider {
+  width: 5px;
+  height: 100%;
   border-radius: 999px;
+  background: linear-gradient(var(--bleu), var(--vert));
+  transform: scaleY(0.25);
+}
+.voix-active .egaliseur .slider {
+  animation: danse 0.9s ease-in-out infinite;
+  animation-delay: calc(var(--i) * -0.17s);
+}
+@keyframes danse {
+  0%, 100% { transform: scaleY(0.25); }
+  50% { transform: scaleY(1); }
+}
+
+/* ---------- 6. Accueil : la mascotte et son message ---------- */
+.accueil-hero {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 8px;
+}
+.accueil-textes { flex: 1; }
+@media (max-width: 599px) {     /* sur téléphone : la mascotte au-dessus, le texte en dessous */
+  .accueil-hero { flex-direction: column; text-align: center; gap: 6px; }
+}
+.accueil-textes .intro { margin: 0; }
+
+.zone-mascotte { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.zone-mascotte.chargement { padding: 60px 0; }
+.mascotte-fin { margin: 4px 0 6px; }
+.bulle {
+  position: relative;
+  margin: 0;
+  padding: 10px 14px;
+  border: 2px solid var(--bordure);
+  border-radius: 16px;
+  background: #fff;
+  font-weight: 800;
+  text-align: center;
+  max-width: 240px;
+}
+.bulle::before {     /* la petite pointe de la bulle, vers la mascotte */
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  border-left: 2px solid var(--bordure);
+  border-top: 2px solid var(--bordure);
+  transform: translateX(-50%) rotate(45deg);
+}
+
+/* La mascotte : une tête d'ours dessinée uniquement avec des dégradés CSS */
+.mascotte {
+  flex: none;
+  width: 160px;
+  height: 185px;
+  position: relative;
+  background: #fff;
+  border-radius: 100px 100px 0 0;
+  transform: scale(0.62);
+  margin: -35px -30px;
+}
+.mascotte::after {      /* le visage : yeux, museau, nez, bouche */
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 125px;
+  left: 50%;
+  top: 25px;
+  transform: translateX(-50%);
+  background-image: radial-gradient(circle, #000 48%, transparent 55%),
+    radial-gradient(circle, #000 48%, transparent 55%),
+    radial-gradient(circle, #fff 30%, transparent 45%),
+    radial-gradient(circle, #000 48%, transparent 51%),
+    linear-gradient(#000 20px, transparent 0),
+    linear-gradient(#cfecf9 60px, transparent 0),
+    radial-gradient(circle, #cfecf9 50%, transparent 51%),
+    radial-gradient(circle, #cfecf9 50%, transparent 51%);
+  background-repeat: no-repeat;
+  background-size: 16px 16px, 16px 16px, 10px 10px, 42px 42px, 12px 3px,
+    50px 25px, 70px 70px, 70px 70px;
+  background-position: 25px 10px, 55px 10px, 36px 44px, 50% 30px, 50% 85px,
+    50% 50px, 50% 22px, 50% 45px;
+  animation: faceLift 3s linear infinite alternate;
+}
+.mascotte::before {     /* les oreilles */
+  content: "";
+  position: absolute;
+  width: 140%;
+  height: 125px;
+  left: -20%;
+  top: 0;
+  background-image: radial-gradient(circle, #fff 48%, transparent 50%),
+    radial-gradient(circle, #fff 48%, transparent 50%);
+  background-repeat: no-repeat;
+  background-size: 65px 65px;
+  background-position: 0px 12px, 145px 12px;
+  animation: earLift 3s linear infinite alternate;
+}
+/* Un disque coloré derrière la mascotte pour que sa tête blanche ressorte */
+.zone-mascotte { position: relative; z-index: 0; }
+.zone-mascotte::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  width: 124px;
+  height: 124px;
+  border-radius: 50%;
+  background: var(--halo, var(--vert-clair));
+  transform: translateX(-50%);
+  z-index: -1;
+}
+@keyframes faceLift {
+  0% { transform: translateX(-60%); }
+  100% { transform: translateX(-30%); }
+}
+@keyframes earLift {
+  0% { transform: translateX(10px); }
+  100% { transform: translateX(0px); }
+}
+
+/* ---------- 7. Tuiles des niveaux et des sections ---------- */
+.liste-niveaux, .liste-sections { display: grid; gap: 14px; }
+
+.carte-niveau, .carte-section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 18px 20px;
+  min-height: 64px;
   background: var(--carte);
+  border: 2px solid var(--bordure);
+  border-radius: 20px;
+  box-shadow: 0 5px 0 var(--bordure);
   color: var(--texte);
   text-decoration: none;
-  font-weight: 600;
-  font-size: 0.95rem;
+  transition: transform 0.1s, box-shadow 0.1s, border-color 0.15s;
 }
-.barre-modes .mode.actif { background: var(--texte); border-color: var(--texte); color: #fff; }
+.carte-niveau:hover, .carte-section:hover,
+.carte-niveau:focus-visible, .carte-section:focus-visible {
+  border-color: var(--niveau, var(--bleu));
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 var(--niveau-fonce, var(--bleu-fonce));
+}
+.carte-niveau:active, .carte-section:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--bordure); }
 
-.badge-temps {
-  display: inline-block;
-  margin-bottom: 6px !important;
+.carte-niveau { position: relative; overflow: hidden; }
+.carte-niveau::after {      /* une bulle de couleur décorative dans le coin */
+  content: "";
+  position: absolute;
+  right: -30px;
+  top: -30px;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: var(--niveau-clair);
+}
+.carte-niveau > * { position: relative; z-index: 1; }
+.carte-niveau-icone {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 4px;
+  border-radius: 16px;
+  background: var(--niveau);
+  box-shadow: 0 4px 0 var(--niveau-fonce);
+  font-size: 1.7rem;
+}
+.badge-cecrl {
+  align-self: flex-start;
   padding: 2px 10px;
   border-radius: 999px;
-  background: #fff1dc;
-  color: #9a4a00;
+  background: var(--niveau-clair);
+  color: var(--niveau-fonce);
+  font-size: 0.8rem;
+  font-weight: 900;
+}
+.carte-titre { font-size: 1.25rem; font-weight: 900; }
+.carte-texte { color: var(--texte-doux); font-weight: 600; }
+.carte-compteur { color: var(--texte-doux); font-size: 0.9rem; font-weight: 700; }
+
+.carte-section { flex-direction: row; align-items: center; gap: 14px; }
+.carte-section .carte-icone {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--niveau-clair, var(--vert-clair));
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.06);
+  font-size: 1.6rem;
+}
+.carte-section .carte-titre { font-size: 1.1rem; }
+.carte-textes { flex: 1; display: flex; flex-direction: column; }
+
+@media (min-width: 700px) {
+  .liste-niveaux { grid-template-columns: repeat(3, 1fr); }
+  .liste-sections { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Barres de progression (épaisses, arrondies, avec un reflet) */
+.barre-progression, .barre-avancement {
+  display: block;
+  height: 14px;
+  margin-top: 8px;
+  background: var(--bordure);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.barre-remplie, .barre-avancement-remplie {
+  display: block;
+  height: 100%;
+  min-width: 0;
+  background: var(--niveau, var(--vert));
+  border-radius: 999px;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.12), inset 0 3px 0 rgba(255, 255, 255, 0.35);
+  transition: width 0.4s cubic-bezier(0.3, 0.7, 0.4, 1);
+}
+.barre-avancement { height: 16px; margin-top: 12px; background: rgba(255, 255, 255, 0.35); }
+.barre-avancement-remplie { background: #fff; }
+.zone-avancement:empty { display: none; }
+
+/* ---------- 8. La carte sombre « Ma progression » ---------- */
+.carte-stats {
+  position: relative;
+  margin-top: 26px;
+  padding: 24px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #0a0a0a;
+  color: #e5e5e5;
+  box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.6);
+}
+.stats-halo {
+  position: absolute;
+  top: -50%;
+  left: 50%;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: rgba(132, 204, 22, 0.12);
+  filter: blur(48px);
+  transform: translateX(-50%);
+  transition: background 0.7s;
+}
+.carte-stats:hover .stats-halo { background: rgba(132, 204, 22, 0.2); }
+.stats-contenu { position: relative; display: flex; flex-direction: column; gap: 18px; }
+.stats-entete { display: flex; align-items: center; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid #262626; }
+.stats-icone { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: rgba(163, 230, 53, 0.1); }
+.stats-titre { margin: 0; font-weight: 800; color: #e5e5e5; }
+.stats-sous-titre { margin: 0; font-size: 0.8rem; color: #737373; }
+.stats-colonnes { display: flex; }
+.stats-colonne { flex: 1; }
+.stats-colonne + .stats-colonne { padding-left: 22px; border-left: 1px solid #262626; }
+.stats-colonnes p { margin: 0; }
+.stats-label { font-size: 0.78rem; font-weight: 700; color: #737373; }
+.stats-valeur { font-size: 1.4rem; font-weight: 900; color: #f5f5f5; }
+.stats-evolution { margin-top: 2px !important; font-size: 0.78rem; font-weight: 700; }
+.positif { color: #a3e635; }
+.negatif { color: #f87171; }
+.stats-courbe { position: relative; height: 96px; }
+.stats-courbe svg { width: 100%; height: 100%; display: block; }
+.stats-vide { margin: 0; padding-top: 30px; color: #737373; font-size: 0.9rem; text-align: center; }
+.stats-point {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #a3e635;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 0 rgba(163, 230, 53, 0.6);
+  animation: pulsation 1.8s infinite;
+}
+@keyframes pulsation {
+  0% { box-shadow: 0 0 0 0 rgba(163, 230, 53, 0.6); }
+  70% { box-shadow: 0 0 0 12px rgba(163, 230, 53, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(163, 230, 53, 0); }
+}
+.stats-pied { padding-top: 18px; border-top: 1px solid #262626; }
+.stats-bouton {
+  display: block;
+  padding: 10px 16px;
+  border: 1px solid rgba(163, 230, 53, 0.5);
+  border-radius: 10px;
+  color: #a3e635;
+  font-weight: 800;
+  font-size: 0.95rem;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+.stats-bouton:hover, .stats-bouton:focus-visible { background: #a3e635; color: #0a0a0a; }
+
+.lien-discret {
+  display: block;
+  margin: 22px auto 0;
+  border: none;
+  background: none;
+  color: var(--texte-doux);
+  text-decoration: underline;
+  font: inherit;
   font-size: 0.85rem;
+  cursor: pointer;
+}
+
+/* ---------- 9. Les onglets des modes (Liste, Répète, Flashcards, Quiz) ---------- */
+.barre-modes, .bascule {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+  margin: 0 0 18px;
+  padding: 6px;
+  overflow-x: auto;
+  background: var(--carte);
+  border: 1px solid #e3e8ee;
+  border-radius: 999px;
+  box-shadow: 0 1px 1px rgba(14, 17, 22, 0.04), 0 20px 40px -24px rgba(14, 17, 22, 0.18);
+}
+.barre-modes .mode, .bascule-option {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  height: 38px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: #5b6472;
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 220ms cubic-bezier(0.22, 1, 0.36, 1), color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.barre-modes .mode:hover, .bascule-option:hover { color: #0e1116; }
+.barre-modes .mode.actif, .bascule-option.actif {
+  background: #0e1116;
+  color: #fff;
+  box-shadow: 0 1px 1px rgba(14, 17, 22, 0.06), 0 8px 18px -10px rgba(14, 17, 22, 0.5);
+}
+.barre-modes .mode:focus-visible, .bascule-option:focus-visible { box-shadow: 0 0 0 3px rgba(46, 125, 239, 0.32); outline: none; }
+
+/* ---------- 10. Cartes des éléments (mot, exemple, note) ---------- */
+.liste-elements { display: grid; gap: 14px; }
+.carte-element {
+  padding: 18px 20px;
+  background: var(--carte);
+  border: 2px solid var(--bordure);
+  border-radius: 20px;
+  box-shadow: 0 4px 0 var(--bordure);
+}
+.carte-element p { margin: 0; }
+.mot-en { font-size: 1.35rem; font-weight: 900; }
+.mot-fr { color: var(--texte-doux); font-weight: 700; margin-bottom: 10px !important; }
+.exemple { padding: 12px 14px; margin: 12px 0; background: var(--bleu-clair); border-radius: 14px; }
+.exemple-en { font-weight: 800; }
+.exemple-fr { color: #4a6b80; font-style: italic; }
+.regle { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 8px 0; }
+.regle dt { font-weight: 900; color: var(--texte-doux); }
+.regle dd { margin: 0; }
+.note { font-size: 0.95rem; }
+.a-verifier { color: #b45309; font-size: 0.9rem; margin-top: 6px !important; }
+.source { color: #a0a0a0; font-size: 0.75rem; margin-top: 10px !important; }
+.badge-temps {
+  display: inline-block;
+  margin-bottom: 8px !important;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: var(--orange-clair);
+  color: #9a5b00;
+  font-size: 0.85rem;
+  font-weight: 900;
+}
+.carte-element.maitrise { border-color: var(--vert); box-shadow: 0 4px 0 var(--vert-fonce); }
+.etiquette-maitrise { color: var(--vert-fonce); font-size: 0.85rem; font-weight: 900; }
+
+.vide, .erreur {
+  padding: 28px;
+  background: var(--carte);
+  border: 2px dashed var(--bordure);
+  border-radius: 20px;
+  color: var(--texte-doux);
+  text-align: center;
   font-weight: 700;
 }
 
-.carte-element.maitrise { border-color: #9fd9bd; }
-.etiquette-maitrise { color: var(--debutant); font-size: 0.85rem; font-weight: 700; }
-
 /* ---------- 11. Mode « Répète après moi » ---------- */
-.bascule { display: inline-flex; margin-bottom: 14px; border: 1px solid var(--bordure); border-radius: 999px; overflow: hidden; }
-.bascule-option { padding: 8px 18px; border: none; background: var(--carte); font: inherit; cursor: pointer; }
-.bascule-option.actif { background: var(--texte); color: #fff; }
-
-.carte-repete {
-  padding: 20px;
-  margin-bottom: 14px;
+.carte-repete, .carte-question {
+  padding: 22px;
+  margin-bottom: 16px;
   background: var(--carte);
-  border: 1px solid var(--bordure);
-  border-radius: var(--rayon);
-  box-shadow: var(--ombre);
+  border: 2px solid var(--bordure);
+  border-radius: 22px;
+  box-shadow: 0 5px 0 var(--bordure);
 }
-.phrase-repete { margin: 0; font-size: 1.5rem; font-weight: 700; line-height: 1.4; }
-.traduction-repete { margin: 6px 0 14px; color: var(--texte-doux); font-style: italic; }
+.phrase-repete { margin: 0; font-size: 1.6rem; font-weight: 900; line-height: 1.4; }
+.traduction-repete { margin: 6px 0 16px; color: var(--texte-doux); font-style: italic; font-weight: 600; }
 .actions-ecoute, .navigation { display: flex; flex-wrap: wrap; gap: 10px; }
 .navigation { justify-content: space-between; margin: 18px 0; }
 
 .bouton-micro {
   width: 100%;
-  min-height: 64px;
-  border: none;
-  background: #e5484d;
+  min-height: 68px;
+  border-color: var(--rouge);
+  background: var(--rouge);
+  box-shadow: 0 5px 0 var(--rouge-fonce);
   color: #fff;
-  font-size: 1.25rem;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
-.resultat-repete { margin-top: 14px; }
-.score-repete { font-size: 1.3rem; font-weight: 800; margin: 0 0 6px; }
-.mots-compares { font-size: 1.35rem; line-height: 2; margin: 0; }
-.mot-juste { color: #157a4f; font-weight: 700; }
+.bouton-micro:disabled { opacity: 0.85; animation: ecoute 1.2s ease-in-out infinite; }
+@keyframes ecoute {
+  0%, 100% { box-shadow: 0 5px 0 var(--rouge-fonce), 0 0 0 0 rgba(255, 75, 75, 0.5); }
+  50% { box-shadow: 0 5px 0 var(--rouge-fonce), 0 0 0 12px rgba(255, 75, 75, 0); }
+}
+.resultat-repete { margin-top: 16px; }
+.score-repete { font-size: 1.4rem; font-weight: 900; margin: 0 0 6px; }
+.mots-compares { font-size: 1.4rem; line-height: 2.1; margin: 0; }
+.mot-juste { padding: 2px 6px; border-radius: 8px; background: var(--vert-clair); color: var(--vert-fonce); font-weight: 900; }
 .mot-rate {
-  padding: 0 4px;
+  padding: 2px 6px;
   border: none;
-  border-bottom: 2px dashed #c62828;
-  background: #fde8e8;
-  color: #c62828;
+  border-bottom: 3px solid var(--rouge);
+  border-radius: 8px;
+  background: var(--rouge-clair);
+  color: var(--rouge-fonce);
   font: inherit;
-  font-weight: 700;
+  font-weight: 900;
   cursor: pointer;
 }
 .entendu { color: var(--texte-doux); }
-.aide { color: var(--texte-doux); font-size: 0.95rem; }
+.aide { color: var(--texte-doux); font-size: 0.95rem; font-weight: 600; }
 .erreur-micro {
   padding: 12px 14px;
-  background: #fff4e5;
-  border: 1px solid #f5c48a;
-  border-radius: 12px;
-  color: #7a3e00;
+  background: var(--orange-clair);
+  border: 2px solid #ffd77a;
+  border-radius: 14px;
+  color: #7a4a00;
+  font-weight: 700;
 }
 
-/* ---------- 12. Fenêtre de réglages et messages ---------- */
+/* ---------- 12. Flashcards (carte centrée, grosse icône, deux boutons) ---------- */
+.zone-flashcard { perspective: 1200px; }
+.flashcard {
+  position: relative;
+  min-height: 340px;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.3, 0.7, 0.4, 1);
+}
+.flashcard.retournee { transform: rotateY(180deg); }
+.face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px 24px;
+  background: var(--carte);
+  border: 2px solid var(--bordure);
+  border-radius: 24px;
+  box-shadow: 0 6px 0 var(--bordure);
+  text-align: center;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: auto;
+}
+.verso { transform: rotateY(180deg); background: linear-gradient(#fff, var(--bleu-clair)); }
+.face p { margin: 0; }
+.face-icone {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--fond);
+  font-size: 2.1rem;
+  animation: flotte 3s ease-in-out infinite;
+}
+@keyframes flotte { 50% { transform: translateY(-5px); } }
+.face-consigne { color: var(--texte-doux); font-size: 0.9rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; }
+.face-texte { font-size: 1.7rem; font-weight: 900; line-height: 1.3; }
+.face-aide { color: var(--texte-doux); font-size: 0.85rem; font-weight: 600; }
+.face-exemple { font-weight: 800; }
+.face-note { font-size: 0.95rem; color: #555; }
+.face .ligne-ecoute { justify-content: center; }
+.reponses-flashcard { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
+.acceptButton { border-color: var(--vert); background: var(--vert); box-shadow: 0 4px 0 var(--vert-fonce); color: #fff; }
+.declineButton { border-color: #dadada; background: #dadada; box-shadow: 0 4px 0 #bdbdbd; color: #3c3c3c; }
+.score-final { font-size: 2.8rem; font-weight: 900; margin: 6px 0; text-align: center; color: var(--vert); }
+
+/* ---------- 13. Quiz ---------- */
+.consigne { margin: 0 0 6px; color: var(--texte-doux); font-weight: 900; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.04em; }
+.origine { margin: 0 0 8px; font-size: 0.85rem; color: var(--texte-doux); }
+.enonce { margin: 0 0 18px; font-size: 1.6rem; font-weight: 900; line-height: 1.35; }
+.enonce-phrase { font-size: 1.35rem; }
+.bouton-gros { font-size: 1.2rem; min-height: 64px; }
+.carte-question .actions-ecoute { margin-bottom: 18px; }
+.grille-choix { display: grid; gap: 12px; }
+.ligne-choix { display: flex; gap: 10px; align-items: center; }
+.choix-quiz { flex: 1; }
+.choix-quiz.choix-juste { --relief-fond: var(--vert-clair); --relief-bord: var(--vert); --relief-ombre: var(--vert-fonce); --relief-texte: var(--vert-fonce); }
+.choix-quiz.choix-faux  { --relief-fond: var(--rouge-clair); --relief-bord: var(--rouge); --relief-ombre: var(--rouge-fonce); --relief-texte: var(--rouge-fonce); }
+.choix-quiz.choix-juste .front { animation: rebond 0.35s; }
+.choix-quiz.choix-faux .front { animation: secoue 0.35s; }
+@keyframes rebond { 50% { transform: translateY(-4px) scale(1.03); } }
+@keyframes secoue { 25% { transform: translate(-6px, -4px); } 75% { transform: translate(6px, -4px); } }
+.zone-reponse { display: grid; gap: 12px; }
+
+/* La correction : un grand bandeau vert ou rouge, comme dans un jeu */
+.correction { margin-top: 16px; border-radius: 18px; }
+.correction:empty { display: none; }
+.correction-juste, .correction-faux { padding: 14px 16px; border: 2px solid; animation: monte 0.25s ease-out; }
+.correction-juste { background: var(--vert-clair); border-color: var(--vert); color: #2b6b00; }
+.correction-faux { background: var(--rouge-clair); border-color: var(--rouge); color: #a3001b; }
+@keyframes monte { from { opacity: 0; transform: translateY(10px); } }
+.correction p { margin: 6px 0; }
+.verdict { font-weight: 900; font-size: 1.25rem; }
+.a-ecouter { font-weight: 900; }
+.carte-question > .bouton-principal { width: 100%; margin-top: 16px; min-height: 56px; }
+.liste-erreurs { list-style: none; padding: 0; display: grid; gap: 10px; }
+.liste-erreurs li { padding: 10px 14px; background: var(--carte); border: 2px solid var(--bordure); border-radius: 14px; font-weight: 700; }
+.zone-quiz > .bouton { display: flex; width: 100%; margin-top: 12px; }
+
+/* ---------- 14. Félicitations : étoiles et message qui surgissent ---------- */
+.felicitations {
+  position: fixed;
+  left: 50%;
+  top: 84px;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--jaune), #ff9600);
+  box-shadow: 0 6px 0 #e07e00, 0 18px 30px -10px rgba(0, 0, 0, 0.35);
+  color: #fff;
+  font-weight: 900;
+  font-size: 1.15rem;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.15);
+  pointer-events: none;
+  animation: felicite 1.9s cubic-bezier(0.3, 0.7, 0.4, 1) forwards;
+}
+.felicitations .etoile {
+  display: inline-block;
+  animation: etoile 0.9s ease-out infinite alternate;
+  animation-delay: calc(var(--i) * 0.15s);
+}
+@keyframes felicite {
+  0% { opacity: 0; transform: translate(-50%, -20px) scale(0.6); }
+  15% { opacity: 1; transform: translate(-50%, 0) scale(1.08); }
+  25% { transform: translate(-50%, 0) scale(1); }
+  80% { opacity: 1; transform: translate(-50%, 0) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -16px) scale(0.95); }
+}
+@keyframes etoile {
+  from { transform: translateY(0) rotate(-12deg) scale(0.9); }
+  to { transform: translateY(-6px) rotate(12deg) scale(1.15); }
+}
+
+/* ---------- 15. Fenêtre de réglages et messages ---------- */
 .fenetre {
   width: min(92vw, 440px);
-  padding: 20px;
+  padding: 22px;
   border: none;
-  border-radius: var(--rayon);
+  border-radius: 22px;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  font-family: var(--police);
+  color: var(--texte);
 }
 .fenetre::backdrop { background: rgba(15, 20, 35, 0.45); }
-.fenetre h2 { margin-top: 0; }
-.groupe-choix { border: 1px solid var(--bordure); border-radius: 12px; margin: 0 0 12px; padding: 8px 14px 12px; }
-.groupe-choix legend { font-weight: 700; padding: 0 4px; }
-.choix { display: flex; align-items: center; gap: 8px; min-height: 40px; cursor: pointer; }
-.choix input { width: 20px; height: 20px; }
-.phrase-essai { font-weight: 600; margin: 0; }
+.fenetre h2 { margin-top: 0; font-weight: 900; }
+.groupe-choix { border: 2px solid var(--bordure); border-radius: 16px; margin: 0 0 12px; padding: 8px 14px 12px; }
+.groupe-choix legend { font-weight: 900; padding: 0 4px; }
+.choix { display: flex; align-items: center; gap: 8px; min-height: 40px; cursor: pointer; font-weight: 700; }
+.choix input { width: 20px; height: 20px; accent-color: var(--vert); }
+.phrase-essai { font-weight: 800; margin: 0; }
 .etat-voix { color: var(--texte-doux); font-size: 0.9rem; }
 
 .zone-messages {
@@ -343,116 +813,21 @@ a { color: var(--accent); }
   gap: 10px;
   align-items: flex-start;
   padding: 12px 14px;
-  border-radius: 12px;
-  background: #e8efff;
-  border: 1px solid #b9cdfa;
+  border-radius: 16px;
+  background: var(--bleu-clair);
+  border: 2px solid #a8dcf7;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
 }
-.message-attention { background: #fff4e5; border-color: #f5c48a; }
-.message-erreur { background: #fde8e8; border-color: #f2b3b3; }
+.message-attention { background: var(--orange-clair); border-color: #ffd77a; }
+.message-erreur { background: var(--rouge-clair); border-color: #ffb3b5; }
 .message-contenu { flex: 1; }
 .message-contenu p { margin: 4px 0 0; font-size: 0.95rem; }
 .message-fermer { border: none; background: none; font-size: 1.1rem; cursor: pointer; min-width: 32px; min-height: 32px; }
 
+/* ---------- 16. Pied de page (crédits des sources) ---------- */
+.pied-de-page { color: #a0a0a0; font-size: 0.78rem; }
 
-/* ---------- 13. Progression ---------- */
-.barre-progression {
-  display: block;
-  height: 6px;
-  margin-top: 6px;
-  background: var(--bordure);
-  border-radius: 999px;
-  overflow: hidden;
+/* Pour les personnes qui préfèrent moins d'animations (réglage du système) */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }
-.barre-remplie { display: block; height: 100%; background: var(--niveau, var(--debutant)); border-radius: 999px; }
-.carte-textes { flex: 1; display: flex; flex-direction: column; }
-.raccourcis { margin: 20px 0 8px; }
-.raccourcis .bouton { display: inline-flex; align-items: center; text-decoration: none; }
-.bouton-large { display: flex; align-items: center; justify-content: center; margin-bottom: 14px; text-decoration: none; }
-.lien-discret { margin-top: 18px; border: none; background: none; color: var(--texte-doux); text-decoration: underline; font: inherit; font-size: 0.85rem; cursor: pointer; }
-.sous-titre { font-size: 1.2rem; margin: 18px 0 8px; }
-
-/* ---------- 14. Flashcards ---------- */
-.zone-flashcard { perspective: 1200px; }
-.flashcard {
-  position: relative;
-  min-height: 300px;
-  cursor: pointer;
-  transform-style: preserve-3d;
-  transition: transform 0.5s;
-}
-.flashcard.retournee { transform: rotateY(180deg); }
-.face {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 10px;
-  padding: 24px;
-  background: var(--carte);
-  border: 1px solid var(--bordure);
-  border-radius: var(--rayon);
-  box-shadow: var(--ombre);
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-  overflow: auto;
-}
-.verso { transform: rotateY(180deg); background: #f3f8ff; }
-.face p { margin: 0; }
-.face-consigne { color: var(--texte-doux); font-size: 0.9rem; font-weight: 600; }
-.face-texte { font-size: 1.6rem; font-weight: 800; line-height: 1.3; }
-.recto .face-texte { text-align: center; }
-.face-aide { color: var(--texte-doux); font-size: 0.85rem; text-align: center; }
-.face-exemple { font-weight: 600; }
-.face-note { font-size: 0.95rem; }
-.reponses-flashcard { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
-.bouton-savais { background: #e3f6ec; border-color: #9fd9bd; }
-.bouton-revoir { background: #fff4e5; border-color: #f5c48a; }
-.score-final { font-size: 2.4rem; font-weight: 800; margin: 10px 0; text-align: center; }
-
-/* ---------- 15. Quiz ---------- */
-.carte-question {
-  padding: 20px;
-  background: var(--carte);
-  border: 1px solid var(--bordure);
-  border-radius: var(--rayon);
-  box-shadow: var(--ombre);
-}
-.consigne { margin: 0 0 6px; color: var(--texte-doux); font-weight: 700; }
-.origine { margin: 0 0 8px; font-size: 0.85rem; color: var(--texte-doux); }
-.enonce { margin: 0 0 16px; font-size: 1.5rem; font-weight: 800; line-height: 1.35; }
-.enonce-phrase { font-size: 1.3rem; }
-.bouton-gros { font-size: 1.2rem; min-height: 60px; }
-.carte-question .actions-ecoute { margin-bottom: 16px; }
-.grille-choix { display: grid; gap: 10px; }
-.ligne-choix { display: flex; gap: 8px; align-items: center; }
-.choix-quiz {
-  flex: 1;
-  min-height: 54px;
-  padding: 10px 14px;
-  border: 2px solid var(--bordure);
-  border-radius: 12px;
-  background: var(--carte);
-  color: var(--texte);
-  font: inherit;
-  font-weight: 600;
-  text-align: left;
-  cursor: pointer;
-}
-.choix-quiz:hover:not(:disabled) { border-color: var(--accent); }
-.choix-quiz:disabled { cursor: default; opacity: 0.7; }
-.choix-quiz.choix-juste { border-color: #1f9d6b; background: #e3f6ec; opacity: 1; }
-.choix-quiz.choix-faux { border-color: #c62828; background: #fde8e8; opacity: 1; }
-.zone-reponse { display: grid; gap: 10px; }
-.correction { margin-top: 14px; padding: 0 14px; border-radius: 12px; }
-.correction:empty { display: none; }
-.correction-juste { background: #e3f6ec; padding: 12px 14px; }
-.correction-faux { background: #fde8e8; padding: 12px 14px; }
-.correction p { margin: 6px 0; }
-.verdict { font-weight: 800; font-size: 1.1rem; }
-.a-ecouter { font-weight: 700; }
-.carte-question > .bouton-principal { width: 100%; margin-top: 14px; }
-.liste-erreurs { list-style: none; padding: 0; display: grid; gap: 8px; }
-.liste-erreurs li { padding: 8px 12px; background: var(--carte); border: 1px solid var(--bordure); border-radius: 12px; }
-.zone-quiz > .bouton { display: block; width: 100%; margin-top: 10px; }

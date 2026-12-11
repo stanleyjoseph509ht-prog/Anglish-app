@@ -10,7 +10,15 @@
   <!-- Barre du haut : retour à l'accueil et réglages de la voix -->
   <header class="barre">
     <a href="#/" class="barre-titre">🗣️ <span class="titre-long">Parler anglais</span></a>
-    <a href="#/erreurs" class="barre-lien">📝 Mes erreurs</a>
+    <!-- Égaliseur : ses barres bougent pendant que la voix parle (voir style.css) -->
+    <section class="egaliseur" aria-hidden="true">
+      <div class="slider" style="--i:0"></div>
+      <div class="slider" style="--i:1"></div>
+      <div class="slider" style="--i:2"></div>
+      <div class="slider" style="--i:3"></div>
+      <div class="slider" style="--i:4"></div>
+    </section>
+    <a href="#/erreurs" class="barre-lien">📝 <span class="titre-long">Mes erreurs</span></a>
     <!-- Réécouter la dernière chose lue (caché tant que rien n'a été lu) -->
     <button type="button" id="bouton-repeter" class="bouton-icone bouton-repeter" hidden>🔁 Répéter</button>
     <button type="button" id="bouton-reglages" class="bouton-icone" aria-label="Réglages de la voix" title="Réglages de la voix">⚙️</button>
@@ -19,7 +27,10 @@
   <!-- Une seule page HTML : JavaScript affiche l'écran demandé
        (accueil, section, flashcards, quiz...) dans <main>. -->
   <main id="app">
-    <p>Chargement…</p>
+    <div class="zone-mascotte chargement">
+      <div class="mascotte" aria-hidden="true"></div>
+      <p class="bulle">Chargement…</p>
+    </div>
   </main>
 
   <footer class="pied-de-page">

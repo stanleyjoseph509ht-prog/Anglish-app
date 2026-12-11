@@ -233,6 +233,7 @@ const Micro = (() => {
         }
       }
       const rates = resultat.mots.filter((m) => m.compte && !m.ok).map((m) => m.texte.replace(/[^\w'’-]/g, ""));
+      if (resultat.score >= 90) feliciter(resultat.score === 100 ? "Perfect!" : "Great!");
       const appreciation = resultat.score === 100 ? "🎉 Parfait !" : resultat.score >= 70 ? "👍 Presque !" : "💪 Encore un essai ?";
       zoneResultat.replaceChildren(
         el("p", "score-repete", `${appreciation} ${resultat.score} %`),

@@ -130,6 +130,7 @@ const Voix = (() => {
       };
       // Cas 2 : il ne le dit pas (certaines voix de Chrome) : on estime le moment de chaque mot.
       enonce.onstart = () => {
+        document.body.classList.add("voix-active"); // fait bouger l'égaliseur de la barre du haut
         if (!mots.length) return;
         const debut = performance.now();
         const msParCaractere = 70 / enonce.rate;
@@ -141,6 +142,7 @@ const Voix = (() => {
       };
       const terminer = () => {
         clearInterval(minuteur);
+        document.body.classList.remove("voix-active");
         surligner(mots, null);
         enCours = null;
         resoudre();
@@ -156,6 +158,7 @@ const Voix = (() => {
   }
 
   function arreter() {
+    document.body.classList.remove("voix-active");
     if (synthese) synthese.cancel();
   }
 

@@ -71,3 +71,58 @@ function afficherMessage(titre, texte, type = "info") {
   boite.append(contenu, bouton("✕", "message-fermer", () => boite.remove()));
   zone.append(boite);
 }
+
+// ---------------------------------------------------------------------------
+// Éléments du style « jeu » (voir style.css, partie « Style ludique »)
+// ---------------------------------------------------------------------------
+
+// Un gros bouton en relief : une couche du dessous (back) et une du dessus (front).
+// Quand on appuie, la couche du dessus descend : on a l'impression d'enfoncer une touche.
+function boutonRelief(texte, classe, action) {
+  const b = el("button", "bouton-relief " + (classe || ""));
+  b.type = "button";
+  b.append(el("span", "back"), el("span", "front", texte));
+  b.addEventListener("click", action);
+  return b;
+}
+
+// La mascotte : une petite tête d'ours dessinée en CSS, qui bouge la tête.
+// « bulle » (facultatif) : ce qu'elle dit, dans une bulle de bande dessinée.
+function mascotte(bulle, classe) {
+  const zone = el("div", "zone-mascotte " + (classe || ""));
+  const tete = el("div", "mascotte");
+  tete.setAttribute("aria-hidden", "true");
+  zone.append(tete);
+  if (bulle) zone.append(el("p", "bulle", bulle));
+  return zone;
+}
+
+// Une barre d'avancement (quiz, flashcards) : « valeur » sur « total ».
+function barreAvancement(valeur, total) {
+  const barre = el("div", "barre-avancement");
+  const remplie = el("div", "barre-avancement-remplie");
+  remplie.style.width = (total ? Math.round((100 * valeur) / total) : 0) + "%";
+  barre.append(remplie);
+  barre.setAttribute("role", "progressbar");
+  barre.setAttribute("aria-valuemin", "0");
+  barre.setAttribute("aria-valuemax", String(total));
+  barre.setAttribute("aria-valuenow", String(valeur));
+  return barre;
+}
+
+// Petite fête à l'écran : trois étoiles et un message qui apparaissent puis s'effacent.
+const MOTS_BRAVO = ["Bravo !", "Excellent !", "Bien joué !", "Parfait !", "Super !", "Great job!", "Well done!"];
+function feliciter(message) {
+  const ancienne = document.querySelector(".felicitations");
+  if (ancienne) ancienne.remove();
+  const boite = el("div", "felicitations");
+  boite.setAttribute("role", "status");
+  for (let i = 0; i < 3; i++) {
+    const etoile = el("span", "etoile", "⭐");
+    etoile.style.setProperty("--i", i);
+    boite.append(etoile);
+  }
+  boite.append(el("span", "felicitations-texte", message || MOTS_BRAVO[Math.floor(Math.random() * MOTS_BRAVO.length)]));
+  document.body.append(boite);
+  setTimeout(() => boite.remove(), 1900);
+}

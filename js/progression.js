@@ -106,6 +106,11 @@ const Progression = (() => {
     return Object.entries(etat.erreurs).map(([id, e]) => ({ id, ...e }));
   }
 
+  // Toutes les parties de quiz, de la plus ancienne à la plus récente (pour la courbe de l'accueil).
+  function toutesLesParties() {
+    return Object.values(etat.parties).flat().sort((a, b) => a.date.localeCompare(b.date));
+  }
+
   function reinitialiser() {
     etat = { elements: {}, erreurs: {}, parties: {} };
     sauver();
@@ -113,6 +118,6 @@ const Progression = (() => {
 
   return {
     noterReponse, noterRepetition, estMaitrise, noterPartie, parties,
-    resumeSection, resumeNiveau, erreurs, reinitialiser,
+    resumeSection, resumeNiveau, erreurs, toutesLesParties, reinitialiser,
   };
 })();

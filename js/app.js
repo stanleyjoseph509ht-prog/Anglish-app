@@ -21,6 +21,8 @@ const NIVEAUX = [
   { id: "advanced",     fichier: "data/advanced.json",     description: "Réunions et échanges formels" },
 ];
 
+const ICONES_NIVEAUX = { beginner: "🌱", intermediate: "🚀", advanced: "🎩" };
+
 const ICONES_SECTIONS = {
   adverbes: "⏱️",
   adjectifs: "🎨",
@@ -67,16 +69,26 @@ async function chargerNiveau(niveauId) {
 // ---------------------------------------------------------------------------
 
 async function afficherAccueil() {
-  const titre = el("h1", "titre", "Parler anglais");
-  const intro = el("p", "intro", "Choisis ton niveau pour commencer.");
-  const liste = el("nav", "liste-niveaux");
+  const hero = el("section", "accueil-hero");
+  const textes = el("div", "accueil-textes");
+  textes.append(
+    el("h1", "titre", "Parler anglais"),
+    el("p", "intro", "Écoute, répète, joue : 900 mots et phrases pour parler avec assurance."),
+  );
+  hero.append(mascotte("Hello! Prêt à parler anglais aujourd'hui ?"), textes);
 
+  const liste = el("nav", "liste-niveaux");
+  let maitrisesTotal = 0;
+  let elementsTotal = 0;
   for (const niveau of NIVEAUX) {
     const donnees = await chargerNiveau(niveau.id);
     const resume = Progression.resumeNiveau(niveau.id, donnees);
+    maitrisesTotal += resume.maitrises;
+    elementsTotal += resume.total;
 
     const carte = lien("#/" + niveau.id, "carte-niveau niveau-" + niveau.id);
     carte.append(
+      el("span", "carte-niveau-icone", ICONES_NIVEAUX[niveau.id]),
       el("span", "badge-cecrl", donnees.cecrl),
       el("span", "carte-titre", donnees.titre),
       el("span", "carte-texte", niveau.description),
@@ -86,10 +98,6 @@ async function afficherAccueil() {
     liste.append(carte);
   }
 
-  const nbErreurs = Progression.erreurs().length;
-  const raccourcis = el("div", "raccourcis");
-  raccourcis.append(lien("#/erreurs", "bouton", `📝 Refaire mes erreurs (${nbErreurs})`));
-
   const remiseAZero = bouton("Remettre ma progression à zéro", "lien-discret", () => {
     if (confirm("Effacer toute ta progression (éléments maîtrisés, scores, erreurs) ?")) {
       Progression.reinitialiser();
@@ -97,7 +105,93 @@ async function afficherAccueil() {
     }
   });
 
-  afficher(titre, intro, liste, raccourcis, remiseAZero);
+  afficher(hero, el("h2", "sous-titre", "Choisis ton niveau"), liste,
+    carteStats(maitrisesTotal, elementsTotal), remiseAZero);
+}
+
+// La carte sombre « Ma progression » : éléments maîtrisés, erreurs, et la courbe des derniers quiz.
+function carteStats(maitrises, total) {
+  const nbErreurs = Progression.erreurs().length;
+  const parties = Progression.toutesLesParties().slice(-12);
+  const pourcents = parties.map((p) => Math.round((100 * p.score) / p.total));
+
+  const carte = el("section", "carte-stats");
+  carte.append(el("div", "stats-halo"));
+  const contenu = el("div", "stats-contenu");
+
+  // En-tête : icône + titre
+  const entete = el("div", "stats-entete");
+  const icone = el("div", "stats-icone", "📊");
+  const titres = el("div");
+  titres.append(
+    el("p", "stats-titre", "Ma progression"),
+    el("p", "stats-sous-titre", parties.length ? `${parties.length} quiz récent${parties.length > 1 ? "s" : ""}` : "Aucun quiz pour l'instant"),
+  );
+  entete.append(icone, titres);
+
+  // Deux colonnes de chiffres
+  const colonnes = el("div", "stats-colonnes");
+  const col1 = el("div", "stats-colonne");
+  col1.append(
+    el("p", "stats-label", "Maîtrisés"),
+    el("p", "stats-valeur", `${maitrises} / ${total}`),
+    el("p", "stats-evolution positif", (total ? Math.round((100 * maitrises) / total) : 0) + " % du programme"),
+  );
+  const col2 = el("div", "stats-colonne");
+  const moyenne = pourcents.length ? Math.round(pourcents.reduce((a, b) => a + b, 0) / pourcents.length) : null;
+  col2.append(
+    el("p", "stats-label", "Quiz"),
+    el("p", "stats-valeur", moyenne === null ? "—" : moyenne + " %"),
+    el("p", "stats-evolution " + (nbErreurs ? "negatif" : "positif"), compter(nbErreurs, "erreur") + " à revoir"),
+  );
+  colonnes.append(col1, col2);
+
+  contenu.append(entete, colonnes, courbeScores(pourcents));
+
+  const pied = el("div", "stats-pied");
+  pied.append(lien("#/erreurs", "stats-bouton", `📝 Refaire mes erreurs (${nbErreurs})`));
+  contenu.append(pied);
+
+  carte.append(contenu);
+  return carte;
+}
+
+// La courbe des derniers scores (en %), dessinée en SVG.
+function courbeScores(pourcents) {
+  const zone = el("div", "stats-courbe");
+  if (pourcents.length < 2) {
+    zone.append(el("p", "stats-vide", "Fais au moins deux quiz pour voir ta courbe de progression 📈"));
+    return zone;
+  }
+  const NS = "http://www.w3.org/2000/svg";
+  const points = pourcents.map((p, i) => [(300 * i) / (pourcents.length - 1), 90 - p * 0.8]);
+  const ligne = points.map(([x, y], i) => (i ? "L" : "M") + x.toFixed(1) + "," + y.toFixed(1)).join(" ");
+
+  const svg = document.createElementNS(NS, "svg");
+  svg.setAttribute("viewBox", "0 0 300 100");
+  svg.setAttribute("preserveAspectRatio", "none");
+  svg.setAttribute("aria-label", "Scores des derniers quiz : " + pourcents.join(" %, ") + " %");
+  svg.innerHTML = `<defs><linearGradient id="degrade-courbe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a3e635" stop-opacity="0.25"></stop>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"></stop></linearGradient></defs>`;
+  const aire = document.createElementNS(NS, "path");
+  aire.setAttribute("d", ligne + " L300,100 L0,100 Z");
+  aire.setAttribute("fill", "url(#degrade-courbe)");
+  const trait = document.createElementNS(NS, "path");
+  trait.setAttribute("d", ligne);
+  trait.setAttribute("fill", "none");
+  trait.setAttribute("stroke", "#a3e635");
+  trait.setAttribute("stroke-width", "2");
+  trait.setAttribute("vector-effect", "non-scaling-stroke");
+  svg.append(aire, trait);
+
+  // Le point lumineux sur le dernier score
+  const [x, y] = points[points.length - 1];
+  const point = el("div", "stats-point");
+  point.style.left = (x / 3) + "%";
+  point.style.top = y + "%";
+  zone.append(svg, point);
+  return zone;
 }
 
 // Une petite barre qui se remplit selon le nombre d'éléments maîtrisés.
@@ -122,11 +216,11 @@ async function afficherNiveau(niveauId) {
   const entete = el("header", "entete niveau-" + niveauId);
   entete.append(
     lienRetour("#/", "Niveaux"),
-    el("h1", "titre", donnees.titre),
+    el("h1", "titre", ICONES_NIVEAUX[niveauId] + " " + donnees.titre),
     el("p", "intro", `Niveau ${donnees.cecrl} · ✅ ${resume.maitrises} / ${resume.total} maîtrisés`),
   );
 
-  const liste = el("nav", "liste-sections");
+  const liste = el("nav", "liste-sections niveau-" + niveauId);
   for (const section of donnees.sections) {
     const r = Progression.resumeSection(niveauId, section);
     const carte = lien("#/" + niveauId + "/" + section.id, "carte-section");
@@ -186,7 +280,9 @@ async function afficherSection(niveauId, sectionId, modeId = "") {
     const mode = modesDisponibles().find((m) => m.id === modeId);
     if (!mode) throw new Error("Ce mode n'existe pas : " + modeId);
     if (section.elements.length === 0) throw new Error("Cette section est encore vide.");
-    afficher(...mode.ecran(niveauId, donnees, section), barreModes(niveauId, sectionId, modeId));
+    // Les onglets des modes juste sous l'en-tête, puis le contenu du mode.
+    const [entete, ...contenu] = mode.ecran(niveauId, donnees, section);
+    afficher(entete, barreModes(niveauId, sectionId, modeId), ...contenu);
     return;
   }
 
