@@ -1,0 +1,37 @@
+{
+  "niveau": "beginner",
+  "titre": "Débutant",
+  "cecrl": "A1-A2",
+  "sections": [
+    {
+      "id": "adverbes",
+      "titre": "Adverbes",
+      "elements": []
+    },
+    {
+      "id": "adjectifs",
+      "titre": "Adjectifs",
+      "elements": []
+    },
+    {
+      "id": "prepositions",
+      "titre": "Prépositions",
+      "elements": []
+    },
+    {
+      "id": "verbes",
+      "titre": "Verbes essentiels",
+      "elements": []
+    },
+    {
+      "id": "temps",
+      "titre": "Temps (tenses)",
+      "elements": []
+    },
+    {
+      "id": "salutations",
+      "titre": "Salutations et politesse",
+      "elements": []
+    }
+  ]
+}
