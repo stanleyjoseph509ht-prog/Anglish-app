@@ -4,7 +4,7 @@ Tout le contenu de l'app vient des sources ouvertes ci-dessous. Rien n'est inven
 Les fichiers bruts téléchargés sont dans `sources-brutes/` (non envoyé sur GitHub).
 
 ## Open English WordNet
-- Utilisé pour : synonymes, antonymes
+- Utilisé pour : non utilisé pour le moment (gardé pour plus tard)
 - Lien : https://github.com/globalwordnet/english-wordnet (site : https://en-word.net/)
 - Version : 2025 Edition (tag git `2025-edition`)
 - Licence : Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
@@ -33,3 +33,17 @@ Les fichiers bruts téléchargés sont dans `sources-brutes/` (non envoyé sur G
 - Version : 3.1.1
 - Licence : code sous Apache 2.0 ; données sous Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
 - Crédit : Robyn Speer, wordfreq (données issues notamment de Google Books Ngrams, Wikipedia, OpenSubtitles et d'autres corpus)
+
+## CEFR-J Vocabulary Profile et Octanove Vocabulary Profile C1/C2
+- Utilisé pour : choisir les mots selon leur niveau CECRL (A1-A2 Débutant, B1-B2 Intermédiaire, C1 Soutenu)
+- Lien : https://github.com/openlanguageprofiles/olp-en-cefrj
+- Fichiers : `cefrj-vocabulary-profile-1.5.csv`, `octanove-vocabulary-profile-c1c2-1.0.csv`
+- Licence : CEFR-J utilisable gratuitement (y compris commercialement) avec citation ;
+  Octanove sous Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+- Crédit : The CEFR-J Wordlist Version 1.5, compiled by Yukio Tono, Tokyo University of Foreign Studies ;
+  Octanove Vocabulary Profile C1/C2 1.0, Octanove Labs
+
+## Ce qui est rédigé par l'assistant
+- Les notes d'usage (registre, pièges) et les règles des temps (formation, usage).
+- Chaque élément l'indique dans son champ `sources`. Une traduction qui ne vient
+  d'aucune source est marquée « rédigé par l'assistant ».

@@ -31,7 +31,758 @@
     {
       "id": "salutations",
       "titre": "Salutations et politesse",
-      "elements": []
+      "elements": [
+        {
+          "id": "beg-salutations-001",
+          "en": "Hello",
+          "fr": "Bonjour",
+          "exemple_en": "Hello. Is this the Gotos' residence?",
+          "exemple_fr": "Bonjour. Est-ce la maison des Goto ?",
+          "note": "Neutre, à toute heure. Au téléphone, « Hello? » = « Allô ? ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #30975 (CN) / #392038 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-002",
+          "en": "Hi",
+          "fr": "Salut",
+          "exemple_en": "Hi, you asked for a new password.",
+          "exemple_fr": "Salut, tu as demandé un nouveau mot de passe.",
+          "note": "Familier mais très courant, même avec des collègues.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #13572329 (rul) / #13418715 (Rovo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-003",
+          "en": "Good morning",
+          "fr": "Bonjour (le matin)",
+          "exemple_en": "Good morning. It's time to wake up.",
+          "exemple_fr": "Bonjour. Il est temps de se réveiller.",
+          "note": "Le matin seulement, jusqu'à midi environ.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #64917 (CK) / #2300377 (Zaghawa)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-004",
+          "en": "Good afternoon",
+          "fr": "Bonjour (l'après-midi)",
+          "exemple_en": "Good afternoon, this is Mrs. Müller.",
+          "exemple_fr": "Bonjour, c'est Madame Müller.",
+          "note": "De midi à 18 h environ ; un peu plus poli que Hello.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #13838197 (Ioan_Cristian) / #13838200 (Ioan_Cristian)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-005",
+          "en": "Good evening",
+          "fr": "Bonsoir",
+          "exemple_en": "Good evening! Our restaurant proposes different appetizers.",
+          "exemple_fr": "Bonsoir ! Notre restaurant propose différentes entrées.",
+          "note": "Pour saluer en arrivant le soir, pas pour partir.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #14072605 (Ioan_Cristian) / #14072606 (Ioan_Cristian)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-006",
+          "en": "Good night",
+          "fr": "Bonne nuit",
+          "exemple_en": "I'm going to bed. Good night.",
+          "exemple_fr": "Je vais au lit. Bonne nuit.",
+          "note": "Piège : seulement pour partir ou aller dormir, jamais pour saluer.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2496951 (CK) / #8107369 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-007",
+          "en": "How are you?",
+          "fr": "Comment vas-tu ?",
+          "exemple_en": "\"How are you?\" \"I can't complain.\"",
+          "exemple_fr": "« Comment vas-tu ? » « Je ne peux pas me plaindre. »",
+          "note": "Question rituelle : on répond court (« Fine, thanks »), pas en détail.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #884471 (CK) / #7696166 (Maxence)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-008",
+          "en": "I'm fine",
+          "fr": "Je vais bien",
+          "exemple_en": "Stop fussing over me. I'm fine.",
+          "exemple_fr": "Arrêtez de vous tracasser pour moi. Je vais bien.",
+          "note": "Réponse habituelle ; ajoute « thanks » et « and you? ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1860600 (CK) / #11258263 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-009",
+          "en": "Nice to meet you",
+          "fr": "Enchanté de vous rencontrer",
+          "exemple_en": "My name's Cyril. Nice to meet you.",
+          "exemple_fr": "Je m’appelle Cyril. Enchanté !",
+          "note": "Seulement à la première rencontre.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba #398770 (pochy)",
+            "exemple": "Tatoeba #1346838 (CN) / #374027 (zmoo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-010",
+          "en": "Nice to see you",
+          "fr": "Je suis heureux de vous rencontrer à nouveau.",
+          "exemple_en": "It's nice to see you smile again.",
+          "exemple_fr": "Ça fait plaisir de te voir sourire à nouveau.",
+          "note": "Pour quelqu'un que tu connais déjà (pas « meet »).",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #32688 / #13434 (dominiko)",
+            "exemple": "Tatoeba #10682328 (CK) / #12174663 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-011",
+          "en": "My name is",
+          "fr": "Je m'appelle",
+          "exemple_en": "My name is Tom, and this is Mary.",
+          "exemple_fr": "Je m'appelle Tom et voici Marie.",
+          "note": "À l'oral, « I'm Paul » est plus naturel que « My name is Paul ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5640521 (CK) / #8332347 (theachaean)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-012",
+          "en": "What's your name?",
+          "fr": "Quel est ton nom ?",
+          "exemple_en": "Hi, my name is Tom. What's your name?",
+          "exemple_fr": "Salut, je suis Tom. Quel est ton nom ?",
+          "note": "Direct ; plus poli : « Sorry, what was your name again? »",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba #408293 / #1097924 (nimfeo)",
+            "exemple": "Tatoeba #7587437 (Hybrid) / #7644765 (tras)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-013",
+          "en": "Where are you from?",
+          "fr": "D'où viens-tu ?",
+          "exemple_en": "\"Where are you from?\" \"I come from England.\"",
+          "exemple_fr": "« D'où venez-vous ? » « Je viens d' Angleterre. »",
+          "note": "Piège : « from » se place à la fin de la question.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6089453 (AsaeP) / #6085242 (christian63)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-014",
+          "en": "See you later",
+          "fr": "À plus tard",
+          "exemple_en": "Mary says, \"See you later!\"",
+          "exemple_fr": "Marie dit : « À plus tard ! »",
+          "note": "Se dit même si on ne se revoit pas le jour même.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #12907591 (rul) / #10692649 (AutoBot)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-015",
+          "en": "See you tomorrow",
+          "fr": "À demain",
+          "exemple_en": "Good night, Tatoeba. See you tomorrow.",
+          "exemple_fr": "Bonne nuit, Tatoeba. À demain.",
+          "note": "Pas de « to » : « see you tomorrow », jamais « to tomorrow ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1698425 (Amastan) / #10733706 (megamanenm)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-016",
+          "en": "See you soon",
+          "fr": "À bientôt",
+          "exemple_en": "Good day. See you soon.",
+          "exemple_fr": "Bonne journée. À bientôt.",
+          "note": "Pour quelqu'un qu'on reverra bientôt.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #53177 (auteur inconnu) / #11737 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-017",
+          "en": "Goodbye",
+          "fr": "Au revoir",
+          "exemple_en": "Goodbye, my friend.",
+          "exemple_fr": "Au revoir, mon ami.",
+          "note": "Un peu formel ; à l'oral on dit souvent « Bye ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #12581694 (Adelpa) / #12581225 (Adelpa)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-018",
+          "en": "Bye",
+          "fr": "Salut ! (en partant)",
+          "exemple_en": "I have to go now. Bye!",
+          "exemple_fr": "Je dois y aller maintenant. Salut !",
+          "note": "Familier, très courant pour partir ; « Bye-bye » aussi.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2093311 (gleki) / #11165612 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-019",
+          "en": "Have a nice day",
+          "fr": "Bonne journée",
+          "exemple_en": "Have a nice day, Tom.",
+          "exemple_fr": "Bonne journée, Tom.",
+          "note": "Très courant dans les magasins et au travail.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3371184 (CK) / #6465455 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-020",
+          "en": "Take care",
+          "fr": "Prends soin de toi",
+          "exemple_en": "Get well soon. Take care.",
+          "exemple_fr": "Prompt rétablissement. Prends soin de toi.",
+          "note": "Pour dire au revoir à un proche ; chaleureux.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #13890489 (carlosalberto) / #13890494 (carlosalberto)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-021",
+          "en": "Thank you",
+          "fr": "Merci",
+          "exemple_en": "No, thank you. I'm just looking around.",
+          "exemple_fr": "Non merci, je ne fais que regarder.",
+          "note": "Plus complet que « Thanks » ; marche partout.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #66817 (CK) / #389615 (Scott)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-022",
+          "en": "Thanks",
+          "fr": "Merci ! (familier)",
+          "exemple_en": "Thanks, Tom. You're a real friend.",
+          "exemple_fr": "Merci, Tom. Tu es un vrai ami.",
+          "note": "Plus familier que « Thank you ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3216292 (Hybrid) / #3216702 (Dreamk33)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-023",
+          "en": "Thank you very much",
+          "fr": "Merci beaucoup",
+          "exemple_en": "\"Thank you very much.\" \"You're very welcome.\"",
+          "exemple_fr": "« Merci beaucoup. » « Tout le plaisir est pour moi. »",
+          "note": "Pour un vrai service rendu.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5879585 (OsoHombre) / #11255973 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-024",
+          "en": "Thanks a lot",
+          "fr": "Un grand merci",
+          "exemple_en": "Thanks a lot. I appreciate that.",
+          "exemple_fr": "Merci beaucoup. Je t'en sais gré.",
+          "note": "Attention : avec un ton ironique, ça veut dire le contraire.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3791346 (Hybrid) / #3793213 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-025",
+          "en": "You're welcome",
+          "fr": "De rien",
+          "exemple_en": "\"Thank you for everything.\" \"You're welcome.\"",
+          "exemple_fr": "« Merci pour tout. » « Pas de quoi. »",
+          "note": "Réponse standard à « Thank you ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2783888 (CK) / #11255618 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-026",
+          "en": "No problem",
+          "fr": "Pas de problème",
+          "exemple_en": "No problem! I like to help you!",
+          "exemple_fr": "Pas de problème ! J'aime vous aider !",
+          "note": "Réponse décontractée à « Thank you ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #14038789 (Ioan_Cristian) / #14038790 (Ioan_Cristian)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-027",
+          "en": "Sorry",
+          "fr": "Désolé(e)",
+          "exemple_en": "Sorry, I've got my hands full now.",
+          "exemple_fr": "Désolé, j'ai les mains pleines à l'instant.",
+          "note": "Aussi « Sorry? » (ton montant) pour faire répéter.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #51490 (CK) / #1364028 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-028",
+          "en": "I'm sorry",
+          "fr": "Je suis désolé(e)",
+          "exemple_en": "I'm sorry, but I'm already dating someone.",
+          "exemple_fr": "Je suis désolée mais j'ai déjà un petit ami.",
+          "note": "Pour une vraie excuse ; « I'm so sorry » renforce.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2240039 (CK) / #2266783 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-029",
+          "en": "Excuse me",
+          "fr": "Excusez-moi",
+          "exemple_en": "Excuse me, but can you help me?",
+          "exemple_fr": "Pardon, voulez-vous m'aider?",
+          "note": "Avant de déranger (« Excuse me, where is… ») ; « Sorry » après.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #51443 (CK) / #1992055 (User19745)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-030",
+          "en": "Please",
+          "fr": "S'il vous plaît",
+          "exemple_en": "Could I see you a minute, please?",
+          "exemple_fr": "Pourrais-je vous voir une minute, s'il vous plaît ?",
+          "note": "Indispensable : une demande sans « please » sonne brusque.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #33054 (CK) / #6069325 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-031",
+          "en": "Yes, please",
+          "fr": "Oui, s'il te plaît.",
+          "exemple_en": "\"Shall I close the window?\" \"Yes, please.\"",
+          "exemple_fr": "« Veux-tu que je ferme la fenêtre ? » « Oui, s'il te plaît. »",
+          "note": "Pour accepter une offre ; « Yes » seul peut sembler sec.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #687874 / #815578 (GeeZ)",
+            "exemple": "Tatoeba #73616 (CK) / #11245738 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-032",
+          "en": "No, thank you",
+          "fr": "Non, merci.",
+          "exemple_en": "No, thank you. I don't drink coffee.",
+          "exemple_fr": "Non merci, je ne bois pas de café.",
+          "note": "Pour refuser poliment ; plus familier : « No, thanks ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba #31390 / #10658 (lilygilder)",
+            "exemple": "Tatoeba #2534593 (_undertoad) / #914151 (sysko)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-033",
+          "en": "Welcome",
+          "fr": "Bienvenue",
+          "exemple_en": "Welcome, everyone.",
+          "exemple_fr": "Bienvenue tout le monde.",
+          "note": "« Welcome to… » : on accueille quelqu'un dans un lieu.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5036619 (AlanF_US) / #8419572 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-034",
+          "en": "Come in",
+          "fr": "Entrez",
+          "exemple_en": "Come in. The door is open.",
+          "exemple_fr": "Entre. La porte est ouverte.",
+          "note": "Quand on frappe à la porte ; « Come in, please » est plus poli.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba #1157672 (sacredceltic)",
+            "exemple": "Tatoeba #1905347 (Dejo) / #1907815 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-035",
+          "en": "Sit down",
+          "fr": "Asseyez-vous",
+          "exemple_en": "Sit down, please!",
+          "exemple_fr": "Veuillez vous asseoir !",
+          "note": "Seul, ça peut sonner comme un ordre : dis « Please sit down ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba #1157654 (sacredceltic)",
+            "exemple": "Tatoeba #2425716 (bionicboy) / #4593192 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-036",
+          "en": "Happy birthday",
+          "fr": "Joyeux anniversaire",
+          "exemple_en": "Happy birthday, Dad.",
+          "exemple_fr": "Joyeux anniversaire, papa.",
+          "note": "« Birthday » = jour de naissance seulement.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2650904 (meerkat) / #8648904 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-037",
+          "en": "Merry Christmas",
+          "fr": "Joyeux Noël",
+          "exemple_en": "Merry Christmas, everybody!",
+          "exemple_fr": "Joyeux Noël à tous !",
+          "note": "« Happy Christmas » se dit aussi au Royaume-Uni.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6556054 (BHO) / #7663921 (Katastrauff)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-038",
+          "en": "Happy New Year",
+          "fr": "Bonne année",
+          "exemple_en": "Happy New Year, Tom.",
+          "exemple_fr": "Bonne année, Tom.",
+          "note": "Se dit autour du 1er janvier.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5425622 (CK) / #7610137 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-039",
+          "en": "Congratulations",
+          "fr": "Félicitations",
+          "exemple_en": "I hear you passed the entrance exam. Congratulations!",
+          "exemple_fr": "J'ai entendu dire que tu as réussi l'examen d'entrée. Félicitations !",
+          "note": "Toujours avec un « s » ; « on » + la raison : « on your new job ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #281927 (CK) / #129800 (fucongcong)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-040",
+          "en": "Good luck",
+          "fr": "Bonne chance",
+          "exemple_en": "Good luck! You can do it!",
+          "exemple_fr": "Bonne chance ! Tu peux y arriver !",
+          "note": "Avant un examen, un entretien… « Good luck with… ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #14111008 (Ioan_Cristian) / #14111007 (Ioan_Cristian)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-041",
+          "en": "Bless you",
+          "fr": "À vos souhaits",
+          "exemple_en": "Bless you.",
+          "exemple_fr": "À vos souhaits !",
+          "note": "Quand quelqu'un éternue.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2111946 (CK) / #557819 (Pincenoire)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-042",
+          "en": "Don't worry",
+          "fr": "Ne t'inquiète pas",
+          "exemple_en": "Don't worry. It's going to be fine.",
+          "exemple_fr": "T'inquiète. Ça va bien se passer.",
+          "note": "Pour rassurer ; « Don't worry about it » après une excuse.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3098912 (CK) / #5320697 (Blabla)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-043",
+          "en": "It doesn't matter",
+          "fr": "Ça ne fait rien",
+          "exemple_en": "It doesn't matter, right?",
+          "exemple_fr": "Ça n'a pas d'importance, pas vrai ?",
+          "note": "Pour dire que ce n'est pas grave.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2396236 (CK) / #2397250 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-044",
+          "en": "Of course",
+          "fr": "Bien sûr",
+          "exemple_en": "Of course, I'm going to help Tom.",
+          "exemple_fr": "Bien sûr, je vais aider Tom.",
+          "note": "Pour accepter une demande ; « Sure » est plus décontracté.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6844965 (CK) / #12669464 (Olcyx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-045",
+          "en": "Me too",
+          "fr": "Moi aussi",
+          "exemple_en": "\"I like playing cards.\" \"Me too.\"",
+          "exemple_fr": "« J'aime jouer aux cartes. » « Moi aussi. »",
+          "note": "Familier ; « So do I » est plus soigné.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #10019593 (ddnktr) / #11327128 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-046",
+          "en": "Can you help me?",
+          "fr": "Pouvez-vous m'aider ?",
+          "exemple_en": "I'm lost. Can you help me, please?",
+          "exemple_fr": "Je suis perdu, pouvez-vous m'aider, s'il vous plait ?",
+          "note": "Plus poli : « Could you help me, please? »",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6873042 (CK) / #461984 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-047",
+          "en": "I don't understand",
+          "fr": "Je ne comprends pas",
+          "exemple_en": "I'm sorry, I don't understand.",
+          "exemple_fr": "Je suis désolé, je ne comprends pas.",
+          "note": "Ajoute « Could you say that again? » pour faire répéter.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2361918 (CK) / #2373339 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-048",
+          "en": "How old are you?",
+          "fr": "Quel âge as-tu ?",
+          "exemple_en": "\"How old are you?\" \"I'm 16 years old.\"",
+          "exemple_fr": "« Quel âge as-tu ? » « Seize ans. »",
+          "note": "Question personnelle : à éviter avec un inconnu adulte.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #758863 (CK) / #418676 (jerom)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-049",
+          "en": "Well done",
+          "fr": "Bien joué",
+          "exemple_en": "Well done! You have drawn this picture nicely.",
+          "exemple_fr": "Bravo ! Tu as joliment réalisé ce dessin.",
+          "note": "Piège : pour une viande, « well done » = bien cuite.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1098783 (cntrational) / #1099412 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "beg-salutations-050",
+          "en": "Have a good time",
+          "fr": "Amuse-toi bien !",
+          "exemple_en": "I hope you have a good time!",
+          "exemple_fr": "J'espère que tu passes du bon temps !",
+          "note": "Avant une sortie, une fête, un voyage.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba #21269 / #9390 (Archibald)",
+            "exemple": "Tatoeba #1773410 (Spamster) / #1774385 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,54 @@
+# Choix du niveau Débutant (A1-A2) — voir scripts/construire.py pour le format.
+# Le premier champ = l'élément anglais ; le dernier = la note d'usage (rédigée par l'assistant).
+
+## salutations
+Hello | fr=Bonjour | ex=30975 | Neutre, à toute heure. Au téléphone, « Hello? » = « Allô ? ».
+Hi | fr=Salut | Familier mais très courant, même avec des collègues.
+Good morning | fr=Bonjour (le matin) | Le matin seulement, jusqu'à midi environ.
+Good afternoon | fr=Bonjour (l'après-midi) | De midi à 18 h environ ; un peu plus poli que Hello.
+Good evening | fr=Bonsoir | Pour saluer en arrivant le soir, pas pour partir.
+Good night | fr=Bonne nuit | Piège : seulement pour partir ou aller dormir, jamais pour saluer.
+How are you? | fr=Comment vas-tu ? | Question rituelle : on répond court (« Fine, thanks »), pas en détail.
+I'm fine | fr=Je vais bien | Réponse habituelle ; ajoute « thanks » et « and you? ».
+Nice to meet you | fr=Enchanté de vous rencontrer | ex=1346838 | Seulement à la première rencontre.
+Nice to see you | Pour quelqu'un que tu connais déjà (pas « meet »).
+My name is | fr=Je m'appelle | À l'oral, « I'm Paul » est plus naturel que « My name is Paul ».
+What's your name? | Direct ; plus poli : « Sorry, what was your name again? »
+Where are you from? | fr=D'où viens-tu ? | Piège : « from » se place à la fin de la question.
+See you later | fr=À plus tard | Se dit même si on ne se revoit pas le jour même.
+See you tomorrow | fr=À demain | Pas de « to » : « see you tomorrow », jamais « to tomorrow ».
+See you soon | fr=À bientôt | Pour quelqu'un qu'on reverra bientôt.
+Goodbye | fr=Au revoir | ex=12581694 | Un peu formel ; à l'oral on dit souvent « Bye ».
+Bye | fr=Salut ! (en partant) | Familier, très courant pour partir ; « Bye-bye » aussi.
+Have a nice day | fr=Bonne journée | Très courant dans les magasins et au travail.
+Take care | fr=Prends soin de toi | ex=13890489 | Pour dire au revoir à un proche ; chaleureux.
+Thank you | fr=Merci | Plus complet que « Thanks » ; marche partout.
+Thanks | fr=Merci ! (familier) | ex=3216292 | Plus familier que « Thank you ».
+Thank you very much | fr=Merci beaucoup | Pour un vrai service rendu.
+Thanks a lot | fr=Un grand merci | Attention : avec un ton ironique, ça veut dire le contraire.
+You're welcome | fr=De rien | Réponse standard à « Thank you ».
+No problem | fr=Pas de problème | Réponse décontractée à « Thank you ».
+Sorry | fr=Désolé(e) | Aussi « Sorry? » (ton montant) pour faire répéter.
+I'm sorry | fr=Je suis désolé(e) | Pour une vraie excuse ; « I'm so sorry » renforce.
+Excuse me | fr=Excusez-moi | Avant de déranger (« Excuse me, where is… ») ; « Sorry » après.
+Please | fr=S'il vous plaît | Indispensable : une demande sans « please » sonne brusque.
+Yes, please | Pour accepter une offre ; « Yes » seul peut sembler sec.
+No, thank you | Pour refuser poliment ; plus familier : « No, thanks ».
+Welcome | fr=Bienvenue | ex=5036619 | « Welcome to… » : on accueille quelqu'un dans un lieu.
+Come in | fr=Entrez | Quand on frappe à la porte ; « Come in, please » est plus poli.
+Sit down | fr=Asseyez-vous | Seul, ça peut sonner comme un ordre : dis « Please sit down ».
+Happy birthday | fr=Joyeux anniversaire | ex=2650904 | exfr=8648904 | « Birthday » = jour de naissance seulement.
+Merry Christmas | fr=Joyeux Noël | ex=6556054 | « Happy Christmas » se dit aussi au Royaume-Uni.
+Happy New Year | fr=Bonne année | Se dit autour du 1er janvier.
+Congratulations | fr=Félicitations | Toujours avec un « s » ; « on » + la raison : « on your new job ».
+Good luck | fr=Bonne chance | Avant un examen, un entretien… « Good luck with… ».
+Bless you | fr=À vos souhaits | Quand quelqu'un éternue.
+Don't worry | fr=Ne t'inquiète pas | Pour rassurer ; « Don't worry about it » après une excuse.
+It doesn't matter | fr=Ça ne fait rien | ex=2396236 | exfr=2397250 | Pour dire que ce n'est pas grave.
+Of course | fr=Bien sûr | Pour accepter une demande ; « Sure » est plus décontracté.
+Me too | fr=Moi aussi | Familier ; « So do I » est plus soigné.
+Can you help me? | fr=Pouvez-vous m'aider ? | Plus poli : « Could you help me, please? »
+I don't understand | fr=Je ne comprends pas | Ajoute « Could you say that again? » pour faire répéter.
+How old are you? | fr=Quel âge as-tu ? | Question personnelle : à éviter avec un inconnu adulte.
+Well done | fr=Bien joué | Piège : pour une viande, « well done » = bien cuite.
+Have a good time | ex=1773410 | exfr=1774385 | Avant une sortie, une fête, un voyage.
