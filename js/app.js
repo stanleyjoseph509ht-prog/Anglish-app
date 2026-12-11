@@ -9,6 +9,8 @@
 //   #/                       -> accueil (choix du niveau)
 //   #/beginner               -> les 6 sections du niveau Débutant
 //   #/beginner/salutations   -> les éléments de la section Salutations
+//   #/profils                -> « Qui joue ? » : choisir ou ajouter un joueur
+//   #/duel                   -> Défi à deux sur le même téléphone
 
 
 // ---------------------------------------------------------------------------
@@ -75,7 +77,16 @@ async function afficherAccueil() {
     el("h1", "titre", "Parler anglais"),
     el("p", "intro", "Écoute, répète, joue : 900 mots et phrases pour parler avec assurance."),
   );
-  hero.append(mascotte("Hello! Prêt à parler anglais aujourd'hui ?"), textes);
+  const joueur = Profils.actif();
+  hero.append(mascotte(`Hello${joueur ? " " + joueur.nom : ""} ! On parle anglais aujourd'hui ?`), textes);
+
+  // Le Défi à deux, bien visible : c'est le mode pour jouer ensemble.
+  const defi = lien("#/duel", "carte-defi");
+  defi.append(
+    el("span", "carte-defi-icone", "⚔️"),
+    el("span", "carte-defi-titre", "Défi à deux"),
+    el("span", "carte-defi-texte", "Chacun son tour sur le même téléphone. Qui gagnera ?"),
+  );
 
   const liste = el("nav", "liste-niveaux");
   let maitrisesTotal = 0;
@@ -98,14 +109,15 @@ async function afficherAccueil() {
     liste.append(carte);
   }
 
-  const remiseAZero = bouton("Remettre ma progression à zéro", "lien-discret", () => {
-    if (confirm("Effacer toute ta progression (éléments maîtrisés, scores, erreurs) ?")) {
+  const nom = joueur ? joueur.nom : "ma";
+  const remiseAZero = bouton(joueur ? `Remettre la progression de ${nom} à zéro` : "Remettre ma progression à zéro", "lien-discret", () => {
+    if (confirm(`Effacer toute la progression de ${nom} (éléments maîtrisés, scores, erreurs) ?`)) {
       Progression.reinitialiser();
       router();
     }
   });
 
-  afficher(hero, el("h2", "sous-titre", "Choisis ton niveau"), liste,
+  afficher(hero, defi, el("h2", "sous-titre", "Choisis ton niveau"), liste,
     carteStats(maitrisesTotal, elementsTotal), remiseAZero);
 }
 
@@ -202,6 +214,205 @@ function barreProgression(valeur, total) {
   barre.append(remplie);
   barre.setAttribute("aria-hidden", "true");
   return barre;
+}
+
+
+// ---------------------------------------------------------------------------
+// 3 bis. Plusieurs joueurs : « Qui joue ? » et le Défi à deux
+// ---------------------------------------------------------------------------
+
+// La pastille en haut à droite : l'avatar et le prénom de la personne qui joue.
+function majJoueurActif() {
+  const pastille = document.getElementById("joueur-actif");
+  const joueur = Profils.actif();
+  pastille.replaceChildren(el("span", "joueur-actif-avatar", joueur ? joueur.avatar : "👤"),
+    el("span", "joueur-actif-nom", joueur ? joueur.nom : "Qui joue ?"));
+  pastille.title = joueur ? "Changer de joueur (" + joueur.nom + ")" : "Choisir un joueur";
+}
+
+function afficherProfils() {
+  const joueurs = Profils.liste();
+  const actif = Profils.actif();
+
+  const entete = el("header", "entete");
+  entete.append(
+    el("h1", "titre", "👋 Qui joue ?"),
+    el("p", "intro", "Chaque personne a son profil et sa propre progression sur ce téléphone."),
+  );
+  const contenu = [entete];
+
+  if (joueurs.length === 0) {
+    contenu.push(mascotte("Bienvenue ! Commencez par créer un profil chacun."));
+  } else {
+    const grille = el("div", "liste-joueurs");
+    for (const j of joueurs) {
+      const carte = el("button", "carte-joueur" + (actif && actif.id === j.id ? " actif" : ""));
+      carte.type = "button";
+      carte.append(
+        el("span", "carte-joueur-avatar", j.avatar),
+        el("span", "carte-joueur-nom", j.nom),
+        el("span", "carte-joueur-info", `✅ ${Progression.pour(j.id).totalMaitrises()} maîtrisés`),
+      );
+      if (actif && actif.id === j.id) carte.append(el("span", "carte-joueur-badge", "En train de jouer"));
+      carte.addEventListener("click", () => {
+        Profils.choisir(j.id);
+        Progression.recharger();
+        location.hash = "#/";
+      });
+      grille.append(carte);
+    }
+    contenu.push(grille);
+    if (joueurs.length >= 2) {
+      contenu.push(lien("#/duel", "bouton bouton-principal bouton-large", "⚔️ Lancer un Défi à deux"));
+    }
+  }
+
+  if (joueurs.length < Profils.MAX) contenu.push(formulaireJoueur(joueurs.length === 0));
+
+  // Supprimer un profil : rangé dans un menu repliable, pour éviter les fausses manipulations.
+  if (joueurs.length) {
+    const gerer = el("details", "gerer-joueurs");
+    gerer.append(el("summary", null, "Supprimer un profil"));
+    for (const j of joueurs) {
+      gerer.append(bouton(`🗑️ ${j.avatar} ${j.nom}`, "bouton bouton-danger", () => {
+        if (confirm(`Supprimer le profil de ${j.nom} et toute sa progression ?`)) {
+          Profils.supprimer(j.id);
+          Progression.recharger();
+          router();
+        }
+      }));
+    }
+    contenu.push(gerer);
+  }
+  afficher(...contenu);
+}
+
+// Le formulaire « Ajouter un joueur » : un prénom et un avatar.
+function formulaireJoueur(premier) {
+  const form = el("form", "form-joueur");
+  form.append(el("h2", "sous-titre", premier ? "Mon profil" : "➕ Ajouter un joueur"));
+
+  const champ = el("input", "champ-texte");
+  champ.type = "text";
+  champ.placeholder = "Prénom";
+  champ.maxLength = 20;
+  champ.autocomplete = "off";
+  champ.setAttribute("aria-label", "Prénom");
+
+  const dejaPris = new Set(Profils.liste().map((p) => p.avatar));
+  const libres = Profils.AVATARS.filter((a) => !dejaPris.has(a));
+  let avatar = libres[0] || Profils.AVATARS[0];
+  const avatars = el("div", "choix-avatars");
+  avatars.setAttribute("role", "radiogroup");
+  avatars.setAttribute("aria-label", "Avatar");
+  for (const a of Profils.AVATARS) {
+    const b = bouton(a, "choix-avatar" + (a === avatar ? " actif" : ""), () => {
+      avatar = a;
+      for (const autre of avatars.children) {
+        autre.classList.toggle("actif", autre === b);
+        autre.setAttribute("aria-checked", String(autre === b));
+      }
+    });
+    b.setAttribute("role", "radio");
+    b.setAttribute("aria-checked", String(a === avatar));
+    avatars.append(b);
+  }
+
+  const erreur = el("p", "erreur-micro");
+  erreur.hidden = true;
+  const valider = el("button", "bouton bouton-principal", premier ? "C'est parti !" : "Ajouter");
+  valider.type = "submit";
+
+  form.append(champ, el("p", "aide", "Choisis ton avatar :"), avatars, erreur, valider);
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    try {
+      Profils.ajouter(champ.value, avatar);
+      Progression.recharger();
+      location.hash = "#/";
+    } catch (err) {
+      erreur.textContent = "⚠️ " + err.message;
+      erreur.hidden = false;
+    }
+  });
+  return form;
+}
+
+// Préparer un Défi à deux : choisir les deux joueurs et le niveau.
+function afficherDuel() {
+  const joueurs = Profils.liste();
+  const entete = el("header", "entete entete-defi");
+  entete.append(
+    lienRetour("#/", "Accueil"),
+    el("h1", "titre", "⚔️ Défi à deux"),
+    el("p", "intro", "10 questions, chacun son tour : passez-vous le téléphone !"),
+  );
+  if (joueurs.length < 2) {
+    const vide = el("div", "vide");
+    vide.append(el("p", null, "Il faut deux profils pour lancer un défi."),
+      lien("#/profils", "bouton bouton-principal", "➕ Ajouter un joueur"));
+    afficher(entete, vide);
+    return;
+  }
+
+  // Les deux joueurs choisis : le joueur actif et le suivant, par défaut.
+  const actif = Profils.actif() || joueurs[0];
+  let choisis = [actif.id, joueurs.find((j) => j.id !== actif.id).id];
+  let niveauChoisi = NIVEAUX[0].id;
+
+  const grille = el("div", "liste-joueurs");
+  const lancer = el("button", "bouton bouton-principal bouton-large", "⚔️ Lancer le défi");
+  lancer.type = "button";
+
+  function majJoueurs() {
+    for (const carte of grille.children) {
+      const rang = choisis.indexOf(carte.dataset.id);
+      carte.classList.toggle("actif", rang !== -1);
+      carte.querySelector(".carte-joueur-badge").textContent = rang === -1 ? "" : "Joueur " + (rang + 1);
+    }
+    lancer.disabled = choisis.length !== 2;
+  }
+  for (const j of joueurs) {
+    const carte = el("button", "carte-joueur");
+    carte.type = "button";
+    carte.dataset.id = j.id;
+    carte.append(el("span", "carte-joueur-avatar", j.avatar), el("span", "carte-joueur-nom", j.nom),
+      el("span", "carte-joueur-badge"));
+    carte.addEventListener("click", () => {
+      if (choisis.includes(j.id)) choisis = choisis.filter((id) => id !== j.id);
+      else choisis = [...choisis, j.id].slice(-2); // jamais plus de deux joueurs
+      majJoueurs();
+    });
+    grille.append(carte);
+  }
+  majJoueurs();
+
+  const niveaux = el("nav", "bascule choix-niveau-defi");
+  for (const n of NIVEAUX) {
+    const b = bouton(ICONES_NIVEAUX[n.id] + " " + ({ beginner: "Débutant", intermediate: "Intermédiaire", advanced: "Soutenu" }[n.id]),
+      "bascule-option" + (n.id === niveauChoisi ? " actif" : ""), () => {
+        niveauChoisi = n.id;
+        for (const autre of niveaux.children) autre.classList.toggle("actif", autre === b);
+      });
+    niveaux.append(b);
+  }
+
+  lancer.addEventListener("click", async () => {
+    const duo = choisis.map((id) => joueurs.find((j) => j.id === id));
+    try {
+      const donnees = await chargerNiveau(niveauChoisi);
+      afficher(...Quiz.ecranDuel(duo, niveauChoisi, donnees));
+      window.scrollTo(0, 0);
+    } catch (erreur) {
+      afficherErreur(erreur);
+    }
+  });
+
+  afficher(entete,
+    el("h2", "sous-titre", "Qui s'affronte ?"), grille,
+    el("h2", "sous-titre", "Sur quel niveau ?"), niveaux,
+    el("p", "aide", "Les bonnes et mauvaises réponses comptent dans la progression de chacun."),
+    lancer);
 }
 
 
@@ -412,8 +623,16 @@ async function router() {
   const morceaux = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
   Voix.arreter();
   if (typeof Micro !== "undefined") Micro.arreterEcoute();
+  majJoueurActif();
+  const fete = document.querySelector(".felicitations");
+  if (fete) fete.remove(); // la petite fête ne suit pas sur l'écran suivant
   try {
-    if (morceaux.length === 0) {
+    // Personne n'a encore de profil : on commence par « Qui joue ? ».
+    if (!Profils.actif() || morceaux[0] === "profils") {
+      afficherProfils();
+    } else if (morceaux[0] === "duel" && typeof Quiz !== "undefined") {
+      afficherDuel();
+    } else if (morceaux.length === 0) {
       await afficherAccueil();
     } else if (morceaux[0] === "erreurs" && typeof Quiz !== "undefined") {
       afficher(...(await Quiz.ecranErreurs()));

@@ -19,6 +19,10 @@ et attends son "OK" avant l'étape suivante. Résumé en 3 lignes à la fin de c
 - Quiz : par section, par niveau ou sur les erreurs ; 10 questions sans répétition ;
   QCM FR→EN, phrase à trous, quiz audio, quiz oral ; correction expliquée en français
 - Progression dans localStorage : éléments maîtrisés, scores, erreurs
+- Profils (« Qui joue ? ») : plusieurs personnes sur un même téléphone, progression séparée ;
+  Défi à deux : 10 questions, chacun son tour
+- iPhone : ajout à l'écran d'accueil (manifest, icônes), zones de l'encoche ;
+  le micro demande une adresse https:// (ou localhost)
 - Sans micro ou navigateur incompatible : message clair, jamais de plantage
 
 ## Technique

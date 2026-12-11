@@ -2,8 +2,18 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- viewport-fit=cover : sur iPhone, l'app utilise tout l'écran (encoche comprise) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Parler anglais</title>
+  <!-- Pour l'ajouter à l'écran d'accueil de l'iPhone (Safari › Partager › Sur l'écran d'accueil) -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Parler anglais">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#58cc02">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icones/icone-180.png">
+  <link rel="icon" type="image/png" href="icones/icone-192.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -20,8 +30,10 @@
     </section>
     <a href="#/erreurs" class="barre-lien">📝 <span class="titre-long">Mes erreurs</span></a>
     <!-- Réécouter la dernière chose lue (caché tant que rien n'a été lu) -->
-    <button type="button" id="bouton-repeter" class="bouton-icone bouton-repeter" hidden>🔁 Répéter</button>
+    <button type="button" id="bouton-repeter" class="bouton-icone bouton-repeter" hidden>🔁 <span class="titre-long">Répéter</span></button>
     <button type="button" id="bouton-reglages" class="bouton-icone" aria-label="Réglages de la voix" title="Réglages de la voix">⚙️</button>
+    <!-- Qui joue ? (rempli par app.js) : toucher pour changer de joueur -->
+    <a href="#/profils" id="joueur-actif" class="joueur-actif"></a>
   </header>
 
   <!-- Une seule page HTML : JavaScript affiche l'écran demandé
@@ -48,6 +60,7 @@
 
   <!-- L'ordre compte : chaque fichier peut utiliser ceux chargés avant lui. -->
   <script src="js/interface.js"></script>
+  <script src="js/profils.js"></script>
   <script src="js/progression.js"></script>
   <script src="js/voix.js"></script>
   <script src="js/micro.js"></script>

@@ -827,6 +827,169 @@ a { color: var(--bleu-fonce); }
 /* ---------- 16. Pied de page (crédits des sources) ---------- */
 .pied-de-page { color: #a0a0a0; font-size: 0.78rem; }
 
+/* ---------- 17. Plusieurs joueurs : « Qui joue ? » et Défi à deux ---------- */
+/* La pastille du joueur, en haut à droite */
+.joueur-actif {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 4px 12px 4px 6px;
+  border: 2px solid var(--bordure);
+  border-radius: 999px;
+  background: var(--carte);
+  box-shadow: 0 3px 0 var(--bordure);
+  color: var(--texte);
+  font-weight: 900;
+  font-size: 0.95rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.joueur-actif:active { transform: translateY(3px); box-shadow: none; }
+.joueur-actif-avatar { font-size: 1.5rem; line-height: 1; }
+.joueur-actif-nom { max-width: 8em; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 480px) {
+  .joueur-actif-nom { display: none; }
+  .joueur-actif { padding: 4px 8px; }
+}
+
+/* Les cartes des joueurs */
+.liste-joueurs { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; margin-bottom: 18px; }
+.carte-joueur {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 18px 10px 14px;
+  border: 2px solid var(--bordure);
+  border-radius: 22px;
+  background: var(--carte);
+  box-shadow: 0 5px 0 var(--bordure);
+  color: var(--texte);
+  font: inherit;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+.carte-joueur:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--bordure); }
+.carte-joueur.actif { border-color: var(--bleu); background: var(--bleu-clair); box-shadow: 0 5px 0 var(--bleu-fonce); }
+.carte-joueur-avatar { font-size: 3.2rem; line-height: 1.15; }
+.carte-joueur-nom { font-size: 1.15rem; font-weight: 900; overflow-wrap: anywhere; }
+.carte-joueur-info { color: var(--texte-doux); font-size: 0.85rem; font-weight: 700; }
+.carte-joueur-badge { min-height: 1.3em; color: var(--bleu-fonce); font-size: 0.8rem; font-weight: 900; text-transform: uppercase; }
+
+/* Le formulaire « Ajouter un joueur » */
+.form-joueur {
+  padding: 4px 18px 18px;
+  margin-bottom: 18px;
+  border: 2px solid var(--bordure);
+  border-radius: 22px;
+  background: var(--carte);
+}
+.champ-texte {
+  width: 100%;
+  min-height: 50px;
+  padding: 10px 14px;
+  border: 2px solid var(--bordure);
+  border-radius: 14px;
+  background: #fafafa;
+  color: var(--texte);
+  font: inherit;
+  font-size: 1.1rem;   /* au moins 16 px : sinon l'iPhone zoome quand on touche le champ */
+  font-weight: 700;
+}
+.champ-texte:focus { border-color: var(--bleu); outline: none; background: #fff; }
+.choix-avatars { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.choix-avatar {
+  width: 52px;
+  height: 52px;
+  border: 2px solid var(--bordure);
+  border-radius: 14px;
+  background: #fff;
+  font-size: 1.7rem;
+  cursor: pointer;
+}
+.choix-avatar.actif { border-color: var(--vert); background: var(--vert-clair); box-shadow: 0 3px 0 var(--vert-fonce); }
+.gerer-joueurs { margin: 10px 0 20px; color: var(--texte-doux); font-weight: 700; }
+.gerer-joueurs summary { cursor: pointer; padding: 8px 0; }
+.gerer-joueurs .bouton { margin: 6px 8px 0 0; }
+.bouton-danger { background: var(--rouge-clair); color: var(--rouge-fonce); }
+
+/* La carte « Défi à deux » de l'accueil */
+.carte-defi {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 14px;
+  align-items: center;
+  margin: 18px 0 4px;
+  padding: 16px 18px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #ff9600, #ff4b4b);
+  box-shadow: 0 5px 0 #c93a3a;
+  color: #fff;
+  text-decoration: none;
+}
+.carte-defi:active { transform: translateY(4px); box-shadow: 0 1px 0 #c93a3a; }
+.carte-defi-icone { grid-row: span 2; font-size: 2.4rem; }
+.carte-defi-titre { font-size: 1.25rem; font-weight: 900; }
+.carte-defi-texte { font-weight: 700; opacity: 0.95; }
+.entete-defi { --niveau: #ff7a2f; --niveau-fonce: #c93a3a; }
+.choix-niveau-defi { display: flex; flex-wrap: wrap; justify-content: center; width: 100%; margin-bottom: 6px; border-radius: 26px; }
+.choix-niveau-defi .bascule-option { flex: 1 1 auto; padding: 0 12px; }
+.felicitations-texte { white-space: nowrap; }
+
+/* Pendant le défi : à qui de jouer ? */
+.tour-joueur {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 900;
+  font-size: 1.05rem;
+  animation: arrivee-tour 0.35s ease-out;
+}
+.tour-joueur-1 { border-top: 6px solid var(--bleu); }
+.tour-joueur-1 .tour-joueur { background: var(--bleu); }
+.tour-joueur-2 { border-top: 6px solid #ff7a2f; }
+.tour-joueur-2 .tour-joueur { background: #ff7a2f; }
+@keyframes arrivee-tour { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+/* Le tableau des scores à la fin du défi */
+.tableau-duel { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 8px 0 14px; }
+.case-duel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 8px;
+  border: 2px solid var(--bordure);
+  border-radius: 22px;
+  background: var(--carte);
+}
+.case-duel.gagnant { border-color: var(--jaune); background: #fff9df; box-shadow: 0 5px 0 #e0b000; }
+.case-duel-couronne { position: absolute; top: -18px; font-size: 1.8rem; }
+.case-duel-avatar { font-size: 2.8rem; line-height: 1.2; }
+.case-duel-nom { font-weight: 900; font-size: 1.1rem; overflow-wrap: anywhere; }
+.case-duel-score { font-weight: 900; font-size: 1.6rem; }
+
+/* ---------- 18. iPhone : encoche, barre du bas, toucher ---------- */
+/* Les zones « sûres » autour de l'encoche et de la barre d'accueil de l'iPhone */
+.barre {
+  padding-top: max(10px, env(safe-area-inset-top));
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+}
+.pied-de-page { padding-bottom: max(20px, env(safe-area-inset-bottom)); }
+.zone-messages { bottom: max(16px, env(safe-area-inset-bottom)); }
+/* Toucher un bouton : pas de zoom au double toucher, pas de rectangle gris */
+a, button, summary { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+/* Sur iPhone, un fond « fixed » saute pendant le défilement : on le laisse défiler */
+@supports (-webkit-touch-callout: none) {
+  body { background-attachment: scroll; }
+}
+
 /* Pour les personnes qui préfèrent moins d'animations (réglage du système) */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

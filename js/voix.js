@@ -57,6 +57,8 @@ const Voix = (() => {
 
   function messageAucuneVoix() {
     afficherMessage("Aucune voix anglaise sur cet appareil", [
+      "Sur iPhone : Réglages › Accessibilité › Contenu énoncé › Voix › Anglais, " +
+        "puis télécharge une voix (par exemple Samantha ou Daniel). Vérifie aussi que le son n'est pas coupé.",
       "Sur macOS : ouvre Réglages Système › Accessibilité › Contenu énoncé.",
       "Clique sur « Voix du système » › « Gérer les voix… », coche une voix anglaise " +
         "(par exemple Samantha pour l'américain ou Daniel pour le britannique), puis télécharge-la.",

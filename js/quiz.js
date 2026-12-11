@@ -171,12 +171,22 @@ const Quiz = (() => {
   // ---------- 3. L'écran d'une partie ----------
   // items : [{ element, niveau, sectionId, sectionTitre, sectionElements }]
   // cle : où enregistrer le score ("beginner/salutations", "beginner" ou "erreurs").
-  function partie({ titre, retour, retourTexte, items, cle, niveauClasse }) {
+  // joueurs (facultatif) : deux profils pour le Défi à deux. Ils répondent chacun leur tour,
+  // sur le même téléphone ; chaque réponse est notée dans la progression de celui qui répond.
+  function partie({ titre, retour, retourTexte, items, cle, niveauClasse, joueurs }) {
+    const duel = Array.isArray(joueurs) && joueurs.length === 2;
     const tires = tirer(items, NB_QUESTIONS);
     const questions = preparerQuestions(tires);
     let position = 0;
     let score = 0;
+    const points = [0, 0]; // Défi à deux : les points de chaque joueur
     const erreurs = [];
+
+    function texteCompteur(numero) {
+      if (!duel) return `Question ${numero} / ${questions.length} · Score : ${score}`;
+      const [a, b] = joueurs;
+      return `Question ${numero} / ${questions.length} · ${a.avatar} ${a.nom} ${points[0]} – ${points[1]} ${b.nom} ${b.avatar}`;
+    }
 
     const compteur = el("p", "intro");
     const avancement = el("div", "zone-avancement");
@@ -186,10 +196,13 @@ const Quiz = (() => {
       if (position >= questions.length) return fin();
       const q = questions[position];
       const e = q.item.element;
-      compteur.textContent = `Question ${position + 1} / ${questions.length} · Score : ${score}`;
+      const tour = position % 2; // Défi à deux : 0 = premier joueur, 1 = second
+      const joueur = duel ? joueurs[tour] : null;
+      compteur.textContent = texteCompteur(position + 1);
       avancement.replaceChildren(barreAvancement(position, questions.length));
 
-      const carte = el("div", "carte-question");
+      const carte = el("div", "carte-question" + (duel ? " tour-joueur-" + (tour + 1) : ""));
+      if (duel) carte.append(el("p", "tour-joueur", `${joueur.avatar} À toi, ${joueur.nom} !`));
       carte.append(el("p", "consigne", q.consigne));
       if (items.length > 0 && q.item.sectionTitre && cle.indexOf("/") === -1) {
         carte.append(el("p", "origine", q.item.sectionTitre));
@@ -224,11 +237,18 @@ const Quiz = (() => {
       function valider(juste, reponseDonnee) {
         if (repondu) return;
         repondu = true;
-        if (juste) { score++; feliciter(); }
-        else erreurs.push(q.item);
+        if (juste) {
+          score++;
+          if (duel) points[tour]++;
+          feliciter(duel ? `+1 pour ${joueur.nom} !` : undefined);
+        } else {
+          erreurs.push(duel ? { ...q.item, joueur } : q.item);
+        }
         avancement.replaceChildren(barreAvancement(position + 1, questions.length));
-        Progression.noterReponse(q.item.niveau, q.item.sectionId, e.id, juste);
-        compteur.textContent = `Question ${position + 1} / ${questions.length} · Score : ${score}`;
+        // Chaque réponse va dans la progression de la personne qui a répondu.
+        const carnet = duel ? Progression.pour(joueur.id) : Progression;
+        carnet.noterReponse(q.item.niveau, q.item.sectionId, e.id, juste);
+        compteur.textContent = texteCompteur(position + 1);
         montrerCorrection(correction, q, juste, reponseDonnee);
         suivant.hidden = false;
         suivant.focus();
@@ -274,6 +294,8 @@ const Quiz = (() => {
 
       carte.append(zoneReponse, correction, suivant);
       zone.replaceChildren(carte);
+      // Défi à deux : on remonte jusqu'à la question, pour bien voir « À toi, … ! ».
+      if (duel && position > 0) remonterA(carte);
     }
 
     function montrerCorrection(correction, q, juste, reponseDonnee) {
@@ -305,6 +327,7 @@ const Quiz = (() => {
 
     function fin() {
       Voix.arreter();
+      if (duel) return finDuel();
       Progression.noterPartie(cle, score, questions.length);
       compteur.textContent = "Partie terminée";
       const bulle = score === questions.length ? "Incroyable, sans faute !" : score >= questions.length * 0.7 ? "Très bien joué !" : "On continue, tu progresses !";
@@ -336,8 +359,59 @@ const Quiz = (() => {
       zone.replaceChildren(...blocs);
     }
 
+    // Fait défiler la page pour que « bloc » soit juste sous la barre du haut.
+    function remonterA(bloc) {
+      const barre = document.querySelector(".barre");
+      const haut = bloc.getBoundingClientRect().top + window.scrollY - (barre ? barre.offsetHeight : 0) - 12;
+      if (window.scrollY > haut) window.scrollTo(0, Math.max(0, haut));
+    }
+
+    // Fin du Défi à deux : le gagnant, les deux scores, les erreurs de chacun.
+    function finDuel() {
+      const parJoueur = Math.ceil(questions.length / 2);
+      joueurs.forEach((j, i) => Progression.pour(j.id).noterPartie("duel", points[i], parJoueur));
+      Progression.recharger(); // le profil actif relit sa progression, mise à jour pendant le défi
+      compteur.textContent = "Défi terminé";
+      const gagnant = points[0] === points[1] ? null : joueurs[points[0] > points[1] ? 0 : 1];
+      const bulle = gagnant ? `${gagnant.avatar} ${gagnant.nom} gagne le défi !` : "Égalité parfaite ! 🤝";
+      feliciter(gagnant ? "🏆 " + gagnant.nom + " !" : "Égalité !");
+
+      const tableau = el("div", "tableau-duel");
+      joueurs.forEach((j, i) => {
+        const case_ = el("div", "case-duel" + (gagnant === j ? " gagnant" : ""));
+        case_.append(
+          el("span", "case-duel-avatar", j.avatar),
+          el("span", "case-duel-nom", j.nom),
+          el("span", "case-duel-score", `${points[i]} / ${parJoueur}`),
+        );
+        if (gagnant === j) case_.prepend(el("span", "case-duel-couronne", "👑"));
+        tableau.append(case_);
+      });
+      const blocs = [mascotte(bulle, "mascotte-fin"), tableau];
+
+      if (erreurs.length) {
+        blocs.push(el("h2", "sous-titre", "À revoir ensemble"));
+        const liste = el("ul", "liste-erreurs");
+        for (const item of erreurs) {
+          const e = item.element;
+          const li = el("li", "ligne-ecoute");
+          li.append(el("span", null, `${item.joueur.avatar} ${texteAnglais(e)} = ${e.fr}`),
+            Voix.bouton(e.formes ? e.formes.base : e.en, null));
+          liste.append(li);
+        }
+        blocs.push(liste, el("p", "aide", "Ces erreurs sont aussi dans « Mes erreurs » du profil de chacun."));
+      }
+      blocs.push(bouton("⚔️ Revanche", "bouton bouton-principal", () => {
+        afficher(...partie({ titre, retour, retourTexte, items, cle, niveauClasse, joueurs }));
+        window.scrollTo(0, 0);
+      }));
+      blocs.push(lien("#/duel", "bouton", "🔀 Changer de défi"));
+      zone.replaceChildren(...blocs);
+      window.scrollTo(0, 0);
+    }
+
     const entete = el("header", "entete " + (niveauClasse || ""));
-    entete.append(lienRetour(retour, retourTexte), el("h1", "titre", "❓ " + titre), compteur, avancement);
+    entete.append(lienRetour(retour, retourTexte), el("h1", "titre", (duel ? "⚔️ " : "❓ ") + titre), compteur, avancement);
     montrer();
     return [entete, zone];
   }
@@ -402,5 +476,19 @@ const Quiz = (() => {
     });
   }
 
-  return { ecranSection, ecranNiveau, ecranErreurs };
+  // Défi à deux : deux joueurs, un niveau entier, chacun son tour.
+  function ecranDuel(joueurs, niveauId, donnees) {
+    const items = donnees.sections.flatMap((s) => itemsDeSection(niveauId, s));
+    return partie({
+      titre: `${joueurs[0].nom} contre ${joueurs[1].nom}`,
+      retour: "#/duel",
+      retourTexte: "Défi à deux",
+      items,
+      cle: "duel",
+      niveauClasse: "niveau-" + niveauId,
+      joueurs,
+    });
+  }
+
+  return { ecranSection, ecranNiveau, ecranErreurs, ecranDuel };
 })();

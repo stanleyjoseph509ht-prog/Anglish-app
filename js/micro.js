@@ -12,12 +12,16 @@ const Micro = (() => {
 
   // Messages clairs pour chaque problème possible (au lieu de planter).
   const MESSAGES = {
-    incompatible: "Ton navigateur ne sait pas reconnaître la voix. Utilise Google Chrome, " +
-      "ou Safari sur un Mac récent.",
-    "not-allowed": "L'accès au micro est refusé. Clique sur l'icône à gauche de l'adresse (🔒 ou ⓘ) " +
-      "et autorise le micro, puis réessaie. L'app doit être ouverte via http://localhost.",
-    "service-not-allowed": "La reconnaissance vocale est bloquée. Sur Safari : active Siri ou la Dictée " +
-      "dans Réglages Système › Clavier › Dictée. Sinon, essaie avec Chrome.",
+    incompatible: "Ton navigateur ne sait pas reconnaître la voix. Utilise Safari (iPhone, Mac) " +
+      "ou Google Chrome.",
+    "non-securise": "Le micro ne marche que si l'adresse de l'app commence par https:// " +
+      "(ou http://localhost sur l'ordinateur). Ici l'adresse est en http:// : " +
+      "l'écoute 🔊 marche, mais pas le micro. Voir le README, partie « Sur iPhone ».",
+    "not-allowed": "L'accès au micro est refusé. Sur iPhone : touche « aA » dans la barre d'adresse › " +
+      "Réglages du site web › Micro › Autoriser (ou Réglages › Safari › Micro). Sur ordinateur : clique " +
+      "sur l'icône à gauche de l'adresse (🔒 ou ⓘ) et autorise le micro. Puis réessaie.",
+    "service-not-allowed": "La reconnaissance vocale est bloquée. Sur iPhone : Réglages › Général › " +
+      "Clavier › Activer la dictée. Sur Mac : Réglages Système › Clavier › Dictée. Sinon, essaie avec Chrome.",
     "audio-capture": "Aucun micro détecté. Branche un micro ou vérifie Réglages Système › Son › Entrée.",
     "no-speech": "Je n'ai rien entendu. Parle un peu plus fort, près du micro, puis réessaie.",
     network: "La reconnaissance vocale a besoin d'Internet (Chrome envoie le son à Google pour le comprendre). " +
@@ -26,8 +30,16 @@ const Micro = (() => {
     "language-not-supported": "L'anglais n'est pas disponible pour la reconnaissance vocale sur cet appareil.",
   };
 
+  // Le micro demande une adresse sûre (https:// ou localhost) : sinon le navigateur le refuse.
+  const adresseSure = window.isSecureContext !== false;
+
   function disponible() {
-    return Boolean(Reconnaissance);
+    return Boolean(Reconnaissance) && adresseSure;
+  }
+
+  // Le bon message quand le micro n'est pas disponible.
+  function raisonIndisponible() {
+    return Reconnaissance && !adresseSure ? MESSAGES["non-securise"] : MESSAGES.incompatible;
   }
 
   // ---------- 1. Écouter le micro ----------
@@ -35,7 +47,7 @@ const Micro = (() => {
 
   function ecouter() {
     return new Promise((resoudre, rejeter) => {
-      if (!Reconnaissance) return rejeter(new Error(MESSAGES.incompatible));
+      if (!disponible()) return rejeter(new Error(raisonIndisponible()));
       Voix.arreter(); // l'app se tait pour ne pas s'entendre elle-même
       const rec = new Reconnaissance();
       rec.lang = Voix.reglages.accent;
@@ -260,7 +272,7 @@ const Micro = (() => {
     const contenu = [entete, choixQuoi, zoneCarte, boutonParler, zoneResultat, navigation];
     if (!disponible()) {
       boutonParler.disabled = true;
-      contenu.splice(2, 0, el("p", "erreur-micro", "⚠️ " + MESSAGES.incompatible +
+      contenu.splice(2, 0, el("p", "erreur-micro", "⚠️ " + raisonIndisponible() +
         " Tu peux quand même écouter les phrases et les répéter seul(e)."));
     }
     montrer();
