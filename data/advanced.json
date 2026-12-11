@@ -6,32 +6,4838 @@
     {
       "id": "adverbes",
       "titre": "Adverbes",
-      "elements": []
+      "elements": [
+        {
+          "id": "adv-adverbes-001",
+          "en": "moreover",
+          "fr": "de plus",
+          "exemple_en": "It's a cat, and moreover an orange one.",
+          "exemple_fr": "C'est un chat et en plus, il est orange.",
+          "note": "Connecteur soutenu pour ajouter un argument ; surtout à l'écrit.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #11374896 (AlanF_US) / #11288162 (ghoza)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-002",
+          "en": "furthermore",
+          "fr": "de plus",
+          "exemple_en": "No, no, and furthermore, no!",
+          "exemple_fr": "Non, non et non !",
+          "note": "Synonyme de « moreover » ; en début de phrase suivi d'une virgule.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1490778 (niceguydave) / #15044 (nimfeo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-003",
+          "en": "therefore",
+          "fr": "par conséquent",
+          "exemple_en": "They no longer loved each other, therefore, they split up.",
+          "exemple_fr": "Ils ne s'aimaient plus, par conséquent, ils se sont séparés.",
+          "note": "Introduit une conclusion logique.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #10041494 (carlosalberto) / #10041532 (carlosalberto)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-004",
+          "en": "however",
+          "fr": "cependant",
+          "exemple_en": "The concert was short. However, it was very good.",
+          "exemple_fr": "Le concert fut court. Cependant, il était très bon.",
+          "note": "En début de phrase, suivi d'une virgule : « However, … ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #1327535 (CK) / #1328916 (Scott)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-005",
+          "en": "indeed",
+          "fr": "en effet",
+          "exemple_en": "Indeed, dwarf tossing is an Olympic sport!",
+          "exemple_fr": "En effet, le lancer de nain est un sport olympique !",
+          "note": "Confirme ou renforce ce qui vient d'être dit.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #708881 (U2FS) / #706754 (U2FS)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-006",
+          "en": "ideally",
+          "fr": "idéalement",
+          "exemple_en": "Ideally, food should be tasty, cheap, healthy, and morally inoffensive.",
+          "exemple_fr": "Idéalement, la nourriture devrait avoir bon goût, être bon marché, bonne pour la santé et moralement inoffensive.",
+          "note": "Pour décrire la situation parfaite : « Ideally, we should… ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1466920 (human600) / #2881681 (Popolon)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-007",
+          "en": "necessarily",
+          "fr": "nécessairement",
+          "exemple_en": "Theory and practice don't necessarily go together.",
+          "exemple_fr": "La théorie et la pratique ne vont pas nécessairement ensemble.",
+          "note": "Souvent avec une négation : « not necessarily » = pas forcément.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #9806928 (CK) / #889541 (U2FS)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-008",
+          "en": "hence",
+          "fr": "d'où",
+          "exemple_en": "Hence 50 percent of the muscle can give way to fat.",
+          "exemple_fr": "Ainsi, cinquante pour cent du muscle peut céder la place à la graisse.",
+          "note": "Formel : « Hence the delay » = d'où le retard.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #30143 (AlanF_US) / #2405427 (tanguy14)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-009",
+          "en": "thus",
+          "fr": "ainsi",
+          "exemple_en": "Thus conscience does make cowards of us all.",
+          "exemple_fr": "Ainsi, la conscience fait de nous tous des lâches.",
+          "note": "Formel ; marque une conséquence.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #4250844 (Ooneykcall) / #10612000 (carlosalberto)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-010",
+          "en": "potentially",
+          "fr": "potentiellement",
+          "exemple_en": "Potentially, that could happen again.",
+          "exemple_fr": "Potentiellement, cela pourrait se reproduire.",
+          "note": "Pour un risque ou une possibilité : « potentially dangerous ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #4664021 (CK) / #6926813 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-011",
+          "en": "primarily",
+          "fr": "principalement",
+          "exemple_en": "The report primarily references opinion articles.",
+          "exemple_fr": "Le rapport fait principalement référence aux articles d'opinion.",
+          "note": "Accent sur la 2e syllabe en anglais américain : pri-MA-ri-ly.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #13193646 (rul) / #13395495 (Rovo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-012",
+          "en": "ultimately",
+          "fr": "en fin de compte",
+          "exemple_en": "Ultimately, he found a solution to his problem.",
+          "exemple_fr": "En fin de compte, il trouva une solution à son problème.",
+          "note": "Faux ami : pas « ultimement » ; veut dire « au bout du compte ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #13827702 (tieguy) / #2766017 (Rovo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-013",
+          "en": "essentially",
+          "fr": "essentiellement",
+          "exemple_en": "His proposal was essentially an order.",
+          "exemple_fr": "Sa proposition était essentiellement un ordre.",
+          "note": "Pour résumer l'idée principale.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #10125202 (tsp_2) / #848261 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-014",
+          "en": "significantly",
+          "fr": "considérablement",
+          "exemple_en": "The deathcare industry has evolved significantly with new eco-friendly burial options.",
+          "exemple_fr": "Le secteur des pompes funèbres a considérablement évolué avec de nouvelles options d'inhumation respectueuses de l'environnement.",
+          "note": "Avec un chiffre ou une évolution : « significantly higher ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #14035026 (Myrano_) / #14035028 (Myrano_)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-015",
+          "en": "considerably",
+          "fr": "considérablement",
+          "exemple_en": "Computers have changed the industrial picture considerably.",
+          "exemple_fr": "Les ordinateurs ont considérablement transformé le paysage industriel.",
+          "note": "Renforce un comparatif : « considerably cheaper ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #54587 (auteur inconnu) / #4572013 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-016",
+          "en": "approximately",
+          "fr": "approximativement",
+          "exemple_en": "The bridge is approximately a mile long.",
+          "exemple_fr": "Le pont fait approximativement un mile de long.",
+          "note": "Formel ; à l'oral on dit souvent « about » ou « around ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #48670 (CK) / #1414548 (Delapouite)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-017",
+          "en": "genuinely",
+          "fr": "réellement",
+          "exemple_en": "Tom is genuinely concerned.",
+          "exemple_fr": "Tom est réellement préoccupé.",
+          "note": "Veut dire « sincèrement, vraiment » : « genuinely sorry ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2643969 (CK) / #3451164 (Scorpionvenin14)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-018",
+          "en": "previously",
+          "fr": "précédemment",
+          "exemple_en": "I previously worked as a translator.",
+          "exemple_fr": "J'ai travaillé auparavant comme traducteur.",
+          "note": "Formel ; synonyme de « before ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #10775732 (carlosalberto) / #10775741 (carlosalberto)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-019",
+          "en": "accordingly",
+          "fr": "en conséquence",
+          "exemple_en": "Bear in mind that you're a guest here and should behave accordingly.",
+          "exemple_fr": "N'oublie pas que tu es ici un invité et que tu devrais te comporter en conséquence.",
+          "note": "Veut dire « en conséquence » ou « de façon appropriée ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #597355 (darinmex) / #819549 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-020",
+          "en": "arguably",
+          "fr": "sans doute",
+          "exemple_en": "This place is arguably the best restaurant in London.",
+          "exemple_fr": "Cet endroit est sans doute le meilleur restaurant de Londres.",
+          "note": "Pour une affirmation défendable : « arguably the best ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1216283 (PeterR) / #11228767 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-021",
+          "en": "deliberately",
+          "fr": "délibérément",
+          "exemple_en": "She deliberately exposed him to danger.",
+          "exemple_fr": "Elle l'exposa délibérément au danger.",
+          "note": "Synonyme de « on purpose », plus formel.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #887063 (CK) / #1368934 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-022",
+          "en": "inevitably",
+          "fr": "inévitablement",
+          "exemple_en": "A gaping mouth inevitably attracts flies.",
+          "exemple_fr": "Une bouche béante attire inévitablement les mouches.",
+          "note": "Pour une conséquence qu'on ne peut éviter.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #10928210 (AmarMecheri) / #10928202 (AmarMecheri)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-023",
+          "en": "explicitly",
+          "fr": "explicitement",
+          "exemple_en": "I explicitly told Tom not to do that.",
+          "exemple_fr": "J'ai explicitement dit à Tom de ne pas faire cela.",
+          "note": "Contraire : « implicitly ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3202441 (CK) / #5389589 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-024",
+          "en": "merely",
+          "fr": "simplement",
+          "exemple_en": "She was merely stating a fact.",
+          "exemple_fr": "Elle a seulement constaté un fait.",
+          "note": "Formel ; synonyme de « only », « just ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #314515 (CK) / #1978179 (nimfeo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-025",
+          "en": "solely",
+          "fr": "uniquement",
+          "exemple_en": "Empirical data is based solely on observation.",
+          "exemple_fr": "Les données empiriques sont basées uniquement sur l'observation.",
+          "note": "Formel : « solely responsible » = seul responsable.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2575686 (sans) / #12329893 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-026",
+          "en": "virtually",
+          "fr": "pratiquement",
+          "exemple_en": "Language covers virtually all domains of reality.",
+          "exemple_fr": "La langue couvre virtuellement tous les domaines de la réalité.",
+          "note": "Faux ami : « virtually » = presque, pratiquement ; rarement « virtuellement ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6995542 (Gepardo) / #817272 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-027",
+          "en": "relatively",
+          "fr": "relativement",
+          "exemple_en": "The computer is a relatively recent invention.",
+          "exemple_fr": "L'ordinateur est une invention relativement récente.",
+          "note": "Avec un adjectif : « relatively easy ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #54548 (CK) / #1645829 (belgavox)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-028",
+          "en": "typically",
+          "fr": "généralement",
+          "exemple_en": "How long do your migraines typically last?",
+          "exemple_fr": "Combien de temps durent généralement vos migraines ?",
+          "note": "Veut dire « en général, d'habitude » ; aussi « typiquement ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #9851479 (NurseMeeks) / #9950514 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-029",
+          "en": "increasingly",
+          "fr": "de plus en plus",
+          "exemple_en": "The political centre has increasingly lost direction.",
+          "exemple_fr": "Le centre politique a de plus en plus perdu son sens.",
+          "note": "Devant un adjectif : « increasingly difficult ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1068360 (tomalrussell) / #591901 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-030",
+          "en": "effectively",
+          "fr": "efficacement",
+          "exemple_en": "That book is helping you write effectively.",
+          "exemple_fr": "Ce livre vous aide à écrire efficacement.",
+          "note": "Peut aussi vouloir dire « en pratique, de fait ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2399281 (AlanF_US) / #2398876 (Rovo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-031",
+          "en": "respectively",
+          "fr": "respectivement",
+          "exemple_en": "Mary and Helen are the godmothers of my two children, respectively.",
+          "exemple_fr": "Maria et Elena sont respectivement les marraines de mes deux enfants.",
+          "note": "Pour associer deux listes dans l'ordre.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #12747899 (rul) / #12746236 (carlosalberto)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-032",
+          "en": "likewise",
+          "fr": "de même",
+          "exemple_en": "Look on me, and do likewise.",
+          "exemple_fr": "Regarde-moi et fais de même.",
+          "note": "Aussi en réponse : « Nice to meet you. » « Likewise. » = moi de même.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1419187 (MrShoval) / #1419202 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-033",
+          "en": "similarly",
+          "fr": "pareillement",
+          "exemple_en": "All of you behave similarly.",
+          "exemple_fr": "Vous vous comportez tous de la même manière.",
+          "note": "Introduit une comparaison.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5277559 (AlanF_US) / #8954310 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-034",
+          "en": "additionally",
+          "fr": "de plus",
+          "exemple_en": "Additionally, the tale starting with \"Genji's Story\" was also much loved.",
+          "exemple_fr": "De plus, l'histoire commençant avec \"l'histoire de Genji\" était aussi très appréciée.",
+          "note": "Synonyme formel de « also ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #540398 (blay_paul) / #549103 (Scott)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-035",
+          "en": "nonetheless",
+          "fr": "néanmoins",
+          "exemple_en": "You may not believe it, but it is nonetheless true.",
+          "exemple_fr": "Tu n'es pas forcé d'y croire, mais c'est néanmoins la vérité.",
+          "note": "Synonyme de « nevertheless ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #69195 (CK) / #457780 (qdii)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-036",
+          "en": "thoroughly",
+          "fr": "complètement",
+          "exemple_en": "We were thoroughly satisfied with his work.",
+          "exemple_fr": "Nous étions complètement satisfaits de son travail.",
+          "note": "Veut dire « à fond, minutieusement ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #247783 (CK) / #181207 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-037",
+          "en": "precisely",
+          "fr": "précisément",
+          "exemple_en": "He is precisely the man we're looking for.",
+          "exemple_fr": "C'est précisément l'homme que nous cherchons.",
+          "note": "Seul, comme réponse : « Precisely! » = exactement.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1423397 (Chrikaru) / #11516508 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-038",
+          "en": "strictly",
+          "fr": "strictement",
+          "exemple_en": "Strictly speaking, this sentence is grammatically incorrect.",
+          "exemple_fr": "À strictement parler, cette phrase n'est pas grammaticalement correcte.",
+          "note": "« Strictly speaking » = à proprement parler.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #239495 (auteur inconnu) / #14969 (Petrus)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-039",
+          "en": "readily",
+          "fr": "volontiers",
+          "exemple_en": "He readily agreed to my proposal.",
+          "exemple_fr": "Il a volontiers accepté ma proposition.",
+          "note": "Veut dire « volontiers » ou « facilement » : « readily available ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #300094 (CK) / #11243060 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-040",
+          "en": "allegedly",
+          "fr": "prétendument",
+          "exemple_en": "She allegedly murdered him.",
+          "exemple_fr": "Elle l'a prétendument assassiné.",
+          "note": "Pour rapporter une accusation non prouvée.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #886942 (CK) / #1339595 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-041",
+          "en": "admittedly",
+          "fr": "certes",
+          "exemple_en": "Admittedly, this is an unrewarding task, but somebody has got to deal with it.",
+          "exemple_fr": "Il est vrai que c'est une tâche ingrate, mais quelqu'un doit s'en occuper.",
+          "note": "Pour concéder un point avant de nuancer.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1258978 (PeterR) / #1259537 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-042",
+          "en": "undoubtedly",
+          "fr": "sans aucun doute",
+          "exemple_en": "Metal cases are undoubtedly tougher, but much more expensive.",
+          "exemple_fr": "Les valises métalliques sont sans aucun doute plus résistantes mais bien plus chères.",
+          "note": "Exprime une certitude forte.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1579053 (sam_m) / #1580352 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-043",
+          "en": "promptly",
+          "fr": "promptement",
+          "exemple_en": "He promptly coped with the situation.",
+          "exemple_fr": "Il a promptement fait face à la situation.",
+          "note": "Veut dire « rapidement, sans tarder » ou « pile à l'heure ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #290929 (CM) / #1862213 (Wakano)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-044",
+          "en": "formerly",
+          "fr": "autrefois",
+          "exemple_en": "She was formerly a bank clerk.",
+          "exemple_fr": "Elle était auparavant employée de banque.",
+          "note": "Formel : « anciennement ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #312360 (CK) / #7290604 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-045",
+          "en": "initially",
+          "fr": "initialement",
+          "exemple_en": "She didn't like horsemeat, initially.",
+          "exemple_fr": "Elle n'aimait pas le cheval au début.",
+          "note": "Souvent suivi d'un changement : « Initially…, but… ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #791599 (sacredceltic) / #631272 (qdii)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-046",
+          "en": "overall",
+          "fr": "dans l'ensemble",
+          "exemple_en": "Overall we are on schedule.",
+          "exemple_fr": "Dans l'ensemble, nous sommes dans les temps.",
+          "note": "Pour donner une conclusion générale.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #273801 (auteur inconnu) / #8852535 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-047",
+          "en": "regardless",
+          "fr": "malgré tout",
+          "exemple_en": "Regardless of age, anybody can apply for it.",
+          "exemple_fr": "Indépendamment de l'âge, n'importe qui peut y postuler.",
+          "note": "Seul, en fin de phrase : quoi qu'il arrive.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #282223 (Luornu) / #1160023 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-048",
+          "en": "somewhat",
+          "fr": "quelque peu",
+          "exemple_en": "Eating yogurt with a fork is somewhat difficult.",
+          "exemple_fr": "Manger du yaourt à la fourchette est assez difficile.",
+          "note": "Atténue un adjectif : « somewhat surprised ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1847838 (CK) / #1850267 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-049",
+          "en": "largely",
+          "fr": "en grande partie",
+          "exemple_en": "My success was largely due to luck.",
+          "exemple_fr": "Ma réussite est en grande partie due à la chance.",
+          "note": "Piège : ne veut pas dire « largement » au sens de « amplement ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #251280 (CK) / #898673 (phil77)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adverbes-050",
+          "en": "specifically",
+          "fr": "spécifiquement",
+          "exemple_en": "Now let’s hone in, specifically on the problem.",
+          "exemple_fr": "Concentrons-nous précisément sur le problème.",
+          "note": "Pour préciser : « specifically for you ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #13409557 (sacredceltic) / #13409558 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     },
     {
       "id": "adjectifs",
       "titre": "Adjectifs",
-      "elements": []
+      "elements": [
+        {
+          "id": "adv-adjectifs-001",
+          "en": "appropriate",
+          "fr": "approprié",
+          "exemple_en": "This showy dress isn't appropriate for me.",
+          "exemple_fr": "Cette robe tapageuse n'est pas appropriée pour moi.",
+          "note": "Contraire : « inappropriate » (déplacé).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #57533 (CK) / #392545 (Sushiman)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-002",
+          "en": "relevant",
+          "fr": "pertinent",
+          "exemple_en": "How dare you say that's not relevant!",
+          "exemple_fr": "Comment oses-tu dire que ce n’est pas pertinent !",
+          "note": "Faux ami : pas « relevé » ; contraire : « irrelevant ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5800834 (CK) / #12159905 (Taibouche)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-003",
+          "en": "significant",
+          "fr": "significatif",
+          "exemple_en": "I don't see any significant difference.",
+          "exemple_fr": "Je ne vois pas de différence significative.",
+          "note": "Veut souvent dire « important, considérable ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3309212 (CK) / #12805911 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-004",
+          "en": "substantial",
+          "fr": "substantiel",
+          "exemple_en": "We have a substantial stake in the venture.",
+          "exemple_fr": "Nous avons une participation substantielle dans l'entreprise.",
+          "note": "Pour une grande quantité : « a substantial amount ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #23322 (Swift) / #10552028 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-005",
+          "en": "comprehensive",
+          "fr": "complet",
+          "exemple_en": "The text did not purport to be comprehensive.",
+          "exemple_fr": "Le texte ne prétendait pas être exhaustif.",
+          "note": "Faux ami : pas « compréhensif » (understanding) mais « complet, exhaustif ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #11223260 (auteur inconnu) / #11223262 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-006",
+          "en": "feasible",
+          "fr": "faisable",
+          "exemple_en": "It's easy, maybe even feasible.",
+          "exemple_fr": "C'est facile, peut-être même faisable.",
+          "note": "Pour un projet réalisable.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #969620 (riccioberto) / #970480 (NomadSoul)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-007",
+          "en": "crucial",
+          "fr": "crucial",
+          "exemple_en": "This is a crucial step.",
+          "exemple_fr": "C'est une étape cruciale.",
+          "note": "Plus fort que « important ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #11887614 (zogwarg) / #9129754 (Julien_PDC)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-008",
+          "en": "essential",
+          "fr": "essentiel",
+          "exemple_en": "The telephone is essential to modern life.",
+          "exemple_fr": "Le téléphone est indispensable à la vie moderne.",
+          "note": "« It is essential that… » = il est indispensable que…",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #279305 (CK) / #9147136 (manuchko)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-009",
+          "en": "adequate",
+          "fr": "adéquat",
+          "exemple_en": "No definition of poetry is adequate unless it be poetry itself.",
+          "exemple_fr": "Aucune définition de la poésie n'est adéquate, à moins qu'elle ne soit elle-même de la poésie.",
+          "note": "Veut dire « suffisant, correct », sans plus.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #841859 (Scott) / #1802629 (Scott)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-010",
+          "en": "sufficient",
+          "fr": "suffisant",
+          "exemple_en": "My explanation was not sufficient.",
+          "exemple_fr": "Mon explication n'était pas suffisante.",
+          "note": "Formel ; à l'oral : « enough ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #251313 (CK) / #130789 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-011",
+          "en": "consistent",
+          "fr": "cohérent",
+          "exemple_en": "You are not consistent in your actions.",
+          "exemple_fr": "Tu n'es pas cohérente dans tes actes.",
+          "note": "Faux ami : pas « consistant » ; veut dire « cohérent, régulier ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #17160 (Zifre) / #9162224 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-012",
+          "en": "reluctant",
+          "fr": "réticent",
+          "exemple_en": "I'm very reluctant to do that.",
+          "exemple_fr": "Je suis très réticent à le faire.",
+          "note": "Suivi de « to » : « reluctant to accept ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6260462 (CK) / #11589913 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-013",
+          "en": "eager",
+          "fr": "désireux",
+          "exemple_en": "He is very eager to go there.",
+          "exemple_fr": "Il est très impatient d'y aller.",
+          "note": "Suivi de « to » : « eager to learn » = impatient d'apprendre.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #290071 (CK) / #1344911 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-014",
+          "en": "ambiguous",
+          "fr": "ambigu",
+          "exemple_en": "The meaning of this sentence is ambiguous.",
+          "exemple_fr": "Le sens de cette phrase est ambigu.",
+          "note": "Prononciation : am-BIG-you-ous.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #57232 (CK) / #398170 (Scott)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-015",
+          "en": "competent",
+          "fr": "compétent",
+          "exemple_en": "Tom is competent, but Mary isn't.",
+          "exemple_fr": "Tom est compétent mais Mary ne l'est pas.",
+          "note": "Plus neutre que « skilled ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6664689 (CK) / #6733359 (GB3)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-016",
+          "en": "controversial",
+          "fr": "controversé",
+          "exemple_en": "It was a controversial decision.",
+          "exemple_fr": "Ce fut une décision controversée.",
+          "note": "Pour un sujet qui divise.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #4016479 (CK) / #11489981 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-017",
+          "en": "efficient",
+          "fr": "efficace",
+          "exemple_en": "She is an efficient and reliable assistant.",
+          "exemple_fr": "C'est une assistante efficace et digne de confiance.",
+          "note": "Différence : « efficient » = sans perte de temps ; « effective » = qui donne le résultat voulu.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #317293 (CK) / #337264 (TRANG)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-018",
+          "en": "valid",
+          "fr": "valable",
+          "exemple_en": "The ticket is valid for a week.",
+          "exemple_fr": "Le ticket est valable pendant une semaine.",
+          "note": "Pour un document (« a valid passport ») ou un argument (« a valid point »).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #45817 (CK) / #750141 (Erwan29200)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-019",
+          "en": "explicit",
+          "fr": "explicite",
+          "exemple_en": "Some implicit elements can be made explicit.",
+          "exemple_fr": "Des éléments implicites peuvent être explicites.",
+          "note": "Contraire : « implicit ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3214480 (AlanF_US) / #3216960 (Dreamk33)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-020",
+          "en": "flexible",
+          "fr": "flexible",
+          "exemple_en": "You have to be flexible.",
+          "exemple_fr": "Tu dois être flexible.",
+          "note": "Pour des horaires ou une personne adaptable.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2545669 (CK) / #7291179 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-021",
+          "en": "genuine",
+          "fr": "authentique",
+          "exemple_en": "I think that these are genuine.",
+          "exemple_fr": "Je pense qu'elles sont authentiques.",
+          "note": "Pour un objet ou un sentiment sincère.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #7520116 (CK) / #7526037 (tras)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-022",
+          "en": "inevitable",
+          "fr": "inévitable",
+          "exemple_en": "These kinds of mistakes are inevitable.",
+          "exemple_fr": "Ces types d'erreurs sont inévitables.",
+          "note": "« It was inevitable that… ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5137573 (CK) / #8357391 (zarisi)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-023",
+          "en": "legitimate",
+          "fr": "légitime",
+          "exemple_en": "It's a legitimate question.",
+          "exemple_fr": "C'est une question légitime.",
+          "note": "Prononciation : le-GI-ti-mate.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #3142796 (CK) / #11859784 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-024",
+          "en": "versatile",
+          "fr": "polyvalent",
+          "exemple_en": "The programming language Java is highly versatile.",
+          "exemple_fr": "Le langage de programmation Java est très polyvalent.",
+          "note": "Faux ami : « versatile » = polyvalent, plein de talents ; pas « changeant ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2420824 (ACB) / #8924974 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-025",
+          "en": "obsolete",
+          "fr": "obsolète",
+          "exemple_en": "For all practical purposes, that word is obsolete.",
+          "exemple_fr": "Pour toutes fins pratiques, ce mot est obsolète.",
+          "note": "Pour une technologie dépassée.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6994467 (AlanF_US) / #8751259 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-026",
+          "en": "outstanding",
+          "fr": "exceptionnel",
+          "exemple_en": "He has an outstanding talent for music.",
+          "exemple_fr": "Il a un talent exceptionnel pour la musique.",
+          "note": "Peut aussi vouloir dire « en suspens » : « outstanding payment » = paiement en attente.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #284779 (Zifre) / #1225073 (rene1596)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-027",
+          "en": "plausible",
+          "fr": "plausible",
+          "exemple_en": "This thing seems very plausible to me.",
+          "exemple_fr": "Cette chose me semble très plausible.",
+          "note": "Contraire : « implausible ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1645707 (CM) / #11898223 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-028",
+          "en": "preliminary",
+          "fr": "préliminaire",
+          "exemple_en": "A preliminary hearing is scheduled for October 20th.",
+          "exemple_fr": "Une audience préliminaire est prévue pour le 20 octobre.",
+          "note": "« Preliminary results » = premiers résultats.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #4499274 (CK) / #5814336 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-029",
+          "en": "rigorous",
+          "fr": "rigoureux",
+          "exemple_en": "The argument is rigorous and coherent but ultimately unconvincing.",
+          "exemple_fr": "L'argument est rigoureux et cohérent mais au bout du compte peu convaincant.",
+          "note": "Pour une méthode stricte et précise.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #713036 (darinmex) / #801791 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-030",
+          "en": "subtle",
+          "fr": "subtil",
+          "exemple_en": "Her exotic perfume has a subtle scent.",
+          "exemple_fr": "Son parfum exotique a une odeur subtile.",
+          "note": "Le « b » ne se prononce pas : « SUT-tl ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #309118 (auteur inconnu) / #133746 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-031",
+          "en": "tentative",
+          "fr": "provisoire",
+          "exemple_en": "I have a tentative schedule.",
+          "exemple_fr": "J'ai un calendrier provisoire.",
+          "note": "Faux ami : pas « tentative » (attempt) ; veut dire « provisoire, hésitant ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2358833 (CK) / #8648161 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-032",
+          "en": "thorough",
+          "fr": "minutieux",
+          "exemple_en": "I like to be thorough.",
+          "exemple_fr": "J'aime être minutieux.",
+          "note": "Prononciation : « THUR-uh ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2377498 (CK) / #2383936 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-033",
+          "en": "transparent",
+          "fr": "transparent",
+          "exemple_en": "This transparent liquid contains a kind of poison.",
+          "exemple_fr": "Ce liquide transparent contient une sorte de poison.",
+          "note": "Aussi au figuré : une gestion « transparente ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #57643 (auteur inconnu) / #236662 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-034",
+          "en": "unprecedented",
+          "fr": "sans précédent",
+          "exemple_en": "We're going through an unprecedented health crisis.",
+          "exemple_fr": "Nous vivons une crise sanitaire sans précédent.",
+          "note": "Très courant dans les médias.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #13871118 (zogwarg) / #8641278 (Julien_PDC)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-035",
+          "en": "vague",
+          "fr": "vague",
+          "exemple_en": "She had a vague feeling of guilt.",
+          "exemple_fr": "Elle éprouvait un vague sentiment de culpabilité.",
+          "note": "Pour une réponse imprécise.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #308728 (CK) / #7752443 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-036",
+          "en": "confidential",
+          "fr": "confidentiel",
+          "exemple_en": "We need to keep this confidential.",
+          "exemple_fr": "Nous avons besoin de garder cela confidentiel.",
+          "note": "« Strictly confidential » = strictement confidentiel.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1096332 (CK) / #1100117 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-037",
+          "en": "sympathetic",
+          "fr": "compatissant",
+          "exemple_en": "I thought you'd be more sympathetic.",
+          "exemple_fr": "Je pensais que tu serais plus compatissante.",
+          "note": "Faux ami : pas « sympathique » (nice, friendly) mais « compatissant ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #3113584 (CK) / #11398737 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-038",
+          "en": "accurate",
+          "fr": "précis",
+          "exemple_en": "I hope that this is accurate information.",
+          "exemple_fr": "J'espère que ces informations sont exactes.",
+          "note": "Pour des chiffres, des informations exactes.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6879191 (CK) / #11217023 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-039",
+          "en": "cautious",
+          "fr": "prudent",
+          "exemple_en": "He is too cautious to try anything new.",
+          "exemple_fr": "Il est trop prudent pour essayer quoi que ce soit de nouveau.",
+          "note": "Synonyme de « careful », plus soutenu.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #288809 (CK) / #6706828 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-040",
+          "en": "considerate",
+          "fr": "attentionné",
+          "exemple_en": "That's very considerate of you.",
+          "exemple_fr": "C'est très prévenant de ta part.",
+          "note": "Faux ami : pas « considéré » ; veut dire « prévenant, attentionné ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2915292 (Hybrid) / #3591527 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-041",
+          "en": "deliberate",
+          "fr": "délibéré",
+          "exemple_en": "Do you think that was deliberate?",
+          "exemple_fr": "Penses-tu que c'était délibéré ?",
+          "note": "Aussi « réfléchi, lent » : « a deliberate pace ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #3359966 (CK) / #12034931 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-042",
+          "en": "hostile",
+          "fr": "hostile",
+          "exemple_en": "The residents are all hostile towards newcomers.",
+          "exemple_fr": "Les habitants sont tous hostiles aux nouveaux venus.",
+          "note": "Prononciation britannique : « HOS-tail » ; américaine : « HOS-tl ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6690530 (shekitten) / #1974919 (nimfeo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-043",
+          "en": "mandatory",
+          "fr": "obligatoire",
+          "exemple_en": "A cooking course should be mandatory in schools.",
+          "exemple_fr": "Un cours de cuisine devrait être obligatoire à l'école.",
+          "note": "Synonyme : « compulsory ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #325772 (CK) / #2307254 (larimael)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-044",
+          "en": "mutual",
+          "fr": "mutuel",
+          "exemple_en": "Keiko and Ichiro parted with mutual consent.",
+          "exemple_fr": "Keiko et Ichiro se sont séparés de consentement mutuel.",
+          "note": "« A mutual friend » = un ami commun.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #326943 (auteur inconnu) / #890786 (Scott)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-045",
+          "en": "reasonable",
+          "fr": "raisonnable",
+          "exemple_en": "I know that Tom will be reasonable.",
+          "exemple_fr": "Je sais que Tom sera raisonnable.",
+          "note": "« A reasonable price » = un prix correct.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6838563 (CK) / #6839342 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-046",
+          "en": "skeptical",
+          "fr": "sceptique",
+          "exemple_en": "Tom told everybody that he was skeptical.",
+          "exemple_fr": "Tom a dit à tout le monde qu'il était sceptique.",
+          "note": "Orthographe britannique : « sceptical ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6647320 (CK) / #10791499 (filbert)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-047",
+          "en": "straightforward",
+          "fr": "simple",
+          "exemple_en": "Chinese grammar is remarkably straightforward for beginners.",
+          "exemple_fr": "La grammaire chinoise est remarquablement simple pour les débutants.",
+          "note": "Veut dire « simple, sans complication » ou « franc ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #13959902 (Adelpa) / #13959919 (Adelpa)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-048",
+          "en": "tedious",
+          "fr": "fastidieux",
+          "exemple_en": "They are weary of their tedious work.",
+          "exemple_fr": "Ils sont las de leur travail fastidieux.",
+          "note": "Pour une tâche longue et ennuyeuse.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #68058 (AlanF_US) / #10748961 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-049",
+          "en": "urgent",
+          "fr": "urgent",
+          "exemple_en": "There is an urgent message for you.",
+          "exemple_fr": "Il y a un message urgent pour vous.",
+          "note": "Prononciation : « UR-jent ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #71071 (CK) / #964644 (NomadSoul)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-adjectifs-050",
+          "en": "willing",
+          "fr": "prêt",
+          "exemple_en": "Tom says that he's willing to help.",
+          "exemple_fr": "Tom dit qu'il est prêt à aider.",
+          "note": "Suivi de « to » : « willing to help » = prêt à aider.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #4664252 (CK) / #5816468 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     },
     {
       "id": "prepositions",
       "titre": "Prépositions",
-      "elements": []
+      "elements": [
+        {
+          "id": "adv-prepositions-001",
+          "en": "in accordance with",
+          "fr": "conformément à",
+          "exemple_en": "You must act in accordance with the rules.",
+          "exemple_fr": "Vous devez agir conformément aux règles.",
+          "note": "Très formel : contrats, règlements.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #16217 (Zifre) / #11738815 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-002",
+          "en": "on behalf of",
+          "fr": "au nom de",
+          "exemple_en": "I'm writing to you on behalf of my mother.",
+          "exemple_fr": "Je vous écris au nom de ma mère.",
+          "note": "Pour parler ou agir pour quelqu'un d'autre.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #10545527 (CK) / #10556336 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-003",
+          "en": "with regard to",
+          "fr": "à propos de",
+          "exemple_en": "With regard to the style this car is best.",
+          "exemple_fr": "En matière de style, cette voiture est la meilleure.",
+          "note": "Formel, à l'écrit ; à l'oral : « about ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #51979 (auteur inconnu) / #1097856 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-004",
+          "en": "prior to",
+          "fr": "avant",
+          "exemple_en": "This happened prior to receiving your letter.",
+          "exemple_fr": "Ceci est survenu avant la réception de ta lettre.",
+          "note": "Formel ; synonyme de « before ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #17072 (Zifre) / #481803 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-005",
+          "en": "notwithstanding",
+          "fr": "nonobstant",
+          "exemple_en": "This problem notwithstanding, progress has been made.",
+          "exemple_fr": "Malgré ce problème, des progrès ont été accomplis.",
+          "note": "Très formel, surtout juridique.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #12354520 (sundown) / #12354523 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-006",
+          "en": "to some extent",
+          "fr": "dans une certaine mesure",
+          "exemple_en": "I agree with you to some extent.",
+          "exemple_fr": "Je suis d'accord avec vous, dans une certaine mesure.",
+          "note": "Pour nuancer son accord : « I agree to some extent ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #67189 (CK) / #459675 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-007",
+          "en": "in terms of",
+          "fr": "en termes de",
+          "exemple_en": "In terms of salary, that job is fantastic.",
+          "exemple_fr": "En termes de salaire, le poste est super.",
+          "note": "Pour préciser sous quel angle on parle.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #19529 (CK) / #479078 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-008",
+          "en": "in addition to",
+          "fr": "en plus de",
+          "exemple_en": "In addition to English, he speaks German.",
+          "exemple_fr": "En plus de l'anglais, il parle aussi l'allemand.",
+          "note": "Suivi d'un nom ou d'un verbe en -ing.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #26336 (CK) / #1795975 (Rovo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-009",
+          "en": "regardless of",
+          "fr": "peu importe",
+          "exemple_en": "She buys what she wants regardless of the cost.",
+          "exemple_fr": "Elle achète ce qu'elle veut, peu importe le prix.",
+          "note": "Veut dire « sans tenir compte de ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #313299 (CK) / #7435451 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-010",
+          "en": "on top of",
+          "fr": "au-dessus de",
+          "exemple_en": "Put this book on top of the others.",
+          "exemple_fr": "Mets ce livre au-dessus des autres.",
+          "note": "Au sens figuré : « on top of that » = en plus de ça.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #56996 (CK) / #936958 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-011",
+          "en": "by means of",
+          "fr": "au moyen de",
+          "exemple_en": "We express our thoughts by means of words.",
+          "exemple_fr": "Nous exprimons nos pensées au moyen de mots.",
+          "note": "Formel ; pour l'instrument ou la méthode.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #270065 (ceviri_atolyesi) / #538942 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-012",
+          "en": "with respect to",
+          "fr": "quant à",
+          "exemple_en": "With respect to this question, there are three problems.",
+          "exemple_fr": "Il y a trois problèmes relatifs à cette question.",
+          "note": "Formel : « en ce qui concerne ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #56744 (auteur inconnu) / #560656 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-013",
+          "en": "in case of",
+          "fr": "en cas de",
+          "exemple_en": "In case of fire, telephone the fire station.",
+          "exemple_fr": "En cas de feu, appelez la caserne de pompiers.",
+          "note": "Consignes et règlements : « In case of fire… ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #23828 (CK) / #1897223 (Scott)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-014",
+          "en": "on account of",
+          "fr": "en raison de",
+          "exemple_en": "The road was closed on account of the flood.",
+          "exemple_fr": "La route a été coupée en raison de l'inondation.",
+          "note": "Formel ; synonyme de « because of ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #280479 (CM) / #11701975 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-015",
+          "en": "as opposed to",
+          "fr": "par opposition à",
+          "exemple_en": "Red, as opposed to green, is a sign of danger.",
+          "exemple_fr": "Le rouge, par opposition au vert, est un signe de danger.",
+          "note": "Pour opposer deux choses.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #32261 (AlanF_US) / #8983916 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-016",
+          "en": "in favor of",
+          "fr": "en faveur de",
+          "exemple_en": "I am in favor of the option.",
+          "exemple_fr": "Je suis en faveur de cette option.",
+          "note": "Orthographe britannique : « in favour of ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #254221 (CK) / #11481757 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-017",
+          "en": "in practice",
+          "fr": "en pratique",
+          "exemple_en": "Our idea did not work in practice.",
+          "exemple_fr": "Notre idée n'a pas fonctionné en pratique.",
+          "note": "Souvent opposé à « in theory ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #247519 (auteur inconnu) / #352365 (Barbiche0)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-018",
+          "en": "on the basis of",
+          "fr": "sur la base de",
+          "exemple_en": "It's punishment meted out on the basis of skin color.",
+          "exemple_fr": "C'est une sanction infligée sur la base de la couleur de peau.",
+          "note": "Pour la raison d'une décision.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #10621515 (auteur inconnu) / #10621516 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-019",
+          "en": "in theory",
+          "fr": "en théorie",
+          "exemple_en": "In theory, it's possible.",
+          "exemple_fr": "En théorie, c'est possible.",
+          "note": "Souvent suivi de « but in practice… ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #9531933 (shekitten) / #10809977 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-020",
+          "en": "upon",
+          "fr": "sur",
+          "exemple_en": "A map is available upon request.",
+          "exemple_fr": "Une carte est fournie sur demande.",
+          "note": "Plus formel que « on » ; « upon arrival » = dès l'arrivée.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #54298 (CK) / #11603 (dominiko)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-021",
+          "en": "amid",
+          "fr": "au milieu de",
+          "exemple_en": "The tower stood amid the ruins.",
+          "exemple_fr": "La tour se dressait au milieu des ruines.",
+          "note": "Formel, journalistique : « amid the crisis ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #44766 (CM) / #10490220 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-022",
+          "en": "beneath",
+          "fr": "sous",
+          "exemple_en": "The cows are resting beneath the tree.",
+          "exemple_fr": "Les vaches se reposent sous l'arbre.",
+          "note": "Plus littéraire que « under » ; « beneath me » = indigne de moi.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #8181706 (Hybrid) / #11927542 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-023",
+          "en": "alongside",
+          "fr": "à côté de",
+          "exemple_en": "Houses were lined up alongside the highway.",
+          "exemple_fr": "Les maisons s'alignaient le long de la route.",
+          "note": "Aussi « aux côtés de » : travailler aux côtés de quelqu'un.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #21768 (auxitt) / #1536043 (Anne_Paen)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-024",
+          "en": "in charge of",
+          "fr": "responsable de",
+          "exemple_en": "I'm in charge of this mission.",
+          "exemple_fr": "Je suis responsable de cette mission.",
+          "note": "« Who's in charge here? » = qui est le responsable ici ?",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #2542421 (CK) / #6167054 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-025",
+          "en": "by virtue of",
+          "fr": "en vertu de",
+          "exemple_en": "She became rich by virtue of hard work and good business sense.",
+          "exemple_fr": "Elle est devenue riche grâce à un travail acharné et à un bon sens des affaires.",
+          "note": "Très formel.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #18846 (Zifre) / #9173 (Petro1)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-026",
+          "en": "in the absence of",
+          "fr": "en l'absence de",
+          "exemple_en": "In the absence of her mother, she looks after her sister.",
+          "exemple_fr": "En l'absence de sa mère, elle s'occupe de sa sœur.",
+          "note": "Formel.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #320540 (auteur inconnu) / #337858 (Barbiche0)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-027",
+          "en": "for the sake of",
+          "fr": "pour le bien de",
+          "exemple_en": "I did so for the sake of my health.",
+          "exemple_fr": "Je l'ai fait pour le bien de ma santé.",
+          "note": "« For the sake of clarity » = par souci de clarté.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #258249 (CM) / #3448018 (Scorpionvenin14)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-028",
+          "en": "in exchange for",
+          "fr": "en échange de",
+          "exemple_en": "I offer you my gratitude in exchange for your kindness.",
+          "exemple_fr": "Je vous offre ma gratitude en échange de votre gentillesse.",
+          "note": "Suivi d'un nom.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #3446506 (pauldhunt) / #3446590 (felix63)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-029",
+          "en": "at the expense of",
+          "fr": "au détriment de",
+          "exemple_en": "Don't obtain wealth at the expense of your conscience.",
+          "exemple_fr": "N'acquiers pas la richesse au détriment de ta conscience.",
+          "note": "Peut aussi vouloir dire « aux frais de ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #325898 (Dejo) / #413969 (jerom)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-030",
+          "en": "in contrast to",
+          "fr": "contrairement à",
+          "exemple_en": "She seemed happy in contrast to the man.",
+          "exemple_fr": "Contrairement à l'homme, elle avait l'air heureuse.",
+          "note": "Pour souligner une différence.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #311325 (auteur inconnu) / #444879 (gamma)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-031",
+          "en": "as a result of",
+          "fr": "à cause de",
+          "exemple_en": "As a result of pollution, the lake is without any form of life.",
+          "exemple_fr": "À cause de la pollution, le lac est dépourvu de toute forme de vie.",
+          "note": "Pour exprimer une cause, à l'écrit comme à l'oral soutenu.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #25710 (carlosalberto) / #12329400 (carlosalberto)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-032",
+          "en": "as of",
+          "fr": "à partir de",
+          "exemple_en": "That station will be retired as of tomorrow.",
+          "exemple_fr": "Cette gare va être fermée à compter de demain.",
+          "note": "« As of Monday » = à compter de lundi.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #975497 (Ronin1134) / #976112 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-033",
+          "en": "as for",
+          "fr": "quant à",
+          "exemple_en": "As for myself, Saturday will be convenient.",
+          "exemple_fr": "Pour ma part, samedi m'irait.",
+          "note": "Pour passer à un autre sujet : « As for me, … ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #250072 (CM) / #11489186 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-034",
+          "en": "owing to",
+          "fr": "en raison de",
+          "exemple_en": "Owing to the storm, the ship could not leave port.",
+          "exemple_fr": "En raison de la tempête, le navire n'a pas pu quitter le port.",
+          "note": "Formel, britannique ; synonyme de « due to ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #325269 (CM) / #11723806 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-035",
+          "en": "except for",
+          "fr": "excepté",
+          "exemple_en": "I had no friends except for Tom.",
+          "exemple_fr": "Je n'avais aucun ami excepté Tom.",
+          "note": "Pour une exception dans une affirmation générale.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #5418140 (Hybrid) / #5857523 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-036",
+          "en": "in response to",
+          "fr": "en réponse à",
+          "exemple_en": "He nodded in response to my question.",
+          "exemple_fr": "Il a incliné la tête en réponse à ma question.",
+          "note": "Courant dans les e-mails professionnels.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #297878 (CK) / #1330647 (Scott)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-037",
+          "en": "in relation to",
+          "fr": "par rapport à",
+          "exemple_en": "In relation to this, I am to blame.",
+          "exemple_fr": "Concernant ceci, je suis responsable.",
+          "note": "Formel ; « en ce qui concerne ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #56037 (auteur inconnu) / #499108 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-038",
+          "en": "in due course",
+          "fr": "en temps voulu",
+          "exemple_en": "The conference will commence in due course.",
+          "exemple_fr": "La conférence débutera en temps voulu.",
+          "note": "Formel ; promesse vague sur le délai.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #22499 (UrpleReen) / #12404211 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-039",
+          "en": "on the contrary",
+          "fr": "au contraire",
+          "exemple_en": "No, unfortunately; on the contrary.",
+          "exemple_fr": "Malheureusement non ; au contraire.",
+          "note": "Pour contredire fermement ce qui précède.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6147478 (sundown) / #1156998 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-040",
+          "en": "in the meantime",
+          "fr": "en attendant",
+          "exemple_en": "What should I do in the meantime?",
+          "exemple_fr": "Que devrais-je faire en attendant ?",
+          "note": "Synonyme : « meanwhile ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #3415281 (CK) / #4959222 (franlexcois)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-041",
+          "en": "at short notice",
+          "fr": "en toute urgence",
+          "exemple_en": "I had to make a speech at short notice.",
+          "exemple_fr": "J'ai dû faire un discours en toute urgence.",
+          "note": "Britannique ; en américain : « on short notice ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #256857 (auteur inconnu) / #645323 (bojnin)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-042",
+          "en": "on hold",
+          "fr": "en attente",
+          "exemple_en": "We took the liberty of putting your candidacy on hold.",
+          "exemple_fr": "Nous avons pris la liberté de mettre votre candidature en attente.",
+          "note": "Projet suspendu, ou appel en attente.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #1091583 (Eldad) / #1091581 (Eldad)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-043",
+          "en": "under way",
+          "fr": "en cours",
+          "exemple_en": "Preparations for the ceremony are under way.",
+          "exemple_fr": "Les préparations pour la cérémonie sont en cours.",
+          "note": "« The meeting is under way » = la réunion a commencé.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #264921 (CM) / #1900709 (Scott)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-044",
+          "en": "by no means",
+          "fr": "en aucun cas",
+          "exemple_en": "The results are by no means satisfactory.",
+          "exemple_fr": "Les résultats ne sont en aucune manière satisfaisants.",
+          "note": "Négation forte et soutenue.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #238606 (CK) / #1099334 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-045",
+          "en": "in person",
+          "fr": "en personne",
+          "exemple_en": "I needed to see you in person.",
+          "exemple_fr": "J'avais besoin de te voir en personne.",
+          "note": "Contraire : « online », « by phone ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2387848 (CK) / #3314307 (Malape)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-046",
+          "en": "under the circumstances",
+          "fr": "dans ces conditions",
+          "exemple_en": "Under the circumstances I cannot allow the request.",
+          "exemple_fr": "Dans ces conditions, je ne peux pas accepter la demande.",
+          "note": "Aussi « in the circumstances ».",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #51212 (auteur inconnu) / #1369597 (slegros)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-047",
+          "en": "as a matter of fact",
+          "fr": "en fait",
+          "exemple_en": "As a matter of fact, I do speak French.",
+          "exemple_fr": "En fait, je parle français.",
+          "note": "Pour apporter une précision, parfois une contradiction polie.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #5909665 (CK) / #6926590 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-048",
+          "en": "for the time being",
+          "fr": "pour le moment",
+          "exemple_en": "This will do for the time being.",
+          "exemple_fr": "Cela fera l'affaire pour le moment.",
+          "note": "Situation provisoire.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #38410 (CK) / #180808 (Romira)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-049",
+          "en": "in the long run",
+          "fr": "à long terme",
+          "exemple_en": "In the long run, prices will rise.",
+          "exemple_fr": "À long terme, les prix augmenteront.",
+          "note": "Pour les conséquences futures.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #238645 (CK) / #12578458 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-prepositions-050",
+          "en": "on the whole",
+          "fr": "dans l'ensemble",
+          "exemple_en": "On the whole, the event was successful.",
+          "exemple_fr": "Dans l'ensemble, l'événement a été un succès.",
+          "note": "Pour un jugement global.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #65120 (CK) / #12617076 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     },
     {
       "id": "verbes",
       "titre": "Verbes essentiels",
-      "elements": []
+      "elements": [
+        {
+          "id": "adv-verbes-001",
+          "en": "arise",
+          "formes": {
+            "base": "arise",
+            "past": "arose",
+            "pp": "arisen"
+          },
+          "fr": "surgir",
+          "exemple_en": "Some problems have arisen.",
+          "exemple_fr": "Certains problèmes ont surgi.",
+          "note": "Formes : arise – arose – arisen ; « if any problems arise » = si des problèmes surviennent.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #12173112 (CK) / #12961818 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-002",
+          "en": "bear",
+          "formes": {
+            "base": "bear",
+            "past": "bore",
+            "pp": "borne"
+          },
+          "fr": "supporter",
+          "exemple_en": "I couldn't bear to look at her.",
+          "exemple_fr": "Je ne supportais pas de la regarder.",
+          "note": "« I can't bear it » = je ne le supporte pas ; « bear in mind » = garder à l'esprit.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary (recopiées à la main)",
+            "exemple": "Tatoeba #317594 (CK) / #335987 (Orane)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-003",
+          "en": "seek",
+          "formes": {
+            "base": "seek",
+            "past": "sought",
+            "pp": "sought"
+          },
+          "fr": "chercher",
+          "exemple_en": "I seek professional help for my issues.",
+          "exemple_fr": "Je cherche de l'aide professionnelle pour mes problèmes.",
+          "note": "Formel ; synonyme de « look for » ; formes : seek – sought – sought.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #5649477 (Schierbeck) / #5649938 (Scorpionvenin14)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-004",
+          "en": "forbid",
+          "formes": {
+            "base": "forbid",
+            "past": "forbade",
+            "pp": "forbidden"
+          },
+          "fr": "interdire",
+          "exemple_en": "I am forbidden to use this telephone.",
+          "exemple_fr": "Il m'est interdit d'utiliser ce téléphone.",
+          "note": "Formes : forbid – forbade – forbidden.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #253707 (CK) / #7265 (fucongcong)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-005",
+          "en": "foresee",
+          "formes": {
+            "base": "foresee",
+            "past": "foresaw",
+            "pp": "foreseen"
+          },
+          "fr": "prévoir",
+          "exemple_en": "That was a difficult problem to foresee.",
+          "exemple_fr": "C'était un problème difficile à prévoir.",
+          "note": "Formes : foresee – foresaw – foreseen.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #12219010 (megamanenm) / #12219014 (megamanenm)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-006",
+          "en": "overcome",
+          "formes": {
+            "base": "overcome",
+            "past": "overcame",
+            "pp": "overcome"
+          },
+          "fr": "surmonter",
+          "exemple_en": "What's the best way to overcome depression?",
+          "exemple_fr": "Quelle est la meilleure façon de surmonter la dépression ?",
+          "note": "Formes : overcome – overcame – overcome ; « overcome a difficulty ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #8338176 (CK) / #12469472 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-007",
+          "en": "cooperate",
+          "formes": {
+            "base": "cooperate",
+            "past": "cooperated",
+            "pp": "cooperated"
+          },
+          "fr": "coopérer",
+          "exemple_en": "We will be happy to cooperate.",
+          "exemple_fr": "Nous serons heureux de coopérer.",
+          "note": "Suivi de « with » : « cooperate with the police ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2044737 (CK) / #7804049 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-008",
+          "en": "undergo",
+          "formes": {
+            "base": "undergo",
+            "past": "underwent",
+            "pp": "undergone"
+          },
+          "fr": "subir",
+          "exemple_en": "Father is going to undergo an operation.",
+          "exemple_fr": "Père va subir une opération.",
+          "note": "Formel ; « undergo surgery » = subir une opération.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #319267 (CN) / #134906 (Julien_PDC)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-009",
+          "en": "undertake",
+          "formes": {
+            "base": "undertake",
+            "past": "undertook",
+            "pp": "undertaken"
+          },
+          "fr": "entreprendre",
+          "exemple_en": "He always shows great determination in everything he undertakes.",
+          "exemple_fr": "Il fait toujours preuve d'une grande détermination dans tout ce qu'il entreprend.",
+          "note": "Formel ; formes : undertake – undertook – undertaken.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2266039 (_undertoad) / #12180719 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-010",
+          "en": "uphold",
+          "formes": {
+            "base": "uphold",
+            "past": "upheld",
+            "pp": "upheld"
+          },
+          "fr": "soutenir",
+          "exemple_en": "I have a public image to uphold.",
+          "exemple_fr": "J'ai une réputation à maintenir.",
+          "note": "Formel ; « uphold a decision » = confirmer, maintenir.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #12983260 (LoverofEnglish) / #12987393 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-011",
+          "en": "withdraw",
+          "formes": {
+            "base": "withdraw",
+            "past": "withdrew",
+            "pp": "withdrawn"
+          },
+          "fr": "retirer",
+          "exemple_en": "Tom withdrew some money from the bank.",
+          "exemple_fr": "Tom a retiré de l'argent à la banque.",
+          "note": "« Withdraw money » = retirer de l'argent ; formes : withdraw – withdrew – withdrawn.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #1092255 (CK) / #8264688 (Talwit)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-012",
+          "en": "withhold",
+          "formes": {
+            "base": "withhold",
+            "past": "withheld",
+            "pp": "withheld"
+          },
+          "fr": "dissimuler",
+          "exemple_en": "I think she is withholding information from the police.",
+          "exemple_fr": "Je pense qu'elle dissimule des informations à la police.",
+          "note": "Formel ; « withhold information » = cacher des informations.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #313383 (CK) / #350234 (Barbiche0)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-013",
+          "en": "mislead",
+          "formes": {
+            "base": "mislead",
+            "past": "misled",
+            "pp": "misled"
+          },
+          "fr": "induire en erreur",
+          "exemple_en": "Tom misled me.",
+          "exemple_fr": "Tom m'a induit en erreur.",
+          "note": "Formes : mislead – misled – misled ; « misleading » = trompeur.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2237388 (CK) / #9463954 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-014",
+          "en": "acknowledge",
+          "formes": {
+            "base": "acknowledge",
+            "past": "acknowledged",
+            "pp": "acknowledged"
+          },
+          "fr": "reconnaître",
+          "exemple_en": "Tom acknowledges that he was defeated.",
+          "exemple_fr": "Thomas reconnaît qu'il a été défait.",
+          "note": "Veut dire « reconnaître » ; « acknowledge receipt » = accuser réception.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #37021 (CK) / #960085 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-015",
+          "en": "address",
+          "formes": {
+            "base": "address",
+            "past": "addressed",
+            "pp": "addressed"
+          },
+          "fr": "s'adresser",
+          "exemple_en": "I addressed the letter to my aunt.",
+          "exemple_fr": "J'ai adressé la lettre à ma tante.",
+          "note": "« Address an issue » = traiter un problème.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #253243 (CK) / #7701791 (Maxence)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-016",
+          "en": "anticipate",
+          "formes": {
+            "base": "anticipate",
+            "past": "anticipated",
+            "pp": "anticipated"
+          },
+          "fr": "prévoir",
+          "exemple_en": "Did I not anticipate this?",
+          "exemple_fr": "Ne l'avais-je pas prévu ?",
+          "note": "Veut dire « prévoir » ; faux ami partiel : pas toujours « anticiper ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #1747281 (belgavox) / #1370863 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-017",
+          "en": "assess",
+          "formes": {
+            "base": "assess",
+            "past": "assessed",
+            "pp": "assessed"
+          },
+          "fr": "évaluer",
+          "exemple_en": "How do you assess your students?",
+          "exemple_fr": "Comment évaluez-vous vos étudiants ?",
+          "note": "Formel ; « assess the situation » = évaluer la situation.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #69828 (CK) / #1353853 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-018",
+          "en": "assure",
+          "formes": {
+            "base": "assure",
+            "past": "assured",
+            "pp": "assured"
+          },
+          "fr": "assurer",
+          "exemple_en": "I assure you this isn't a joke.",
+          "exemple_fr": "Je vous assure que ce n'est pas une blague.",
+          "note": "« I assure you » = je vous assure ; différence : « ensure » = garantir.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2293457 (CK) / #10668904 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-019",
+          "en": "clarify",
+          "formes": {
+            "base": "clarify",
+            "past": "clarified",
+            "pp": "clarified"
+          },
+          "fr": "clarifier",
+          "exemple_en": "We need to clarify a few details.",
+          "exemple_fr": "Nous avons besoin de clarifier quelques détails.",
+          "note": "« Could you clarify that? » = pourriez-vous préciser ?",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2953719 (CK) / #5403660 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-020",
+          "en": "collaborate",
+          "formes": {
+            "base": "collaborate",
+            "past": "collaborated",
+            "pp": "collaborated"
+          },
+          "fr": "collaborer",
+          "exemple_en": "We should collaborate on the project.",
+          "exemple_fr": "Nous devrions collaborer au projet.",
+          "note": "Suivi de « with » : « collaborate with a team ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #1488323 (marco87) / #1488337 (marco87)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-021",
+          "en": "comply",
+          "formes": {
+            "base": "comply",
+            "past": "complied",
+            "pp": "complied"
+          },
+          "fr": "se conformer",
+          "exemple_en": "He had to comply with her decision.",
+          "exemple_fr": "Il a dû se conformer à sa décision.",
+          "note": "Suivi de « with » : « comply with the rules ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #3057803 (patgfisher) / #8923135 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-022",
+          "en": "notify",
+          "formes": {
+            "base": "notify",
+            "past": "notified",
+            "pp": "notified"
+          },
+          "fr": "informer",
+          "exemple_en": "Why wasn't I notified about this immediately?",
+          "exemple_fr": "Pourquoi n'en ai-je pas été informé immédiatement ?",
+          "note": "Formel : « notify someone of something » = informer officiellement.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2872126 (CK) / #11981999 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-023",
+          "en": "convey",
+          "formes": {
+            "base": "convey",
+            "past": "conveyed",
+            "pp": "conveyed"
+          },
+          "fr": "communiquer",
+          "exemple_en": "We often use gestures to convey simple messages.",
+          "exemple_fr": "Nous utilisons souvent des gestes pour communiquer des messages simples.",
+          "note": "« Convey a message » = transmettre un message.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #248545 (CK) / #11255440 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-024",
+          "en": "delegate",
+          "formes": {
+            "base": "delegate",
+            "past": "delegated",
+            "pp": "delegated"
+          },
+          "fr": "déléguer",
+          "exemple_en": "She must learn to delegate her responsibilities. She cannot do everything herself.",
+          "exemple_fr": "Elle doit apprendre à déléguer ses responsabilités. Elle ne peut pas tout faire elle-même.",
+          "note": "Verbe : DEL-e-gate ; « delegate tasks » = déléguer des tâches.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #3272636 (auteur inconnu) / #3272637 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-025",
+          "en": "demonstrate",
+          "formes": {
+            "base": "demonstrate",
+            "past": "demonstrated",
+            "pp": "demonstrated"
+          },
+          "fr": "démontrer",
+          "exemple_en": "Allow me to demonstrate.",
+          "exemple_fr": "Permettez-moi de démontrer.",
+          "note": "Formel ; synonyme de « show ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #3733562 (CK) / #10105163 (JumJum)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-026",
+          "en": "determine",
+          "formes": {
+            "base": "determine",
+            "past": "determined",
+            "pp": "determined"
+          },
+          "fr": "déterminer",
+          "exemple_en": "Our lives are determined by our environment.",
+          "exemple_fr": "Nos vies sont déterminées par notre environnement.",
+          "note": "« Determine the cause » = déterminer la cause.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #23372 (CK) / #1075447 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-027",
+          "en": "emphasize",
+          "formes": {
+            "base": "emphasize",
+            "past": "emphasized",
+            "pp": "emphasized"
+          },
+          "fr": "souligner",
+          "exemple_en": "She emphasized the importance of education.",
+          "exemple_fr": "Elle a souligné l'importance de l'éducation.",
+          "note": "Orthographe britannique : « emphasise » ; jamais « emphasize on ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #313252 (CK) / #4775330 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-028",
+          "en": "enhance",
+          "formes": {
+            "base": "enhance",
+            "past": "enhanced",
+            "pp": "enhanced"
+          },
+          "fr": "améliorer",
+          "exemple_en": "Can't you enhance the image?",
+          "exemple_fr": "Tu ne peux pas améliorer l'image ?",
+          "note": "Formel ; synonyme de « improve ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #3329814 (CK) / #7267143 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-029",
+          "en": "ensure",
+          "formes": {
+            "base": "ensure",
+            "past": "ensured",
+            "pp": "ensured"
+          },
+          "fr": "s'assurer",
+          "exemple_en": "Ensure that the needle has been sterilized beforehand.",
+          "exemple_fr": "Assurez-vous que l'aiguille ait été stérilisée au préalable.",
+          "note": "« Ensure that… » = veiller à ce que…",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #6076437 (Whidou) / #6076435 (Whidou)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-030",
+          "en": "establish",
+          "formes": {
+            "base": "establish",
+            "past": "established",
+            "pp": "established"
+          },
+          "fr": "établir",
+          "exemple_en": "Our ultimate goal is to establish world peace.",
+          "exemple_fr": "Notre ultime but est d'établir la paix dans le monde.",
+          "note": "« Establish a company » = fonder une entreprise.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #23432 (CK) / #1592449 (RoiOfTheSuisse)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-031",
+          "en": "evaluate",
+          "formes": {
+            "base": "evaluate",
+            "past": "evaluated",
+            "pp": "evaluated"
+          },
+          "fr": "évaluer",
+          "exemple_en": "It's difficult to evaluate his ability.",
+          "exemple_fr": "Il est difficile d'évaluer sa compétence.",
+          "note": "Synonyme de « assess ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #285213 (CK) / #139075 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-032",
+          "en": "propose",
+          "formes": {
+            "base": "propose",
+            "past": "proposed",
+            "pp": "proposed"
+          },
+          "fr": "proposer",
+          "exemple_en": "How do you propose to do that?",
+          "exemple_fr": "Comment proposez-vous de le faire ?",
+          "note": "« How do you propose to… ? » = comment comptez-vous… ? (soutenu).",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #3592209 (CK) / #3601297 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-033",
+          "en": "highlight",
+          "formes": {
+            "base": "highlight",
+            "past": "highlighted",
+            "pp": "highlighted"
+          },
+          "fr": "souligner",
+          "exemple_en": "Spoilers ahead! If you don't mind that then read after highlighting (colour inverting).",
+          "exemple_fr": "Attention casse-pieds ! Si ça ne te dérange pas alors lis après le soulignage (en inversion couleur).",
+          "note": "« Highlight a problem » = souligner un problème.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #328322 (fcbond) / #486660 (hortusdei)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-034",
+          "en": "implement",
+          "formes": {
+            "base": "implement",
+            "past": "implemented",
+            "pp": "implemented"
+          },
+          "fr": "appliquer",
+          "exemple_en": "We implemented our models in C++.",
+          "exemple_fr": "Nous avons mis en œuvre nos modèles en C++.",
+          "note": "« Implement a plan » = mettre en œuvre un plan.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #448753 (AlanF_US) / #1831197 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-035",
+          "en": "justify",
+          "formes": {
+            "base": "justify",
+            "past": "justified",
+            "pp": "justified"
+          },
+          "fr": "justifier",
+          "exemple_en": "You don't have to justify your decision.",
+          "exemple_fr": "Tu n'as pas à justifier ta décision.",
+          "note": "« Justify a decision » = justifier une décision.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #3067493 (CK) / #7352911 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-036",
+          "en": "maintain",
+          "formes": {
+            "base": "maintain",
+            "past": "maintained",
+            "pp": "maintained"
+          },
+          "fr": "maintenir",
+          "exemple_en": "We need to maintain focus.",
+          "exemple_fr": "Nous devons maintenir notre concentration.",
+          "note": "Veut aussi dire « affirmer » : « He maintains that he is innocent ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #5077342 (CK) / #7555040 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-037",
+          "en": "negotiate",
+          "formes": {
+            "base": "negotiate",
+            "past": "negotiated",
+            "pp": "negotiated"
+          },
+          "fr": "négocier",
+          "exemple_en": "The two countries negotiated a treaty.",
+          "exemple_fr": "Les deux pays ont négocié un traité.",
+          "note": "« Negotiate a contract » = négocier un contrat.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #325617 (CK) / #442309 (Clavain)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-038",
+          "en": "obtain",
+          "formes": {
+            "base": "obtain",
+            "past": "obtained",
+            "pp": "obtained"
+          },
+          "fr": "obtenir",
+          "exemple_en": "Where can I obtain a map of Europe?",
+          "exemple_fr": "Où puis-je obtenir une carte de l'Europe ?",
+          "note": "Formel ; à l'oral : « get ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #38099 (CM) / #1645938 (belgavox)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-039",
+          "en": "confirm",
+          "formes": {
+            "base": "confirm",
+            "past": "confirmed",
+            "pp": "confirmed"
+          },
+          "fr": "confirmer",
+          "exemple_en": "I'd like to confirm our reservations.",
+          "exemple_fr": "J'aimerais confirmer nos réservations.",
+          "note": "« Confirm a booking » = confirmer une réservation ; très utile au travail.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #249544 (CK) / #11488352 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-040",
+          "en": "postpone",
+          "formes": {
+            "base": "postpone",
+            "past": "postponed",
+            "pp": "postponed"
+          },
+          "fr": "remettre",
+          "exemple_en": "I'd like you to postpone your trip.",
+          "exemple_fr": "J'aimerais que tu remettes ton voyage.",
+          "note": "Synonyme : « put off » ; « postpone the meeting » = reporter la réunion.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2016919 (CK) / #2019719 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-041",
+          "en": "pursue",
+          "formes": {
+            "base": "pursue",
+            "past": "pursued",
+            "pp": "pursued"
+          },
+          "fr": "poursuivre",
+          "exemple_en": "The dog pursued a rabbit into the forest.",
+          "exemple_fr": "Le chien poursuivait un lapin dans la forêt.",
+          "note": "« Pursue a career » = poursuivre une carrière.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #239157 (CK) / #1254291 (GeeZ)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-042",
+          "en": "reassure",
+          "formes": {
+            "base": "reassure",
+            "past": "reassured",
+            "pp": "reassured"
+          },
+          "fr": "rassurer",
+          "exemple_en": "The doctor's remarks reassured the patient.",
+          "exemple_fr": "Les remarques du docteur rassurent le patient.",
+          "note": "« Reassure someone » = rassurer quelqu'un.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #28104 (CK) / #442143 (ajira86)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-043",
+          "en": "recommend",
+          "formes": {
+            "base": "recommend",
+            "past": "recommended",
+            "pp": "recommended"
+          },
+          "fr": "recommander",
+          "exemple_en": "The teacher recommended that I read Shakespeare.",
+          "exemple_fr": "Le professeur m'a recommandé de lire Shakespeare.",
+          "note": "Piège : « I recommend that you go », pas « I recommend you to go ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #388552 (CK) / #809628 (U2FS)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-044",
+          "en": "reconsider",
+          "formes": {
+            "base": "reconsider",
+            "past": "reconsidered",
+            "pp": "reconsidered"
+          },
+          "fr": "reconsidérer",
+          "exemple_en": "I want you to reconsider your decision.",
+          "exemple_fr": "Je veux que tu reconsidères ta décision.",
+          "note": "« Please reconsider » = veuillez reconsidérer.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2026422 (CK) / #7862693 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-045",
+          "en": "resolve",
+          "formes": {
+            "base": "resolve",
+            "past": "resolved",
+            "pp": "resolved"
+          },
+          "fr": "résoudre",
+          "exemple_en": "They cannot resolve their differences without fighting.",
+          "exemple_fr": "Ils ne peuvent pas résoudre leurs problèmes sans se battre.",
+          "note": "« Resolve a problem » = résoudre un problème.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #12902189 (Aghanim) / #12902190 (Aghanim)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-046",
+          "en": "submit",
+          "formes": {
+            "base": "submit",
+            "past": "submitted",
+            "pp": "submitted"
+          },
+          "fr": "présenter",
+          "exemple_en": "The cabinet minister wound up submitting his resignation.",
+          "exemple_fr": "Le ministre a fini par présenter sa démission.",
+          "note": "« Submit a report » = remettre un rapport.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #48960 (CM) / #12013856 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-047",
+          "en": "summarize",
+          "formes": {
+            "base": "summarize",
+            "past": "summarized",
+            "pp": "summarized"
+          },
+          "fr": "résumer",
+          "exemple_en": "Now I'll summarize all I just said.",
+          "exemple_fr": "Je vais maintenant résumer tout ce que j'ai dit.",
+          "note": "« To summarize, … » = pour résumer, …",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #6489611 (sejb) / #5315429 (nimfeo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-048",
+          "en": "verify",
+          "formes": {
+            "base": "verify",
+            "past": "verified",
+            "pp": "verified"
+          },
+          "fr": "vérifier",
+          "exemple_en": "We have no way to verify this.",
+          "exemple_fr": "Nous n'avons aucun moyen de vérifier ceci.",
+          "note": "Formel ; synonyme de « check ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #5238196 (CK) / #5706367 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-049",
+          "en": "attend",
+          "formes": {
+            "base": "attend",
+            "past": "attended",
+            "pp": "attended"
+          },
+          "fr": "assister",
+          "exemple_en": "Sickness kept me from attending the party.",
+          "exemple_fr": "La maladie m'a empêché d'assister à la fête.",
+          "note": "Faux ami : « attend a meeting » = assister à une réunion ; « attendre » = wait.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #261466 (CK) / #13976822 (mervert1)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-verbes-050",
+          "en": "consult",
+          "formes": {
+            "base": "consult",
+            "past": "consulted",
+            "pp": "consulted"
+          },
+          "fr": "consulter",
+          "exemple_en": "You should have consulted me first.",
+          "exemple_fr": "Tu aurais dû me consulter en premier.",
+          "note": "« Consult a doctor » = consulter un médecin.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "formes": "Wiktionary",
+            "exemple": "Tatoeba #2402233 (CK) / #2403203 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     },
     {
       "id": "temps",
       "titre": "Temps (tenses)",
-      "elements": []
+      "elements": [
+        {
+          "id": "adv-temps-001",
+          "en": "I had been reading for an hour when he came in.",
+          "fr": "Je lisais depuis une heure lorsqu'il entra.",
+          "temps": "Past perfect continuous",
+          "formation": "had been + verbe en -ing",
+          "usage": "Action qui durait depuis un moment avant un autre moment du passé : « I had been waiting for an hour when he arrived ».",
+          "note": "« had been reading for an hour » : durée avant l'entrée (came in).",
+          "sources": {
+            "phrase": "Tatoeba #284086 (CK) / #464123 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-002",
+          "en": "He had been reading for two hours when she came in.",
+          "fr": "Au moment où elle entra, il lisait depuis deux heures.",
+          "temps": "Past perfect continuous",
+          "formation": "had been + verbe en -ing",
+          "usage": "Action qui durait depuis un moment avant un autre moment du passé : « I had been waiting for an hour when he arrived ».",
+          "note": "Même structure avec he : « had been » ne change pas.",
+          "sources": {
+            "phrase": "Tatoeba #284186 (CK) / #133149 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-003",
+          "en": "They had been thinking about it for some time.",
+          "fr": "Ils y avaient songé depuis un bout de temps.",
+          "temps": "Past perfect continuous",
+          "formation": "had been + verbe en -ing",
+          "usage": "Action qui durait depuis un moment avant un autre moment du passé : « I had been waiting for an hour when he arrived ».",
+          "note": "« for some time » : la réflexion durait déjà.",
+          "sources": {
+            "phrase": "Tatoeba #802593 (Source_VOA) / #1495111 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-004",
+          "en": "We had been dating for a year.",
+          "fr": "Nous sortions ensemble depuis un an.",
+          "temps": "Past perfect continuous",
+          "formation": "had been + verbe en -ing",
+          "usage": "Action qui durait depuis un moment avant un autre moment du passé : « I had been waiting for an hour when he arrived ».",
+          "note": "« had been dating for a year » : durée dans le passé.",
+          "sources": {
+            "phrase": "Tatoeba #5648430 (Schierbeck) / #5648506 (Scorpionvenin14)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-005",
+          "en": "He had been walking for hours.",
+          "fr": "Il avait marché durant des heures.",
+          "temps": "Past perfect continuous",
+          "formation": "had been + verbe en -ing",
+          "usage": "Action qui durait depuis un moment avant un autre moment du passé : « I had been waiting for an hour when he arrived ».",
+          "note": "Insiste sur la durée de l'action (for hours).",
+          "sources": {
+            "phrase": "Tatoeba #24548 (CK) / #711066 (sysko)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-006",
+          "en": "I had been reading a letter when he came in.",
+          "fr": "Je lisais une lettre quand il est entré.",
+          "temps": "Past perfect continuous",
+          "formation": "had been + verbe en -ing",
+          "usage": "Action qui durait depuis un moment avant un autre moment du passé : « I had been waiting for an hour when he arrived ».",
+          "note": "Action en cours interrompue par une autre (came in).",
+          "sources": {
+            "phrase": "Tatoeba #283259 (auteur inconnu) / #1587822 (RoiOfTheSuisse)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-007",
+          "en": "I found the very thing you had been looking for.",
+          "fr": "J'ai trouvé exactement ce que tu cherchais.",
+          "temps": "Past perfect continuous",
+          "formation": "had been + verbe en -ing",
+          "usage": "Action qui durait depuis un moment avant un autre moment du passé : « I had been waiting for an hour when he arrived ».",
+          "note": "Recherche qui durait avant la découverte (found).",
+          "sources": {
+            "phrase": "Tatoeba #17789 (Yeti) / #477473 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-008",
+          "en": "I had been making the same mistake all my life.",
+          "fr": "J'avais commis la même erreur toute ma vie.",
+          "temps": "Past perfect continuous",
+          "formation": "had been + verbe en -ing",
+          "usage": "Action qui durait depuis un moment avant un autre moment du passé : « I had been waiting for an hour when he arrived ».",
+          "note": "« all my life » : durée jusqu'à un moment passé.",
+          "sources": {
+            "phrase": "Tatoeba #1127921 (CK) / #1128828 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-009",
+          "en": "He had been writing a letter.",
+          "fr": "Il était en train d'écrire une lettre.",
+          "temps": "Past perfect continuous",
+          "formation": "had been + verbe en -ing",
+          "usage": "Action qui durait depuis un moment avant un autre moment du passé : « I had been waiting for an hour when he arrived ».",
+          "note": "Activité en cours juste avant un autre moment du passé.",
+          "sources": {
+            "phrase": "Tatoeba #299229 (CK) / #132544 (Zaghawa)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-010",
+          "en": "I will have finished the work by next week.",
+          "fr": "J'aurai terminé le travail d'ici la semaine prochaine.",
+          "temps": "Future perfect",
+          "formation": "will have + participe passé",
+          "usage": "Action qui sera terminée avant un moment du futur : « I will have finished by Friday ».",
+          "note": "« by next week » = d'ici la semaine prochaine.",
+          "sources": {
+            "phrase": "Tatoeba #262143 (CK) / #10901981 (lbdx)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-011",
+          "en": "I will have finished the work by noon.",
+          "fr": "J'aurai fini le travail pour midi.",
+          "temps": "Future perfect",
+          "formation": "will have + participe passé",
+          "usage": "Action qui sera terminée avant un moment du futur : « I will have finished by Friday ».",
+          "note": "« by noon » : délai à respecter.",
+          "sources": {
+            "phrase": "Tatoeba #47623 (CK) / #12127 (michelnialon)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-012",
+          "en": "I will have left here before you return.",
+          "fr": "Je serai parti d'ici avant ton retour.",
+          "temps": "Future perfect",
+          "formation": "will have + participe passé",
+          "usage": "Action qui sera terminée avant un moment du futur : « I will have finished by Friday ».",
+          "note": "« before you return » : action terminée avant un autre futur.",
+          "sources": {
+            "phrase": "Tatoeba #17712 (Zifre) / #9055 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-013",
+          "en": "The meeting will have finished by the time we get there.",
+          "fr": "La réunion sera terminée lorsque nous arriverons sur place.",
+          "temps": "Future perfect",
+          "formation": "will have + participe passé",
+          "usage": "Action qui sera terminée avant un moment du futur : « I will have finished by Friday ».",
+          "note": "« by the time » + présent simple : piège, pas de « will » après « by the time ».",
+          "sources": {
+            "phrase": "Tatoeba #247188 (CK) / #1325450 (hortusdei)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-014",
+          "en": "He will have finished by tomorrow.",
+          "fr": "Il aura fini d’ici demain.",
+          "temps": "Future perfect",
+          "formation": "will have + participe passé",
+          "usage": "Action qui sera terminée avant un moment du futur : « I will have finished by Friday ».",
+          "note": "« by tomorrow » = d'ici demain.",
+          "sources": {
+            "phrase": "Tatoeba #12256406 (Orange) / #12256408 (Orange)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-015",
+          "en": "By September I will have known her for a whole year.",
+          "fr": "En septembre, ça fera toute une année que je la connais.",
+          "temps": "Future perfect",
+          "formation": "will have + participe passé",
+          "usage": "Action qui sera terminée avant un moment du futur : « I will have finished by Friday ».",
+          "note": "Durée jusqu'à un moment futur (by September).",
+          "sources": {
+            "phrase": "Tatoeba #18405 (Zifre) / #1501910 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-016",
+          "en": "I will have spent all this money in three months.",
+          "fr": "J'aurai dépensé tout cet argent en trois mois.",
+          "temps": "Future perfect",
+          "formation": "will have + participe passé",
+          "usage": "Action qui sera terminée avant un moment du futur : « I will have finished by Friday ».",
+          "note": "« in three months » : bilan futur.",
+          "sources": {
+            "phrase": "Tatoeba #72726 (CK) / #181542 (Romira)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-017",
+          "en": "In three hours, the sun will have set.",
+          "fr": "Dans trois heures, le soleil sera couché.",
+          "temps": "Future perfect",
+          "formation": "will have + participe passé",
+          "usage": "Action qui sera terminée avant un moment du futur : « I will have finished by Friday ».",
+          "note": "Prévision : dans trois heures, ce sera fait.",
+          "sources": {
+            "phrase": "Tatoeba #3226181 (Scott) / #3196003 (Scott)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-018",
+          "en": "You will have heard this story before.",
+          "fr": "Vous aurez déjà entendu cette histoire.",
+          "temps": "Future perfect",
+          "formation": "will have + participe passé",
+          "usage": "Action qui sera terminée avant un moment du futur : « I will have finished by Friday ».",
+          "note": "Supposition : « you will have heard » = vous avez sûrement entendu.",
+          "sources": {
+            "phrase": "Tatoeba #15943 (daveoily) / #804598 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-019",
+          "en": "We will have been studying English for five years next February.",
+          "fr": "Cela va faire cinq ans que nous étudions l'anglais en février prochain.",
+          "temps": "Future perfect continuous",
+          "formation": "will have been + verbe en -ing",
+          "usage": "Durée d'une action jusqu'à un moment du futur : « Next year, I'll have been working here for ten years ».",
+          "note": "Durée totale jusqu'à une date future (next February).",
+          "sources": {
+            "phrase": "Tatoeba #248701 (CM) / #7978 (Scott)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-020",
+          "en": "I will have been studying English for five years next February.",
+          "fr": "À partir de février prochain, j'aurais étudié l'anglais pendant cinq ans.",
+          "temps": "Future perfect continuous",
+          "formation": "will have been + verbe en -ing",
+          "usage": "Durée d'une action jusqu'à un moment du futur : « Next year, I'll have been working here for ten years ».",
+          "note": "« for five years » : durée cumulée au moment futur.",
+          "sources": {
+            "phrase": "Tatoeba #257557 (CM) / #6515 (Pharamp)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-021",
+          "en": "It will have been raining for a week tomorrow.",
+          "fr": "Demain cela fera une semaine qu'il pleut.",
+          "temps": "Future perfect continuous",
+          "formation": "will have been + verbe en -ing",
+          "usage": "Durée d'une action jusqu'à un moment du futur : « Next year, I'll have been working here for ten years ».",
+          "note": "« It will have been raining » : pluie continue jusqu'à demain.",
+          "sources": {
+            "phrase": "Tatoeba #323122 (sundown) / #135350 (nimfeo)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-022",
+          "en": "Tomorrow, it will have been snowing for a week.",
+          "fr": "Demain, il aura neigé toute une semaine.",
+          "temps": "Future perfect continuous",
+          "formation": "will have been + verbe en -ing",
+          "usage": "Durée d'une action jusqu'à un moment du futur : « Next year, I'll have been working here for ten years ».",
+          "note": "« Tomorrow » placé en tête de phrase.",
+          "sources": {
+            "phrase": "Tatoeba #8600108 (Ergulis) / #1528501 (Rovo)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-023",
+          "en": "The decision has already been made.",
+          "fr": "La décision a déjà été prise.",
+          "temps": "Present perfect passive",
+          "formation": "have / has been + participe passé",
+          "usage": "Résultat présent d'une action subie, sans dire qui l'a faite : « The decision has been made ».",
+          "note": "« has already been made » : la décision est prise, résultat présent.",
+          "sources": {
+            "phrase": "Tatoeba #5192400 (Hybrid) / #5198059 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-024",
+          "en": "This letter hasn't been signed.",
+          "fr": "Cette lettre n'a pas été signée.",
+          "temps": "Present perfect passive",
+          "formation": "have / has been + participe passé",
+          "usage": "Résultat présent d'une action subie, sans dire qui l'a faite : « The decision has been made ».",
+          "note": "Négation : « hasn't been » + participe.",
+          "sources": {
+            "phrase": "Tatoeba #7492865 (CK) / #11818507 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-025",
+          "en": "The report has not been confirmed yet.",
+          "fr": "Le rapport n'a pas encore été confirmé.",
+          "temps": "Present perfect passive",
+          "formation": "have / has been + participe passé",
+          "usage": "Résultat présent d'une action subie, sans dire qui l'a faite : « The decision has been made ».",
+          "note": "« not… yet » = pas encore.",
+          "sources": {
+            "phrase": "Tatoeba #44031 (CK) / #1362324 (manuk7)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-026",
+          "en": "The price of these shoes has been reduced.",
+          "fr": "Le prix de ces chaussures a été réduit.",
+          "temps": "Present perfect passive",
+          "formation": "have / has been + participe passé",
+          "usage": "Résultat présent d'une action subie, sans dire qui l'a faite : « The decision has been made ».",
+          "note": "Le prix a été baissé (on ne dit pas par qui).",
+          "sources": {
+            "phrase": "Tatoeba #2970614 (AlanF_US) / #7809621 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-027",
+          "en": "We have been invited to dinner this evening.",
+          "fr": "Nous avons été invités à dîner ce soir.",
+          "temps": "Present perfect passive",
+          "formation": "have / has been + participe passé",
+          "usage": "Résultat présent d'une action subie, sans dire qui l'a faite : « The decision has been made ».",
+          "note": "« We have been invited » = on nous a invités.",
+          "sources": {
+            "phrase": "Tatoeba #248713 (kebukebu) / #1588654 (jonr)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-028",
+          "en": "I have been selected to participate in this program.",
+          "fr": "J'ai été sélectionné pour participer à ce programme.",
+          "temps": "Present perfect passive",
+          "formation": "have / has been + participe passé",
+          "usage": "Résultat présent d'une action subie, sans dire qui l'a faite : « The decision has been made ».",
+          "note": "Formel, utile au travail : « I have been selected ».",
+          "sources": {
+            "phrase": "Tatoeba #1739149 (belgavox) / #779437 (GeeZ)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-029",
+          "en": "My plan has been rejected.",
+          "fr": "Mon plan a été rejeté.",
+          "temps": "Present perfect passive",
+          "formation": "have / has been + participe passé",
+          "usage": "Résultat présent d'une action subie, sans dire qui l'a faite : « The decision has been made ».",
+          "note": "Le passif met l'accent sur le plan, pas sur celui qui l'a rejeté.",
+          "sources": {
+            "phrase": "Tatoeba #7126579 (CM) / #8276080 (Adelpa)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-030",
+          "en": "The contract has been concluded.",
+          "fr": "Le contrat a été conclu.",
+          "temps": "Present perfect passive",
+          "formation": "have / has been + participe passé",
+          "usage": "Résultat présent d'une action subie, sans dire qui l'a faite : « The decision has been made ».",
+          "note": "Vocabulaire des affaires : conclure un contrat.",
+          "sources": {
+            "phrase": "Tatoeba #1139247 (adlerq) / #1139238 (adlerq)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-031",
+          "en": "Tom has been offered a job in Australia.",
+          "fr": "Tom a eu une offre d'emploi en Australie.",
+          "temps": "Present perfect passive",
+          "formation": "have / has been + participe passé",
+          "usage": "Résultat présent d'une action subie, sans dire qui l'a faite : « The decision has been made ».",
+          "note": "Passif avec deux compléments : « has been offered a job ».",
+          "sources": {
+            "phrase": "Tatoeba #6656129 (CK) / #6813472 (GB3)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-032",
+          "en": "Nothing has been decided.",
+          "fr": "Rien n'a été décidé.",
+          "temps": "Present perfect passive",
+          "formation": "have / has been + participe passé",
+          "usage": "Résultat présent d'une action subie, sans dire qui l'a faite : « The decision has been made ».",
+          "note": "« Nothing has been decided » = rien n'a été décidé.",
+          "sources": {
+            "phrase": "Tatoeba #4497144 (CK) / #5375537 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-033",
+          "en": "Our project was put on hold.",
+          "fr": "Notre projet a été suspendu.",
+          "temps": "Past passive",
+          "formation": "was / were + participe passé",
+          "usage": "Action passée subie ; très courant dans les rapports : « The meeting was postponed ».",
+          "note": "« was put on hold » = a été mis en attente.",
+          "sources": {
+            "phrase": "Tatoeba #10164464 (CK) / #10494460 (lbdx)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-034",
+          "en": "The meeting was held here.",
+          "fr": "La réunion se tenait là.",
+          "temps": "Past passive",
+          "formation": "was / were + participe passé",
+          "usage": "Action passée subie ; très courant dans les rapports : « The meeting was postponed ».",
+          "note": "« hold a meeting » au passif : « was held ».",
+          "sources": {
+            "phrase": "Tatoeba #22502 (CK) / #1337288 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-035",
+          "en": "The meeting was called off.",
+          "fr": "La rencontre fut annulée.",
+          "temps": "Past passive",
+          "formation": "was / were + participe passé",
+          "usage": "Action passée subie ; très courant dans les rapports : « The meeting was postponed ».",
+          "note": "« call off » = annuler ; au passif : « was called off ».",
+          "sources": {
+            "phrase": "Tatoeba #49151 (CK) / #817139 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-036",
+          "en": "The decision was put off.",
+          "fr": "La décision fut remise.",
+          "temps": "Past passive",
+          "formation": "was / were + participe passé",
+          "usage": "Action passée subie ; très courant dans les rapports : « The meeting was postponed ».",
+          "note": "« put off » = reporter.",
+          "sources": {
+            "phrase": "Tatoeba #238568 (CK) / #1292306 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-037",
+          "en": "At the end of the day, the right decision was made.",
+          "fr": "En fin de compte, la bonne décision a été prise.",
+          "temps": "Past passive",
+          "formation": "was / were + participe passé",
+          "usage": "Action passée subie ; très courant dans les rapports : « The meeting was postponed ».",
+          "note": "« make a decision » au passif : « the decision was made ».",
+          "sources": {
+            "phrase": "Tatoeba #4520280 (patgfisher) / #11241763 (lbdx)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-038",
+          "en": "This decision was taken in the public interest.",
+          "fr": "Cette décision fut prise dans l'intérêt général.",
+          "temps": "Past passive",
+          "formation": "was / were + participe passé",
+          "usage": "Action passée subie ; très courant dans les rapports : « The meeting was postponed ».",
+          "note": "Registre soutenu : « in the public interest ».",
+          "sources": {
+            "phrase": "Tatoeba #12833398 (kiryopi) / #14033937 (Rovo)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-039",
+          "en": "That's what I was told.",
+          "fr": "C'est ce qu'on m'a dit.",
+          "temps": "Past passive",
+          "formation": "was / were + participe passé",
+          "usage": "Action passée subie ; très courant dans les rapports : « The meeting was postponed ».",
+          "note": "« I was told » = on m'a dit : passif très courant à l'oral.",
+          "sources": {
+            "phrase": "Tatoeba #3199957 (CK) / #12248353 (lbdx)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-040",
+          "en": "The play was based on a true story.",
+          "fr": "La pièce était tirée d'une histoire vraie.",
+          "temps": "Past passive",
+          "formation": "was / were + participe passé",
+          "usage": "Action passée subie ; très courant dans les rapports : « The meeting was postponed ».",
+          "note": "« was based on » = était tiré de.",
+          "sources": {
+            "phrase": "Tatoeba #48433 (CK) / #427478 (kitanokuma)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-041",
+          "en": "That book was written by two people.",
+          "fr": "Ce livre a été écrit par deux personnes.",
+          "temps": "Past passive",
+          "formation": "was / were + participe passé",
+          "usage": "Action passée subie ; très courant dans les rapports : « The meeting was postponed ».",
+          "note": "Complément d'agent avec « by ».",
+          "sources": {
+            "phrase": "Tatoeba #5668000 (Airvian) / #5235225 (sicerabibax)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-042",
+          "en": "That's what I was going to say.",
+          "fr": "C'est ce que j'allais dire.",
+          "temps": "Future in the past",
+          "formation": "was / were going to + base verbale (ou would + base)",
+          "usage": "Futur vu depuis le passé : intention ou prévision passée, parfois non réalisée : « I was going to call you ».",
+          "note": "« was going to say » = j'allais dire.",
+          "sources": {
+            "phrase": "Tatoeba #3591639 (CK) / #3601404 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-043",
+          "en": "I asked what he was going to do.",
+          "fr": "J'ai demandé ce qu'il allait faire.",
+          "temps": "Future in the past",
+          "formation": "was / were going to + base verbale (ou would + base)",
+          "usage": "Futur vu depuis le passé : intention ou prévision passée, parfois non réalisée : « I was going to call you ».",
+          "note": "Discours indirect : « what he was going to do ».",
+          "sources": {
+            "phrase": "Tatoeba #284993 (CK) / #1266959 (Sibelius)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-044",
+          "en": "I told you it was going to be easy.",
+          "fr": "Je t'avais dit que ça allait être facile.",
+          "temps": "Future in the past",
+          "formation": "was / were going to + base verbale (ou would + base)",
+          "usage": "Futur vu depuis le passé : intention ou prévision passée, parfois non réalisée : « I was going to call you ».",
+          "note": "Prévision passée : « it was going to be easy ».",
+          "sources": {
+            "phrase": "Tatoeba #2540244 (CK) / #6939925 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-045",
+          "en": "I didn't say it was going to be easy.",
+          "fr": "Je n'ai pas dit que ça allait être facile.",
+          "temps": "Future in the past",
+          "formation": "was / were going to + base verbale (ou would + base)",
+          "usage": "Futur vu depuis le passé : intention ou prévision passée, parfois non réalisée : « I was going to call you ».",
+          "note": "Négation dans la principale : « I didn't say ».",
+          "sources": {
+            "phrase": "Tatoeba #3330548 (CK) / #10953790 (lbdx)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-046",
+          "en": "I wasn't going to give up.",
+          "fr": "Je n'allais pas abandonner.",
+          "temps": "Future in the past",
+          "formation": "was / were going to + base verbale (ou would + base)",
+          "usage": "Futur vu depuis le passé : intention ou prévision passée, parfois non réalisée : « I was going to call you ».",
+          "note": "Négation : « wasn't going to » = n'allais pas.",
+          "sources": {
+            "phrase": "Tatoeba #2544949 (CK) / #2590257 (sacredceltic)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-047",
+          "en": "I didn't know you were going to come back.",
+          "fr": "Je ne savais pas que tu allais revenir.",
+          "temps": "Future in the past",
+          "formation": "was / were going to + base verbale (ou would + base)",
+          "usage": "Futur vu depuis le passé : intention ou prévision passée, parfois non réalisée : « I was going to call you ».",
+          "note": "« I didn't know you were going to… » = je ne savais pas que tu allais…",
+          "sources": {
+            "phrase": "Tatoeba #6342808 (CK) / #11224427 (lbdx)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-048",
+          "en": "I thought he was going to come right back.",
+          "fr": "Je pensais qu’il allait revenir tout de suite.",
+          "temps": "Future in the past",
+          "formation": "was / were going to + base verbale (ou would + base)",
+          "usage": "Futur vu depuis le passé : intention ou prévision passée, parfois non réalisée : « I was going to call you ».",
+          "note": "Attente passée : « I thought he was going to ».",
+          "sources": {
+            "phrase": "Tatoeba #13708640 (rul) / #13707551 (madjidoumnia)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-049",
+          "en": "I thought I was going to be rich.",
+          "fr": "Je croyais que j'allais devenir riche.",
+          "temps": "Future in the past",
+          "formation": "was / were going to + base verbale (ou would + base)",
+          "usage": "Futur vu depuis le passé : intention ou prévision passée, parfois non réalisée : « I was going to call you ».",
+          "note": "Espoir passé non réalisé.",
+          "sources": {
+            "phrase": "Tatoeba #6088095 (CK) / #12195752 (lbdx)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-temps-050",
+          "en": "I was going to visit a friend.",
+          "fr": "J'allais voir une amie.",
+          "temps": "Future in the past",
+          "formation": "was / were going to + base verbale (ou would + base)",
+          "usage": "Futur vu depuis le passé : intention ou prévision passée, parfois non réalisée : « I was going to call you ».",
+          "note": "Intention passée : « I was going to visit ».",
+          "sources": {
+            "phrase": "Tatoeba #2542621 (CK) / #6637408 (Aiji)",
+            "regle": "rédigé par l'assistant",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     },
     {
       "id": "salutations",
       "titre": "Salutations et politesse",
-      "elements": []
+      "elements": [
+        {
+          "id": "adv-salutations-001",
+          "en": "Good morning, everyone",
+          "fr": "Bonjour à tous",
+          "exemple_en": "Good morning, everyone.",
+          "exemple_fr": "Bonjour à tous.",
+          "note": "Pour ouvrir une réunion ou une présentation.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #433728 (Thierry22)",
+            "exemple": "Tatoeba #22127 (CK) / #433728 (Thierry22)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-002",
+          "en": "It's a pleasure to meet you",
+          "fr": "C'est un plaisir de vous rencontrer",
+          "exemple_en": "It's a pleasure to meet you.",
+          "exemple_fr": "C'est un plaisir de te rencontrer.",
+          "note": "Version soutenue de « Nice to meet you ».",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #1843085 (sacredceltic)",
+            "exemple": "Tatoeba #1841610 (CK) / #1843107 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-003",
+          "en": "Allow me to introduce myself",
+          "fr": "Permettez-moi de me présenter",
+          "exemple_en": "Allow me to introduce myself.",
+          "exemple_fr": "Permets-moi de me présenter.",
+          "note": "Très formel ; suivi de « My name is… ».",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #450506 (sacredceltic)",
+            "exemple": "Tatoeba #452218 (enwilson) / #862176 (U2FS)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-004",
+          "en": "Let me introduce you to",
+          "fr": "Laissez-moi vous présenter",
+          "exemple_en": "Let me introduce you to my son.",
+          "exemple_fr": "Laissez-moi vous présenter mon fils.",
+          "note": "Pour présenter deux personnes l'une à l'autre.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #9977642 (CK) / #11524853 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-005",
+          "en": "Thank you for your time",
+          "fr": "Merci pour m'avoir accordé un peu de votre temps",
+          "exemple_en": "Thank you for your time.",
+          "exemple_fr": "Merci pour m'avoir accordé un peu de votre temps.",
+          "note": "Pour conclure un entretien ou une réunion.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #1272325 (GeeZ)",
+            "exemple": "Tatoeba #954312 (CK) / #1272325 (GeeZ)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-006",
+          "en": "Thank you for your patience",
+          "fr": "Merci pour votre patience",
+          "exemple_en": "Thank you for your patience.",
+          "exemple_fr": "Merci pour votre patience.",
+          "note": "Après une attente ou un retard.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #335784 (TRANG)",
+            "exemple": "Tatoeba #64254 (CK) / #335784 (TRANG)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-007",
+          "en": "Thank you in advance",
+          "fr": "Merci d'avance",
+          "exemple_en": "Thank you in advance for your cooperation.",
+          "exemple_fr": "Merci beaucoup d'avance pour ta coopération.",
+          "note": "Courant dans les e-mails avant une demande.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #128975 (sacredceltic)",
+            "exemple": "Tatoeba #54483 (CK) / #460713 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-008",
+          "en": "I look forward to hearing from you",
+          "fr": "J'attends de vos nouvelles",
+          "exemple_en": "I'm looking forward to hearing from you.",
+          "exemple_fr": "J'attends de vos nouvelles.",
+          "note": "Formule finale classique d'un e-mail professionnel.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #17944 (CK) / #477564 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-009",
+          "en": "Please accept my sincere apologies",
+          "fr": "Veuillez accepter mes sincères excuses",
+          "exemple_en": "Please accept my sincere apologies.",
+          "exemple_fr": "Veuillez accepter mes sincères excuses.",
+          "note": "Excuses formelles, à l'écrit comme à l'oral.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #1353556 (patkajsand)",
+            "exemple": "Tatoeba #251236 (CK) / #1353556 (patkajsand)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-010",
+          "en": "Thank you for everything",
+          "fr": "Merci pour tout",
+          "exemple_en": "\"Thank you for everything.\" \"You're welcome.\"",
+          "exemple_fr": "« Merci pour tout. » « Il n'y a pas de quoi. »",
+          "note": "Pour remercier chaleureusement à la fin d'un séjour, d'un projet.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #878512 (Pablete)",
+            "exemple": "Tatoeba #2783888 (CK) / #11255616 (Micsmithel)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-011",
+          "en": "Sorry to keep you waiting",
+          "fr": "Désolé de vous avoir fait attendre",
+          "exemple_en": "Sorry to keep you waiting.",
+          "exemple_fr": "Désolé de vous avoir fait attendre.",
+          "note": "Poli, au téléphone ou à l'accueil.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #6061601 (Blabla)",
+            "exemple": "Tatoeba #2751025 (sharptoothed) / #6061601 (Blabla)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-012",
+          "en": "Excuse me for interrupting",
+          "fr": "Excusez-moi de vous interrompre",
+          "exemple_en": "Excuse me for interrupting you.",
+          "exemple_fr": "Excusez-moi de vous interrompre.",
+          "note": "Pour prendre la parole poliment en réunion.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #128286 (dominiko)",
+            "exemple": "Tatoeba #63851 (CK) / #128286 (dominiko)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-013",
+          "en": "Would you mind",
+          "fr": "Cela te dérangerait-il",
+          "exemple_en": "Would you mind if I came along?",
+          "exemple_fr": "Cela te dérangerait-il que je t'accompagne ?",
+          "note": "Suivi d'un verbe en -ing : « Would you mind closing the door? ». Répondre « Not at all » = non, pas du tout (donc oui).",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #455294 (CK) / #607516 (U2FS)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-014",
+          "en": "I'd be grateful if",
+          "fr": "Je vous serais reconnaissant si",
+          "exemple_en": "I'd be grateful if you could help me.",
+          "exemple_fr": "Je vous serais reconnaissant si vous pouviez m'aider.",
+          "note": "Demande très polie, surtout à l'écrit.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #5848873 (CK) / #11252058 (Rovo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-015",
+          "en": "I was wondering if",
+          "fr": "Je me demandais si",
+          "exemple_en": "I was wondering if you could help.",
+          "exemple_fr": "Je me demandais si tu pouvais fournir de l’aide.",
+          "note": "Demande indirecte, plus polie qu'une question directe.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #2952632 (CK) / #10712536 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-016",
+          "en": "If you don't mind",
+          "fr": "Si ça ne vous dérange pas",
+          "exemple_en": "If you don't mind, may we inspect your suitcase?",
+          "exemple_fr": "Si ça ne vous dérange pas, pourrions-nous inspecter votre valise ?",
+          "note": "Pour adoucir une demande.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #953948 (CK) / #956296 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-017",
+          "en": "With all due respect",
+          "fr": "Sauf votre respect",
+          "exemple_en": "With all due respect, I disagree.",
+          "exemple_fr": "Sauf votre respect, je ne suis pas d'accord.",
+          "note": "Annonce un désaccord poli… mais ferme.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #12153594 (shekitten) / #12153536 (Rovo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-018",
+          "en": "I'm afraid I can't",
+          "fr": "Je crains de ne pouvoir",
+          "exemple_en": "I'm afraid I can't help you.",
+          "exemple_fr": "Je crains de ne pouvoir t'aider.",
+          "note": "Refus poli : « I'm afraid » adoucit le « non ».",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #63890 (CK) / #511301 (Goofy)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-019",
+          "en": "That's a good point",
+          "fr": "C'est un bon point",
+          "exemple_en": "That's a good point to bring up during the meeting.",
+          "exemple_fr": "C'est un bon point à soulever pendant la réunion.",
+          "note": "Pour reconnaître la valeur d'un argument en réunion.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #2514628 (AlanF_US) / #9529867 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-020",
+          "en": "I see your point",
+          "fr": "Je vois ce que tu veux dire",
+          "exemple_en": "I see your point.",
+          "exemple_fr": "Je vois ce que tu veux dire.",
+          "note": "Souvent suivi de « but… » pour nuancer.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #1462223 (sacredceltic)",
+            "exemple": "Tatoeba #63850 (CK) / #1462223 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-021",
+          "en": "Shall we begin?",
+          "fr": "On commence ?",
+          "exemple_en": "Shall we begin?",
+          "exemple_fr": "On commence ?",
+          "note": "« Shall we…? » = proposition polie de faire quelque chose ensemble.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #54181 (CM) / #378586 (Pharamp)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-022",
+          "en": "Let's get started",
+          "fr": "Commençons",
+          "exemple_en": "OK, let's get started.",
+          "exemple_fr": "D'accord, allons-y.",
+          "note": "Pour lancer une réunion, un cours, un projet.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #510709 (SUZIE)",
+            "exemple": "Tatoeba #11735287 (CK) / #863551 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-023",
+          "en": "Let me get back to you",
+          "fr": "Laisse-moi revenir vers toi",
+          "exemple_en": "Let me get back to you.",
+          "exemple_fr": "Laisse-moi revenir vers toi !",
+          "note": "Quand on n'a pas la réponse tout de suite.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #4200542 (sacredceltic)",
+            "exemple": "Tatoeba #3729129 (CM) / #4200542 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-024",
+          "en": "I'll keep you posted",
+          "fr": "Je te tiendrai au courant",
+          "exemple_en": "I'll keep you posted this evening.",
+          "exemple_fr": "Je te tiendrai au courant ce soir.",
+          "note": "Très courant au travail.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #13006970 (menaud) / #13006967 (LdjuherTaqvaylit)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-025",
+          "en": "Please don't hesitate to",
+          "fr": "N'hésitez pas à",
+          "exemple_en": "Please don't hesitate to ask me any questions.",
+          "exemple_fr": "S'il vous plaît, n'hésitez pas à me poser des questions.",
+          "note": "« Please don't hesitate to contact me » : formule d'e-mail.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #36622 (Swift) / #12968 (Archibald)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-026",
+          "en": "Feel free to",
+          "fr": "N'hésite pas à",
+          "exemple_en": "Feel free to use any of these.",
+          "exemple_fr": "N'hésite pas à t'en servir.",
+          "note": "Un peu moins formel que « Please don't hesitate to ».",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #10527343 (CK) / #10531311 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-027",
+          "en": "How may I help you?",
+          "fr": "Comment puis-je vous aider ?",
+          "exemple_en": "“How may I help you?” the sales clerk asked.",
+          "exemple_fr": "\"Puis-je vous aider?\" demanda le vendeur.",
+          "note": "« May » est plus formel que « can » : typique de l'accueil.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #1849306 (Rovo)",
+            "exemple": "Tatoeba #5644434 (Objectivesea) / #5644438 (Scorpionvenin14)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-028",
+          "en": "It's been a pleasure",
+          "fr": "Ce fut un plaisir",
+          "exemple_en": "It's been a pleasure talking to you.",
+          "exemple_fr": "Ce fut un plaisir de parler avec vous.",
+          "note": "Pour prendre congé élégamment.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #7763109 (sacredceltic)",
+            "exemple": "Tatoeba #1123421 (CK) / #878511 (Pablete)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-029",
+          "en": "Did you have a pleasant trip?",
+          "fr": "As-tu passé un agréable voyage ?",
+          "exemple_en": "Did you have a pleasant trip?",
+          "exemple_fr": "As-tu passé un agréable voyage ?",
+          "note": "Pour accueillir un visiteur ; « pleasant » est plus soutenu que « nice ».",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #1986624 (sacredceltic)",
+            "exemple": "Tatoeba #1931861 (Spamster) / #1986624 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-030",
+          "en": "Give my regards to",
+          "fr": "Veuillez présenter mes respects à",
+          "exemple_en": "Please give my regards to your parents.",
+          "exemple_fr": "Veuillez présenter mes respects à vos parents.",
+          "note": "« Give my regards to your wife » : formule polie.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #1127412 (CK) / #1129007 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-031",
+          "en": "Please accept my condolences",
+          "fr": "Veuillez accepter mes condoléances",
+          "exemple_en": "Please accept my condolences.",
+          "exemple_fr": "Veuillez accepter mes condoléances.",
+          "note": "En cas de décès ; ton grave et sobre.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #1118143 (sacredceltic)",
+            "exemple": "Tatoeba #4495428 (CK) / #11594076 (Adrien_FR)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-032",
+          "en": "Congratulations on your promotion",
+          "fr": "Félicitations pour ta promotion",
+          "exemple_en": "Congratulations on your promotion.",
+          "exemple_fr": "Félicitations pour ta promotion.",
+          "note": "« Congratulations on » + nom.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #11454871 (lbdx)",
+            "exemple": "Tatoeba #54516 (CK) / #11454871 (lbdx)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-033",
+          "en": "Well deserved",
+          "fr": "mérité",
+          "exemple_en": "It's a well-deserved victory.",
+          "exemple_fr": "C'est une victoire méritée.",
+          "note": "Pour féliciter quelqu'un d'un succès.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #10000824 (AlanF_US) / #12678804 (Adelpa)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-034",
+          "en": "May I ask",
+          "fr": "Puis-je vous demander",
+          "exemple_en": "May I ask a favor of you?",
+          "exemple_fr": "Puis-je vous demander une faveur ?",
+          "note": "« May I…? » est plus poli que « Can I…? ».",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #27852 (CK) / #14065 (Julien_PDC)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-035",
+          "en": "I'd be delighted to",
+          "fr": "Je serais ravi de",
+          "exemple_en": "I'd be delighted to sing for you.",
+          "exemple_fr": "Je serais ravi de chanter pour toi.",
+          "note": "Pour accepter une invitation avec enthousiasme et politesse.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #1838381 (CK) / #1838540 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-036",
+          "en": "Kind regards",
+          "fr": "Cordialement",
+          "exemple_en": "Kind regards.",
+          "exemple_fr": "Cordialement.",
+          "note": "Fin d'e-mail professionnel, neutre et courante.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #11939578 (Fenrir) / #6778328 (Fabimaru)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-037",
+          "en": "To whom it may concern",
+          "fr": "À qui de droit",
+          "exemple_en": "To whom it may concern:",
+          "exemple_fr": "À qui de droit.",
+          "note": "Début d'une lettre ou attestation sans destinataire précis.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #1110496 (Eldad) / #1110544 (Eldad)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-038",
+          "en": "Not at all",
+          "fr": "Pas du tout",
+          "exemple_en": "\"Are you tired?\" \"No, not at all.\"",
+          "exemple_fr": "« Es-tu fatigué ? » « Non, pas du tout. »",
+          "note": "Réponse polie à « Thank you » ou à « Would you mind…? ».",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #73539 (CK) / #510939 (SUZIE)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-039",
+          "en": "By all means",
+          "fr": "Je vous en prie",
+          "exemple_en": "\"May I use your dictionary?\" \"By all means.\"",
+          "exemple_fr": "« Puis-je utiliser votre dictionnaire ? » « Je vous en prie. »",
+          "note": "Pour accepter une demande avec enthousiasme.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Tatoeba #477559 (sacredceltic)",
+            "exemple": "Tatoeba #73645 (CK) / #139013 (kurisutofu)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-040",
+          "en": "Pardon me",
+          "fr": "Excusez-moi",
+          "exemple_en": "Pardon me, I couldn't get it.",
+          "exemple_fr": "Excusez-moi, je n'ai pas saisi.",
+          "note": "Poli, surtout en anglais américain.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #2566199 (qislam) / #2567682 (bout)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-041",
+          "en": "Please take a seat",
+          "fr": "Asseyez-vous, s'il vous plaît",
+          "exemple_en": "Please take a seat.",
+          "exemple_fr": "Asseyez-vous, s'il vous plaît.",
+          "note": "Pour inviter un visiteur à s'asseoir ; plus poli que « Sit down ».",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #14106 (sacredceltic)",
+            "exemple": "Tatoeba #38593 (CK) / #14106 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-042",
+          "en": "Thank you for inviting me",
+          "fr": "Merci de m'avoir invité",
+          "exemple_en": "Thank you for inviting me to dinner.",
+          "exemple_fr": "Merci de m'avoir invité à diner.",
+          "note": "Pour remercier un hôte.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #494085 (adjusting)",
+            "exemple": "Tatoeba #324609 (CK) / #399909 (Biptaste)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-043",
+          "en": "I appreciate your help",
+          "fr": "J'apprécie ton aide",
+          "exemple_en": "I can't tell you how much I appreciate your help.",
+          "exemple_fr": "Je ne peux pas te dire combien j'apprécie ton aide.",
+          "note": "Remerciement professionnel sincère.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #500277 (Pharamp)",
+            "exemple": "Tatoeba #953401 (CK) / #1391193 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-044",
+          "en": "Could I have a word with you?",
+          "fr": "Pourrais-je avoir un mot avec vous",
+          "exemple_en": "Could I have a word with you in private?",
+          "exemple_fr": "Pourrais-je avoir un mot avec vous en privé ?",
+          "note": "Pour demander un entretien rapide, souvent privé.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #4013655 (CK) / #7769736 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-045",
+          "en": "I beg to differ",
+          "fr": "Permettez-moi d'être d'un avis différent",
+          "exemple_en": "I beg to differ with you.",
+          "exemple_fr": "Permettez-moi d'être d'un avis différent.",
+          "note": "Très soutenu, parfois ironique.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba (traduction de la phrase d'exemple)",
+            "exemple": "Tatoeba #264983 (CM) / #464050 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-046",
+          "en": "I totally agree",
+          "fr": "Je suis totalement d'accord",
+          "exemple_en": "I totally agree.",
+          "exemple_fr": "Je suis totalement d'accord.",
+          "note": "Accord total ; variante soutenue : « I couldn't agree more ».",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #926865 (bojnin)",
+            "exemple": "Tatoeba #2247422 (CK) / #926865 (bojnin)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-047",
+          "en": "You have a point there",
+          "fr": "Tu tiens là un argument",
+          "exemple_en": "You have a point there.",
+          "exemple_fr": "Tu tiens là un argument.",
+          "note": "Pour reconnaître qu'un argument est juste.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #1329143 (sacredceltic)",
+            "exemple": "Tatoeba #36518 (CK) / #1329143 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-048",
+          "en": "I'm glad to hear it",
+          "fr": "Je suis heureux de l'entendre",
+          "exemple_en": "I'm glad to hear it.",
+          "exemple_fr": "Je suis heureux de l'entendre.",
+          "note": "Réponse à une bonne nouvelle.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #1720342 (Rovo)",
+            "exemple": "Tatoeba #3330409 (CK) / #1720342 (Rovo)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-049",
+          "en": "That's very generous of you",
+          "fr": "C'est très généreux de votre part",
+          "exemple_en": "That's very generous of you.",
+          "exemple_fr": "C'est très généreux de votre part.",
+          "note": "Pour remercier d'une offre ou d'un cadeau.",
+          "sources": {
+            "mot": "Tatoeba (expression attestée)",
+            "traduction": "Tatoeba #8080143 (Aiji)",
+            "exemple": "Tatoeba #3402404 (CK) / #8080143 (Aiji)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        },
+        {
+          "id": "adv-salutations-050",
+          "en": "Many thanks",
+          "fr": "Merci beaucoup",
+          "exemple_en": "I understand. Many thanks.",
+          "exemple_fr": "Je comprends. Merci beaucoup.",
+          "note": "Courant à l'écrit pour remercier.",
+          "sources": {
+            "mot": "Wiktionary",
+            "traduction": "Wiktionary",
+            "exemple": "Tatoeba #6733352 (Eccles17) / #944491 (sacredceltic)",
+            "note": "rédigé par l'assistant"
+          },
+          "a_verifier": false
+        }
+      ]
     }
   ]
 }

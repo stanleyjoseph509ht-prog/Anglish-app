@@ -1,0 +1,320 @@
+# Choix du niveau Soutenu (C1, registre formel et professionnel) — voir scripts/construire.py pour le format.
+# Le premier champ = l'élément anglais ; le dernier = la note d'usage (rédigée par l'assistant).
+
+## salutations
+Good morning, everyone | fr=Bonjour à tous | Pour ouvrir une réunion ou une présentation.
+It's a pleasure to meet you | fr=C'est un plaisir de vous rencontrer | Version soutenue de « Nice to meet you ».
+Allow me to introduce myself | fr=Permettez-moi de me présenter | Très formel ; suivi de « My name is… ».
+Let me introduce you to | fr=Laissez-moi vous présenter | ex=9977642 | exfr=11524853 | Pour présenter deux personnes l'une à l'autre.
+Thank you for your time | fr=Merci pour m'avoir accordé un peu de votre temps | ex=954312 | exfr=1272325 | Pour conclure un entretien ou une réunion.
+Thank you for your patience | fr=Merci pour votre patience | Après une attente ou un retard.
+Thank you in advance | fr=Merci d'avance | Courant dans les e-mails avant une demande.
+I look forward to hearing from you | fr=J'attends de vos nouvelles | ex=17944 | exfr=477564 | Formule finale classique d'un e-mail professionnel.
+Please accept my sincere apologies | fr=Veuillez accepter mes sincères excuses | ex=251236 | exfr=1353556 | Excuses formelles, à l'écrit comme à l'oral.
+Thank you for everything | fr=Merci pour tout | ex=2783888 | exfr=11255616 | Pour remercier chaleureusement à la fin d'un séjour, d'un projet.
+Sorry to keep you waiting | fr=Désolé de vous avoir fait attendre | Poli, au téléphone ou à l'accueil.
+Excuse me for interrupting | fr=Excusez-moi de vous interrompre | Pour prendre la parole poliment en réunion.
+Would you mind | fr=Cela te dérangerait-il | ex=455294 | exfr=607516 | Suivi d'un verbe en -ing : « Would you mind closing the door? ». Répondre « Not at all » = non, pas du tout (donc oui).
+I'd be grateful if | fr=Je vous serais reconnaissant si | Demande très polie, surtout à l'écrit.
+I was wondering if | fr=Je me demandais si | Demande indirecte, plus polie qu'une question directe.
+If you don't mind | fr=Si ça ne vous dérange pas | Pour adoucir une demande.
+With all due respect | fr=Sauf votre respect | Annonce un désaccord poli… mais ferme.
+I'm afraid I can't | fr=Je crains de ne pouvoir | ex=63890 | exfr=511301 | Refus poli : « I'm afraid » adoucit le « non ».
+That's a good point | fr=C'est un bon point | ex=2514628 | exfr=9529867 | Pour reconnaître la valeur d'un argument en réunion.
+I see your point | fr=Je vois ce que tu veux dire | Souvent suivi de « but… » pour nuancer.
+Shall we begin? | fr=On commence ? | ex=54181 | exfr=378586 | « Shall we…? » = proposition polie de faire quelque chose ensemble.
+Let's get started | fr=Commençons | Pour lancer une réunion, un cours, un projet.
+Let me get back to you | fr=Laisse-moi revenir vers toi | Quand on n'a pas la réponse tout de suite.
+I'll keep you posted | fr=Je te tiendrai au courant | Très courant au travail.
+Please don't hesitate to | fr=N'hésitez pas à | « Please don't hesitate to contact me » : formule d'e-mail.
+Feel free to | fr=N'hésite pas à | Un peu moins formel que « Please don't hesitate to ».
+How may I help you? | fr=Comment puis-je vous aider ? | « May » est plus formel que « can » : typique de l'accueil.
+It's been a pleasure | fr=Ce fut un plaisir | Pour prendre congé élégamment.
+Did you have a pleasant trip? | fr=As-tu passé un agréable voyage ? | ex=1931861 | exfr=1986624 | Pour accueillir un visiteur ; « pleasant » est plus soutenu que « nice ».
+Give my regards to | fr=Veuillez présenter mes respects à | ex=1127412 | exfr=1129007 | « Give my regards to your wife » : formule polie.
+Please accept my condolences | fr=Veuillez accepter mes condoléances | En cas de décès ; ton grave et sobre.
+Congratulations on your promotion | fr=Félicitations pour ta promotion | « Congratulations on » + nom.
+Well deserved | fr=mérité | Pour féliciter quelqu'un d'un succès.
+May I ask | fr=Puis-je vous demander | ex=27852 | exfr=14065 | « May I…? » est plus poli que « Can I…? ».
+I'd be delighted to | fr=Je serais ravi de | ex=1838381 | exfr=1838540 | Pour accepter une invitation avec enthousiasme et politesse.
+Kind regards | fr=Cordialement | Fin d'e-mail professionnel, neutre et courante.
+To whom it may concern | fr=À qui de droit | Début d'une lettre ou attestation sans destinataire précis.
+Not at all | fr=Pas du tout | Réponse polie à « Thank you » ou à « Would you mind…? ».
+By all means | fr=Je vous en prie | Pour accepter une demande avec enthousiasme.
+Pardon me | fr=Excusez-moi | Poli, surtout en anglais américain.
+Please take a seat | fr=Asseyez-vous, s'il vous plaît | ex=38593 | exfr=14106 | Pour inviter un visiteur à s'asseoir ; plus poli que « Sit down ».
+Thank you for inviting me | fr=Merci de m'avoir invité | ex=324609 | exfr=399909 | Pour remercier un hôte.
+I appreciate your help | fr=J'apprécie ton aide | Remerciement professionnel sincère.
+Could I have a word with you? | fr=Pourrais-je avoir un mot avec vous | Pour demander un entretien rapide, souvent privé.
+I beg to differ | fr=Permettez-moi d'être d'un avis différent | Très soutenu, parfois ironique.
+I totally agree | fr=Je suis totalement d'accord | ex=2247422 | exfr=926865 | Accord total ; variante soutenue : « I couldn't agree more ».
+You have a point there | fr=Tu tiens là un argument | ex=36518 | exfr=1329143 | Pour reconnaître qu'un argument est juste.
+I'm glad to hear it | fr=Je suis heureux de l'entendre | ex=3330409 | exfr=1720342 | Réponse à une bonne nouvelle.
+That's very generous of you | fr=C'est très généreux de votre part | ex=3402404 | exfr=8080143 | Pour remercier d'une offre ou d'un cadeau.
+Many thanks | fr=Merci beaucoup | Courant à l'écrit pour remercier.
+
+## adverbes
+moreover | fr=de plus | Connecteur soutenu pour ajouter un argument ; surtout à l'écrit.
+furthermore | fr=de plus | Synonyme de « moreover » ; en début de phrase suivi d'une virgule.
+therefore | fr=par conséquent | ex=10041494 | exfr=10041532 | Introduit une conclusion logique.
+however | fr=cependant | ex=1327535 | exfr=1328916 | En début de phrase, suivi d'une virgule : « However, … ».
+indeed | fr=en effet | Confirme ou renforce ce qui vient d'être dit.
+ideally | fr=idéalement | ex=1466920 | exfr=2881681 | Pour décrire la situation parfaite : « Ideally, we should… ».
+necessarily | fr=nécessairement | ex=9806928 | Souvent avec une négation : « not necessarily » = pas forcément.
+hence | fr=d'où | Formel : « Hence the delay » = d'où le retard.
+thus | fr=ainsi | Formel ; marque une conséquence.
+potentially | fr=potentiellement | ex=4664021 | exfr=6926813 | Pour un risque ou une possibilité : « potentially dangerous ».
+primarily | fr=principalement | Accent sur la 2e syllabe en anglais américain : pri-MA-ri-ly.
+ultimately | fr=en fin de compte | ex=13827702 | exfr=2766017 | Faux ami : pas « ultimement » ; veut dire « au bout du compte ».
+essentially | fr=essentiellement | Pour résumer l'idée principale.
+significantly | fr=considérablement | Avec un chiffre ou une évolution : « significantly higher ».
+considerably | fr=considérablement | Renforce un comparatif : « considerably cheaper ».
+approximately | fr=approximativement | Formel ; à l'oral on dit souvent « about » ou « around ».
+genuinely | fr=réellement | ex=2643969 | Veut dire « sincèrement, vraiment » : « genuinely sorry ».
+previously | fr=précédemment | Formel ; synonyme de « before ».
+accordingly | fr=en conséquence | Veut dire « en conséquence » ou « de façon appropriée ».
+arguably | fr=sans doute | Pour une affirmation défendable : « arguably the best ».
+deliberately | fr=délibérément | ex=887063 | exfr=1368934 | Synonyme de « on purpose », plus formel.
+inevitably | fr=inévitablement | Pour une conséquence qu'on ne peut éviter.
+explicitly | fr=explicitement | Contraire : « implicitly ».
+merely | fr=simplement | Formel ; synonyme de « only », « just ».
+solely | fr=uniquement | Formel : « solely responsible » = seul responsable.
+virtually | fr=pratiquement | Faux ami : « virtually » = presque, pratiquement ; rarement « virtuellement ».
+relatively | fr=relativement | Avec un adjectif : « relatively easy ».
+typically | fr=généralement | ex=9851479 | exfr=9950514 | Veut dire « en général, d'habitude » ; aussi « typiquement ».
+increasingly | fr=de plus en plus | Devant un adjectif : « increasingly difficult ».
+effectively | fr=efficacement | Peut aussi vouloir dire « en pratique, de fait ».
+respectively | fr=respectivement | Pour associer deux listes dans l'ordre.
+likewise | fr=de même | Aussi en réponse : « Nice to meet you. » « Likewise. » = moi de même.
+similarly | fr=pareillement | Introduit une comparaison.
+additionally | fr=de plus | Synonyme formel de « also ».
+nonetheless | fr=néanmoins | Synonyme de « nevertheless ».
+thoroughly | fr=complètement | Veut dire « à fond, minutieusement ».
+precisely | fr=précisément | Seul, comme réponse : « Precisely! » = exactement.
+strictly | fr=strictement | « Strictly speaking » = à proprement parler.
+readily | fr=volontiers | Veut dire « volontiers » ou « facilement » : « readily available ».
+allegedly | fr=prétendument | Pour rapporter une accusation non prouvée.
+admittedly | fr=certes | Pour concéder un point avant de nuancer.
+undoubtedly | fr=sans aucun doute | Exprime une certitude forte.
+promptly | fr=promptement | ex=290929 | exfr=1862213 | Veut dire « rapidement, sans tarder » ou « pile à l'heure ».
+formerly | fr=autrefois | Formel : « anciennement ».
+initially | fr=initialement | Souvent suivi d'un changement : « Initially…, but… ».
+overall | fr=dans l'ensemble | ex=273801 | exfr=8852535 | Pour donner une conclusion générale.
+regardless | fr=malgré tout | Seul, en fin de phrase : quoi qu'il arrive.
+somewhat | fr=quelque peu | Atténue un adjectif : « somewhat surprised ».
+largely | fr=en grande partie | Piège : ne veut pas dire « largement » au sens de « amplement ».
+specifically | fr=spécifiquement | Pour préciser : « specifically for you ».
+
+## adjectifs
+appropriate | fr=approprié | Contraire : « inappropriate » (déplacé).
+relevant | fr=pertinent | Faux ami : pas « relevé » ; contraire : « irrelevant ».
+significant | fr=significatif | Veut souvent dire « important, considérable ».
+substantial | fr=substantiel | Pour une grande quantité : « a substantial amount ».
+comprehensive | fr=complet | Faux ami : pas « compréhensif » (understanding) mais « complet, exhaustif ».
+feasible | fr=faisable | Pour un projet réalisable.
+crucial | fr=crucial | Plus fort que « important ».
+essential | fr=essentiel | « It is essential that… » = il est indispensable que…
+adequate | fr=adéquat | Veut dire « suffisant, correct », sans plus.
+sufficient | fr=suffisant | ex=251313 | exfr=130789 | Formel ; à l'oral : « enough ».
+consistent | fr=cohérent | Faux ami : pas « consistant » ; veut dire « cohérent, régulier ».
+reluctant | fr=réticent | Suivi de « to » : « reluctant to accept ».
+eager | fr=désireux | Suivi de « to » : « eager to learn » = impatient d'apprendre.
+ambiguous | fr=ambigu | Prononciation : am-BIG-you-ous.
+competent | fr=compétent | Plus neutre que « skilled ».
+controversial | fr=controversé | ex=4016479 | exfr=11489981 | Pour un sujet qui divise.
+efficient | fr=efficace | Différence : « efficient » = sans perte de temps ; « effective » = qui donne le résultat voulu.
+valid | fr=valable | ex=45817 | exfr=750141 | Pour un document (« a valid passport ») ou un argument (« a valid point »).
+explicit | fr=explicite | Contraire : « implicit ».
+flexible | fr=flexible | Pour des horaires ou une personne adaptable.
+genuine | fr=authentique | Pour un objet ou un sentiment sincère.
+inevitable | fr=inévitable | « It was inevitable that… ».
+legitimate | fr=légitime | ex=3142796 | exfr=11859784 | Prononciation : le-GI-ti-mate.
+versatile | fr=polyvalent | Faux ami : « versatile » = polyvalent, plein de talents ; pas « changeant ».
+obsolete | fr=obsolète | Pour une technologie dépassée.
+outstanding | fr=exceptionnel | Peut aussi vouloir dire « en suspens » : « outstanding payment » = paiement en attente.
+plausible | fr=plausible | Contraire : « implausible ».
+preliminary | fr=préliminaire | « Preliminary results » = premiers résultats.
+rigorous | fr=rigoureux | Pour une méthode stricte et précise.
+subtle | fr=subtil | Le « b » ne se prononce pas : « SUT-tl ».
+tentative | fr=provisoire | Faux ami : pas « tentative » (attempt) ; veut dire « provisoire, hésitant ».
+thorough | fr=minutieux | Prononciation : « THUR-uh ».
+transparent | fr=transparent | Aussi au figuré : une gestion « transparente ».
+unprecedented | fr=sans précédent | Très courant dans les médias.
+vague | fr=vague | Pour une réponse imprécise.
+confidential | fr=confidentiel | « Strictly confidential » = strictement confidentiel.
+sympathetic | fr=compatissant | ex=3113584 | exfr=11398737 | Faux ami : pas « sympathique » (nice, friendly) mais « compatissant ».
+accurate | fr=précis | Pour des chiffres, des informations exactes.
+cautious | fr=prudent | Synonyme de « careful », plus soutenu.
+considerate | fr=attentionné | Faux ami : pas « considéré » ; veut dire « prévenant, attentionné ».
+deliberate | fr=délibéré | Aussi « réfléchi, lent » : « a deliberate pace ».
+hostile | fr=hostile | ex=6690530 | exfr=1974919 | Prononciation britannique : « HOS-tail » ; américaine : « HOS-tl ».
+mandatory | fr=obligatoire | Synonyme : « compulsory ».
+mutual | fr=mutuel | « A mutual friend » = un ami commun.
+reasonable | fr=raisonnable | « A reasonable price » = un prix correct.
+skeptical | fr=sceptique | Orthographe britannique : « sceptical ».
+straightforward | fr=simple | Veut dire « simple, sans complication » ou « franc ».
+tedious | fr=fastidieux | Pour une tâche longue et ennuyeuse.
+urgent | fr=urgent | Prononciation : « UR-jent ».
+willing | fr=prêt | Suivi de « to » : « willing to help » = prêt à aider.
+
+## prepositions
+in accordance with | fr=conformément à | Très formel : contrats, règlements.
+on behalf of | fr=au nom de | Pour parler ou agir pour quelqu'un d'autre.
+with regard to | fr=à propos de | Formel, à l'écrit ; à l'oral : « about ».
+prior to | fr=avant | Formel ; synonyme de « before ».
+notwithstanding | fr=nonobstant | Très formel, surtout juridique.
+to some extent | fr=dans une certaine mesure | ex=67189 | exfr=459675 | Pour nuancer son accord : « I agree to some extent ».
+in terms of | fr=en termes de | Pour préciser sous quel angle on parle.
+in addition to | fr=en plus de | Suivi d'un nom ou d'un verbe en -ing.
+regardless of | fr=peu importe | Veut dire « sans tenir compte de ».
+on top of | fr=au-dessus de | ex=56996 | exfr=936958 | Au sens figuré : « on top of that » = en plus de ça.
+by means of | fr=au moyen de | Formel ; pour l'instrument ou la méthode.
+with respect to | fr=quant à | Formel : « en ce qui concerne ».
+in case of | fr=en cas de | ex=23828 | exfr=1897223 | Consignes et règlements : « In case of fire… ».
+on account of | fr=en raison de | Formel ; synonyme de « because of ».
+as opposed to | fr=par opposition à | Pour opposer deux choses.
+in favor of | fr=en faveur de | Orthographe britannique : « in favour of ».
+in practice | fr=en pratique | ex=247519 | exfr=352365 | Souvent opposé à « in theory ».
+on the basis of | fr=sur la base de | Pour la raison d'une décision.
+in theory | fr=en théorie | ex=9531933 | exfr=10809977 | Souvent suivi de « but in practice… ».
+upon | fr=sur | ex=54298 | exfr=11603 | Plus formel que « on » ; « upon arrival » = dès l'arrivée.
+amid | fr=au milieu de | Formel, journalistique : « amid the crisis ».
+beneath | fr=sous | Plus littéraire que « under » ; « beneath me » = indigne de moi.
+alongside | fr=à côté de | Aussi « aux côtés de » : travailler aux côtés de quelqu'un.
+in charge of | fr=responsable de | ex=2542421 | exfr=6167054 | « Who's in charge here? » = qui est le responsable ici ?
+by virtue of | fr=en vertu de | Très formel.
+in the absence of | fr=en l'absence de | Formel.
+for the sake of | fr=pour le bien de | ex=258249 | exfr=3448018 | « For the sake of clarity » = par souci de clarté.
+in exchange for | fr=en échange de | Suivi d'un nom.
+at the expense of | fr=au détriment de | Peut aussi vouloir dire « aux frais de ».
+in contrast to | fr=contrairement à | Pour souligner une différence.
+as a result of | fr=à cause de | ex=25710 | exfr=12329400 | Pour exprimer une cause, à l'écrit comme à l'oral soutenu.
+as of | fr=à partir de | « As of Monday » = à compter de lundi.
+as for | fr=quant à | Pour passer à un autre sujet : « As for me, … ».
+owing to | fr=en raison de | Formel, britannique ; synonyme de « due to ».
+except for | fr=excepté | ex=5418140 | exfr=5857523 | Pour une exception dans une affirmation générale.
+in response to | fr=en réponse à | Courant dans les e-mails professionnels.
+in relation to | fr=par rapport à | Formel ; « en ce qui concerne ».
+in due course | fr=en temps voulu | Formel ; promesse vague sur le délai.
+on the contrary | fr=au contraire | Pour contredire fermement ce qui précède.
+in the meantime | fr=en attendant | Synonyme : « meanwhile ».
+at short notice | fr=en toute urgence | ex=256857 | exfr=645323 | Britannique ; en américain : « on short notice ».
+on hold | fr=en attente | ex=1091583 | exfr=1091581 | Projet suspendu, ou appel en attente.
+under way | fr=en cours | « The meeting is under way » = la réunion a commencé.
+by no means | fr=en aucun cas | Négation forte et soutenue.
+in person | fr=en personne | Contraire : « online », « by phone ».
+under the circumstances | fr=dans ces conditions | Aussi « in the circumstances ».
+as a matter of fact | fr=en fait | ex=5909665 | exfr=6926590 | Pour apporter une précision, parfois une contradiction polie.
+for the time being | fr=pour le moment | Situation provisoire.
+in the long run | fr=à long terme | Pour les conséquences futures.
+on the whole | fr=dans l'ensemble | Pour un jugement global.
+
+## verbes
+arise | Formes : arise – arose – arisen ; « if any problems arise » = si des problèmes surviennent.
+bear | formes=bear/bore/borne | « I can't bear it » = je ne le supporte pas ; « bear in mind » = garder à l'esprit.
+seek | Formel ; synonyme de « look for » ; formes : seek – sought – sought.
+forbid | Formes : forbid – forbade – forbidden.
+foresee | Formes : foresee – foresaw – foreseen.
+overcome | Formes : overcome – overcame – overcome ; « overcome a difficulty ».
+cooperate | ex=2044737 | exfr=7804049 | Suivi de « with » : « cooperate with the police ».
+undergo | Formel ; « undergo surgery » = subir une opération.
+undertake | Formel ; formes : undertake – undertook – undertaken.
+uphold | Formel ; « uphold a decision » = confirmer, maintenir.
+withdraw | « Withdraw money » = retirer de l'argent ; formes : withdraw – withdrew – withdrawn.
+withhold | fr=dissimuler | ex=313383 | exfr=350234 | Formel ; « withhold information » = cacher des informations.
+mislead | fr=induire en erreur | ex=2237388 | exfr=9463954 | Formes : mislead – misled – misled ; « misleading » = trompeur.
+acknowledge | Veut dire « reconnaître » ; « acknowledge receipt » = accuser réception.
+address | « Address an issue » = traiter un problème.
+anticipate | fr=prévoir | ex=1747281 | exfr=1370863 | Veut dire « prévoir » ; faux ami partiel : pas toujours « anticiper ».
+assess | Formel ; « assess the situation » = évaluer la situation.
+assure | « I assure you » = je vous assure ; différence : « ensure » = garantir.
+clarify | « Could you clarify that? » = pourriez-vous préciser ?
+collaborate | Suivi de « with » : « collaborate with a team ».
+comply | Suivi de « with » : « comply with the rules ».
+notify | fr=informer | ex=2872126 | exfr=11981999 | Formel : « notify someone of something » = informer officiellement.
+convey | « Convey a message » = transmettre un message.
+delegate | Verbe : DEL-e-gate ; « delegate tasks » = déléguer des tâches.
+demonstrate | fr=démontrer | ex=3733562 | exfr=10105163 | Formel ; synonyme de « show ».
+determine | « Determine the cause » = déterminer la cause.
+emphasize | Orthographe britannique : « emphasise » ; jamais « emphasize on ».
+enhance | Formel ; synonyme de « improve ».
+ensure | « Ensure that… » = veiller à ce que…
+establish | « Establish a company » = fonder une entreprise.
+evaluate | Synonyme de « assess ».
+propose | ex=3592209 | exfr=3601297 | « How do you propose to… ? » = comment comptez-vous… ? (soutenu).
+highlight | « Highlight a problem » = souligner un problème.
+implement | « Implement a plan » = mettre en œuvre un plan.
+justify | « Justify a decision » = justifier une décision.
+maintain | ex=5077342 | exfr=7555040 | Veut aussi dire « affirmer » : « He maintains that he is innocent ».
+negotiate | « Negotiate a contract » = négocier un contrat.
+obtain | ex=38099 | exfr=1645938 | Formel ; à l'oral : « get ».
+confirm | ex=249544 | exfr=11488352 | « Confirm a booking » = confirmer une réservation ; très utile au travail.
+postpone | Synonyme : « put off » ; « postpone the meeting » = reporter la réunion.
+pursue | « Pursue a career » = poursuivre une carrière.
+reassure | « Reassure someone » = rassurer quelqu'un.
+recommend | Piège : « I recommend that you go », pas « I recommend you to go ».
+reconsider | « Please reconsider » = veuillez reconsidérer.
+resolve | « Resolve a problem » = résoudre un problème.
+submit | « Submit a report » = remettre un rapport.
+summarize | « To summarize, … » = pour résumer, …
+verify | Formel ; synonyme de « check ».
+attend | Faux ami : « attend a meeting » = assister à une réunion ; « attendre » = wait.
+consult | « Consult a doctor » = consulter un médecin.
+
+## temps
+@ past_perfect_continuous | Past perfect continuous | had been + verbe en -ing | Action qui durait depuis un moment avant un autre moment du passé : « I had been waiting for an hour when he arrived ».
+@ future_perfect | Future perfect | will have + participe passé | Action qui sera terminée avant un moment du futur : « I will have finished by Friday ».
+@ future_perfect_continuous | Future perfect continuous | will have been + verbe en -ing | Durée d'une action jusqu'à un moment du futur : « Next year, I'll have been working here for ten years ».
+@ present_perfect_passive | Present perfect passive | have / has been + participe passé | Résultat présent d'une action subie, sans dire qui l'a faite : « The decision has been made ».
+@ past_passive | Past passive | was / were + participe passé | Action passée subie ; très courant dans les rapports : « The meeting was postponed ».
+@ future_in_the_past | Future in the past | was / were going to + base verbale (ou would + base) | Futur vu depuis le passé : intention ou prévision passée, parfois non réalisée : « I was going to call you ».
+ex=284086 | temps=past_perfect_continuous | « had been reading for an hour » : durée avant l'entrée (came in).
+ex=284186 | temps=past_perfect_continuous | Même structure avec he : « had been » ne change pas.
+ex=802593 | temps=past_perfect_continuous | « for some time » : la réflexion durait déjà.
+ex=5648430 | temps=past_perfect_continuous | « had been dating for a year » : durée dans le passé.
+ex=24548 | temps=past_perfect_continuous | Insiste sur la durée de l'action (for hours).
+ex=283259 | temps=past_perfect_continuous | Action en cours interrompue par une autre (came in).
+ex=17789 | temps=past_perfect_continuous | Recherche qui durait avant la découverte (found).
+ex=1127921 | temps=past_perfect_continuous | « all my life » : durée jusqu'à un moment passé.
+ex=299229 | temps=past_perfect_continuous | Activité en cours juste avant un autre moment du passé.
+ex=262143 | temps=future_perfect | « by next week » = d'ici la semaine prochaine.
+ex=47623 | temps=future_perfect | « by noon » : délai à respecter.
+ex=17712 | temps=future_perfect | « before you return » : action terminée avant un autre futur.
+ex=247188 | temps=future_perfect | « by the time » + présent simple : piège, pas de « will » après « by the time ».
+ex=12256406 | temps=future_perfect | « by tomorrow » = d'ici demain.
+ex=18405 | temps=future_perfect | Durée jusqu'à un moment futur (by September).
+ex=72726 | temps=future_perfect | « in three months » : bilan futur.
+ex=3226181 | temps=future_perfect | Prévision : dans trois heures, ce sera fait.
+ex=15943 | temps=future_perfect | Supposition : « you will have heard » = vous avez sûrement entendu.
+ex=248701 | temps=future_perfect_continuous | Durée totale jusqu'à une date future (next February).
+ex=257557 | temps=future_perfect_continuous | « for five years » : durée cumulée au moment futur.
+ex=323122 | temps=future_perfect_continuous | « It will have been raining » : pluie continue jusqu'à demain.
+ex=8600108 | temps=future_perfect_continuous | « Tomorrow » placé en tête de phrase.
+ex=5192400 | temps=present_perfect_passive | « has already been made » : la décision est prise, résultat présent.
+ex=7492865 | temps=present_perfect_passive | Négation : « hasn't been » + participe.
+ex=44031 | temps=present_perfect_passive | « not… yet » = pas encore.
+ex=2970614 | temps=present_perfect_passive | Le prix a été baissé (on ne dit pas par qui).
+ex=248713 | temps=present_perfect_passive | « We have been invited » = on nous a invités.
+ex=1739149 | temps=present_perfect_passive | Formel, utile au travail : « I have been selected ».
+ex=7126579 | temps=present_perfect_passive | Le passif met l'accent sur le plan, pas sur celui qui l'a rejeté.
+ex=1139247 | temps=present_perfect_passive | Vocabulaire des affaires : conclure un contrat.
+ex=6656129 | temps=present_perfect_passive | Passif avec deux compléments : « has been offered a job ».
+ex=4497144 | temps=present_perfect_passive | « Nothing has been decided » = rien n'a été décidé.
+ex=10164464 | temps=past_passive | « was put on hold » = a été mis en attente.
+ex=22502 | temps=past_passive | « hold a meeting » au passif : « was held ».
+ex=49151 | temps=past_passive | « call off » = annuler ; au passif : « was called off ».
+ex=238568 | temps=past_passive | « put off » = reporter.
+ex=4520280 | temps=past_passive | « make a decision » au passif : « the decision was made ».
+ex=12833398 | temps=past_passive | Registre soutenu : « in the public interest ».
+ex=3199957 | temps=past_passive | « I was told » = on m'a dit : passif très courant à l'oral.
+ex=48433 | temps=past_passive | « was based on » = était tiré de.
+ex=5668000 | temps=past_passive | Complément d'agent avec « by ».
+ex=3591639 | temps=future_in_the_past | « was going to say » = j'allais dire.
+ex=284993 | temps=future_in_the_past | Discours indirect : « what he was going to do ».
+ex=2540244 | temps=future_in_the_past | Prévision passée : « it was going to be easy ».
+ex=3330548 | temps=future_in_the_past | Négation dans la principale : « I didn't say ».
+ex=2544949 | temps=future_in_the_past | Négation : « wasn't going to » = n'allais pas.
+ex=6342808 | temps=future_in_the_past | « I didn't know you were going to… » = je ne savais pas que tu allais…
+ex=13708640 | temps=future_in_the_past | Attente passée : « I thought he was going to ».
+ex=6088095 | temps=future_in_the_past | Espoir passé non réalisé.
+ex=2542621 | temps=future_in_the_past | Intention passée : « I was going to visit ».
